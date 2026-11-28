@@ -34,9 +34,9 @@
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tUm52aUR0N2t0bWFscHFsSzFMZzctX21sRHgzaVdIWWFqZk11SWxlVVN0Y0NlcTFGbEZFM1ZPWHB0NGFHWExpZkdhc2ZrTTFISEVmZkRKZTZKQ0lEVmg4MUJOSnlIbktyODBlVjVQQlVtRy1lazNvUTlsTXVIVE0?oc=5"
    },
    {
-    "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
+    "title": "日経平均株価 終値は1633円安の5万7011円 AI投資の採算性懸念で - ABEMA",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRURhdXN2bW5EMl85Z2FGM002WVlpUkZuWkpuLUJQSGV4cTNfdkIzenNWQ2pHdVlhN1NPRFhyTWQyNzEySjhNR2xaRjl3bTctRXl2ejJyUkJXckU?oc=5"
    }
   ]
  },
@@ -125,6 +125,15 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzlnXzFkSEdWaHh0eng5Q0RHY1RmdnZSZTFBY2R0T2F6RFdmT2xZeUt1dmNJTkptVGRRR2R1ZEpYVDZHa09hd01QT0F0V1JVMG11MHh5NzFlMmpYWE5SR3VQTlhpOEVrWktaU2JmclA0TDBtazFfNlh3SEgwVDUxUU5KQm9oQlI1?oc=5"
   },
   {
+   "title": "「数週間ではなく数時間で」――Copilotの財務スキルが25種類超に、先行7日で4.4万回呼ばれた - shirito",
+   "summary": "",
+   "why": "",
+   "tag": "AI",
+   "nk": "「数週間ではなく数時間で」――Copilotの財",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBtamVreHBkZmtSQnBCV193UnZLMkRrX00xYW5WQndJSEFUeHVIQW5hR19KZ282ejBuM3RyOXI0WERRdw?oc=5"
+  },
+  {
    "title": "生成AIと自動化でJavaアプリケーション・ライフサイクルを加速 - IBM",
    "summary": "生成AIと自動化でJavaアプリケーション・ライフサイクルを加速 IBM",
    "why": "",
@@ -150,23 +159,14 @@
    "nk": "「生成AIが止まる日」への備え、企業の急務 中崎",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5"
-  },
-  {
-   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I nee",
-   "why": "",
-   "tag": "AI",
-   "nk": "Android’s DIY widgets ar",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
   }
  ],
  "ai": false,
  "date": "2026-11-28",
- "generated_at": "2026-11-28T16:37+09:00",
+ "generated_at": "2026-11-28T16:42+09:00",
  "stats": {
-  "candidates": 69,
-  "to_ai": 35,
+  "candidates": 83,
+  "to_ai": 44,
   "x_read": 0,
   "tokens_in": 0,
   "tokens_out": 0
