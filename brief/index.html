@@ -63,6 +63,17 @@
            font-size: 12px; color: var(--sub); }
   select { font: inherit; font-size: 12px; color: var(--sub); background: transparent;
            border: 1px solid var(--line); border-radius: 8px; padding: 3px 6px; }
+  .market { background: var(--card); border: 1px solid var(--line); border-left: 4px solid var(--mk);
+            border-radius: 14px; padding: 15px 16px 12px; margin-bottom: 18px; }
+  .market .meta .tag { color: var(--mk); }
+  .mood { margin-left: auto; font-size: 12px; font-weight: 700; color: var(--mk);
+          border: 1px solid var(--line); border-radius: 999px; padding: 1px 10px; }
+  .market ul { margin: 8px 0 4px 1.1em; font-size: 14.5px; }
+  .market ul li { background: none; border: 0; padding: 0; margin-bottom: 6px; border-radius: 0; }
+  .market details { margin-top: 6px; font-size: 12px; color: var(--sub); }
+  .market summary { cursor: pointer; }
+  .market details a { display: block; color: var(--sub); text-decoration: none; margin-top: 6px; line-height: 1.45; }
+  .section-label { font-size: 12px; color: var(--sub); letter-spacing: .06em; margin: 4px 2px 10px; }
   .msg { color: var(--sub); font-size: 14px; margin-top: 40px; text-align: center; }
 </style>
 </head>
@@ -73,6 +84,8 @@
     <h1 id="headline"></h1>
     <div class="progress" id="progress" hidden><div class="bar"><i id="barfill"></i></div><span id="count"></span></div>
   </header>
+  <section class="market" id="market" hidden></section>
+  <div class="section-label" id="picksLabel" hidden>今日の注目</div>
   <ol id="list"></ol>
   <div class="end" id="end" hidden><strong>今日はここまで。</strong>続きはまた明日。</div>
   <footer id="footer" hidden>
@@ -106,6 +119,21 @@
     var read = store.get(key);
     $("date").textContent = fmtDate(b.date) + (b.ai ? "" : "（見出しのみ）");
     $("headline").textContent = b.headline || "今日のブリーフ";
+    var m = b.market;
+    if (m && m.points && m.points.length) {
+      var box = $("market");
+      box.innerHTML =
+        '<div class="meta"><span class="tag">市場の概況</span>' +
+        (m.mood ? '<span class="mood">' + esc(m.mood) + '</span>' : '') + '</div>' +
+        '<ul>' + m.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' +
+        ((m.sources || []).length ? '<details><summary>もとにした記事（' + m.sources.length + '件）</summary>' +
+          m.sources.map(function (s) {
+            return '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener">' +
+              esc(s.source) + '｜' + esc(s.title) + '</a>';
+          }).join('') + '</details>' : '');
+      box.hidden = false;
+      $("picksLabel").hidden = false;
+    }
     var list = $("list");
     list.innerHTML = "";
     (b.items || []).forEach(function (it, n) {
