@@ -54,6 +54,8 @@
   .why::before { content: "→ "; }
   .row { display: flex; justify-content: space-between; align-items: center; margin-top: 10px; }
   .src { font-size: 12px; color: var(--sub); text-decoration: none; border-bottom: 1px dotted var(--sub); }
+  .links { display: flex; gap: 14px; }
+  .src.nk { color: var(--accent); border-bottom-color: var(--accent); }
   button.read {
     font: inherit; font-size: 12.5px; color: var(--accent); background: none;
     border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; cursor: pointer;
@@ -113,6 +115,10 @@
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
     });
   }
+  function nikkei(q) {
+    return q ? '<a class="src nk" href="https://www.nikkei.com/search?keyword=' +
+      encodeURIComponent(q) + '" target="_blank" rel="noopener">日経で読む</a>' : '';
+  }
   function safeUrl(u) { return /^https?:\/\//.test(u || "") ? u : "#"; }
   function fmtDate(d) {
     var dt = new Date(d + "T00:00:00+09:00");
@@ -131,6 +137,7 @@
         '<div class="meta"><span class="tag">市場の概況</span>' +
         (m.mood ? '<span class="mood">' + esc(m.mood) + '</span>' : '') + '</div>' +
         '<ul>' + m.points.map(function (p) { return '<li>' + esc(p) + '</li>'; }).join('') + '</ul>' +
+        (m.nk ? '<div class="row">' + nikkei(m.nk) + '</div>' : '') +
         ((m.sources || []).length ? '<details><summary>もとにした記事（' + m.sources.length + '件）</summary>' +
           m.sources.map(function (s) {
             return '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener">' +
@@ -157,7 +164,8 @@
           '<h2>' + esc(it.title) + '</h2>' +
           (it.summary ? '<p class="sum">' + esc(it.summary) + '</p>' : '') +
           (it.why ? '<p class="why">' + esc(it.why) + '</p>' : '') +
-          '<div class="row"><a class="src" href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">元の記事・投稿</a>' +
+          '<div class="row"><span class="links"><a class="src" href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">元の記事</a>' +
+          nikkei(it.nk) + '</span>' +
           '<button class="read" type="button">' + (isRead() ? "読んだ ✓" : "読んだ") + '</button></div>';
         li.querySelector("button").addEventListener("click", function () {
           var i = read.indexOf(id);
