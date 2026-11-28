@@ -29,14 +29,14 @@
     "url": "https://asia.nikkei.com/politics/taiwan-votes-for-thousands-of-officials-with-all-eyes-on-taipei-mayor-races"
    },
    {
-    "title": "日経平均株価 終値は1633円安の5万7011円 AI投資の採算性懸念で - ABEMA",
+    "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRURhdXN2bW5EMl85Z2FGM002WVlpUkZuWkpuLUJQSGV4cTNfdkIzenNWQ2pHdVlhN1NPRFhyTWQyNzEySjhNR2xaRjl3bTctRXl2ejJyUkJXckU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5"
    },
    {
-    "title": "(NEXT FUNDS)日経225連動型上場投信【1321】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83enVvUEFmamhtZHBSbkZoVC0xanlsQUp3NW5TRzJITTJucFRVVWZJOWE1T293TGt5ekMtcWh2YWw4c3NaVnRoYk9USFotcmZVVWc?oc=5"
+    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - BusinessToday Malaysia",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnE2TmNJSDdzd1ZXemRjTlNkWmZndDhzckRMTXBOUU5DdHR4Y3dxa0N1RHp4RXM5ckNZTFkzTldXOVlscThEcWJJcmdtSFR3VWdpX1lTU2pNT1ZUX2IyeTdQN0xqUHVhazR1TERBbEJnMV9fdVM2bWR1OGNZckp0b2V1NzZVRll0ZXBhOG9yUjhTNUVDcVhTaDRJcjc?oc=5"
    }
   ]
  },
@@ -67,6 +67,14 @@
   }
  ],
  "items": [
+  {
+   "title": "IDホールディングス、鳥取県大山町議会で生成AI活用研修を実施 - 山陽新聞",
+   "summary": "IDホールディングス、鳥取県大山町議会で生成AI活用研修を実施 山陽新聞",
+   "why": "",
+   "tag": "AI",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45SHdoQVYxRGctY2tkejhrZjRQTDB2T2dPM19Xb01QSDdJYTVWdGpUSW5GeG0zUXNDWHpBYThsQlB6czM3Zk02am0tUUNKcFVOckE?oc=5"
+  },
   {
    "title": "サンプル投稿：エージェントのオーケストレーションは『役割分担＋検証役』が肝。単体で全部やらせるより安定する。",
    "summary": "",
@@ -138,22 +146,14 @@
    "tag": "AI",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5"
-  },
-  {
-   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
-   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I nee",
-   "why": "",
-   "tag": "AI",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
   }
  ],
  "ai": false,
  "date": "2026-11-28",
- "generated_at": "2026-11-28T16:27+09:00",
+ "generated_at": "2026-11-28T16:29+09:00",
  "stats": {
-  "candidates": 65,
-  "to_ai": 35,
+  "candidates": 69,
+  "to_ai": 36,
   "x_read": 0,
   "tokens_in": 0,
   "tokens_out": 0
