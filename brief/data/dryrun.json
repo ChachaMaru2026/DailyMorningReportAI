@@ -29,14 +29,14 @@
     "url": "https://asia.nikkei.com/politics/taiwan-votes-for-thousands-of-officials-with-all-eyes-on-taipei-mayor-races"
    },
    {
+    "title": "【キオクシア】「100株・93万円」で購入した翌日、日経平均“歴代3位の3643円安”に！ 1日で「8万円超の含み損」ですが、友人は「長期保有なら大丈夫」「下落",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tUm52aUR0N2t0bWFscHFsSzFMZzctX21sRHgzaVdIWWFqZk11SWxlVVN0Y0NlcTFGbEZFM1ZPWHB0NGFHWExpZkdhc2ZrTTFISEVmZkRKZTZKQ0lEVmg4MUJOSnlIbktyODBlVjVQQlVtRy1lazNvUTlsTXVIVE0?oc=5"
+   },
+   {
     "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） - Yahoo!ファイナンス",
     "source": "Googleニュース 日経平均",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5"
-   },
-   {
-    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - BusinessToday Malaysia",
-    "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnE2TmNJSDdzd1ZXemRjTlNkWmZndDhzckRMTXBOUU5DdHR4Y3dxa0N1RHp4RXM5ckNZTFkzTldXOVlscThEcWJJcmdtSFR3VWdpX1lTU2pNT1ZUX2IyeTdQN0xqUHVhazR1TERBbEJnMV9fdVM2bWR1OGNZckp0b2V1NzZVRll0ZXBhOG9yUjhTNUVDcVhTaDRJcjc?oc=5"
    }
   ]
  },
@@ -46,6 +46,7 @@
    "summary": "",
    "why": "",
    "tag": "ガバナンス",
+   "nk": "AI法改正案 概要まとまる 重大事故時“報告義務",
    "source": "Googleニュース AIガバナンス",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cXVZWVVYNFA0WEh1N2hMbE9fSGdBeUVPX1NaQk1MTjN5X0g1Y1pBMTd3MmpTN2lzdkdHcUJXR3pzcnZKVURwNU9IZmxzTEQ1bXZsQldQNmVZVVlSUE84NDk1REpmNE56TlhsVy1lcFZTSjRxcThURFZPUjNZOWM?oc=5"
   },
@@ -54,6 +55,7 @@
    "summary": "",
    "why": "",
    "tag": "ガバナンス",
+   "nk": "AI法改正案 概要まとまる 重大事故時\"報告義務",
    "source": "Googleニュース AIガバナンス",
    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90QkNUczRybG1SZDU5aXFPNkpTX3BGSUk4bkdOYmhXd1Q3YnZoOVQxOV9NejNVbi1laWRN?oc=5"
   },
@@ -62,24 +64,18 @@
    "summary": "",
    "why": "",
    "tag": "ガバナンス",
+   "nk": "問われる人間関与の実効性 自衛隊ＡＩガバナンス―",
    "source": "Googleニュース AIガバナンス",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZZTVwRkMyZEE0STA3Zi1CN1NiUEg4UGhscWttR0F0ZVNqZXFlek9udHhGcnZ3RHdpX0ZaM0VzdW9BQlJlc3BVNmRaS29pTVpqYzBTVWV4YnFyZlh4c19qSzZuaw?oc=5"
   }
  ],
  "items": [
   {
-   "title": "IDホールディングス、鳥取県大山町議会で生成AI活用研修を実施 - 山陽新聞",
-   "summary": "IDホールディングス、鳥取県大山町議会で生成AI活用研修を実施 山陽新聞",
-   "why": "",
-   "tag": "AI",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45SHdoQVYxRGctY2tkejhrZjRQTDB2T2dPM19Xb01QSDdJYTVWdGpUSW5GeG0zUXNDWHpBYThsQlB6czM3Zk02am0tUUNKcFVOckE?oc=5"
-  },
-  {
    "title": "サンプル投稿：エージェントのオーケストレーションは『役割分担＋検証役』が肝。単体で全部やらせるより安定する。",
    "summary": "",
    "why": "",
    "tag": "X",
+   "nk": "サンプル投稿：エージェントのオーケストレーション",
    "source": "X",
    "url": "https://x.com/i/web/status/100"
   },
@@ -88,6 +84,7 @@
    "summary": "",
    "why": "",
    "tag": "X",
+   "nk": "サンプル投稿：社内でAIを広げるなら、まずガバナ",
    "source": "X",
    "url": "https://x.com/i/web/status/101"
   },
@@ -96,6 +93,7 @@
    "summary": "",
    "why": "",
    "tag": "AI",
+   "nk": "生成AIが授業の話し合いを支援する「協働学習ボー",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xeW05MUxhbnZSX2NPNTM1eEZzRWdPejJpOWVkUU40RHVaRnFfMEJtU282cGRnTS1qY2hlVEJoVlVHdVhaSnNJaEdkbU5ZUkJObnVj?oc=5"
   },
@@ -104,6 +102,7 @@
    "summary": "",
    "why": "",
    "tag": "AI",
+   "nk": "Sakana AIが防衛特化子会社「Sakana",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWWlNU2JHN3l6dHg1bHQ3WWhNZUNLekV5ZHdIWWJHYjFqbW5jbVJ2SjA0LXVoYlJHREpJc3YtaGtZS01KRmJfTlhUT09UZFE?oc=5"
   },
@@ -112,6 +111,7 @@
    "summary": "",
    "why": "",
    "tag": "AI",
+   "nk": "ラヴィット！白熱！生成ＡＩ画像クイズ＆世代差ラン",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MWGkxV2JLZVRydWZ1MHl6eWpadVh6Y0FmX3VmXzNPblRjT3dhVkpaX2FJQnA2VjdKRlVvbW43cEJNaVVJaWpVZW9aRllZRWJzT0FjSi13?oc=5"
   },
@@ -120,6 +120,7 @@
    "summary": "",
    "why": "",
    "tag": "AI",
+   "nk": "98%が使う生成AI。Z世代が友人に言えない本音",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzlnXzFkSEdWaHh0eng5Q0RHY1RmdnZSZTFBY2R0T2F6RFdmT2xZeUt1dmNJTkptVGRRR2R1ZEpYVDZHa09hd01QT0F0V1JVMG11MHh5NzFlMmpYWE5SR3VQTlhpOEVrWktaU2JmclA0TDBtazFfNlh3SEgwVDUxUU5KQm9oQlI1?oc=5"
   },
@@ -128,6 +129,7 @@
    "summary": "生成AIと自動化でJavaアプリケーション・ライフサイクルを加速 IBM",
    "why": "",
    "tag": "AI",
+   "nk": "生成AIと自動化でJavaアプリケーション・ライ",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xZDc1V3FnNnMzdmZzbFI4VHowTTE4MUl6bk1oaFpCWVhwX09KQU55ZFZtZXp4bjdDRm12ZmJkbFZBTVRKaWlJU0UwTG5aQWhoZk9CZ3BveFppR2pfUGdDa2NscWVxZURwVTVCbEFfcUZhNk5XaHJSZ3FJbw?oc=5"
   },
@@ -136,6 +138,7 @@
    "summary": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査 NHKニュース",
    "why": "",
    "tag": "AI",
+   "nk": "生成AIへの不安 「犯罪に悪用される」が73% ",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LXFzV1l1M2IwVVpxVXZOYmhKZ3I1RFd2c2tRbFVSU0RrRlA1aFN0RHhyOWdCcjlTdmJJVXlZZTRYdlhRRWdSbGZjVWpiSlNka3BKMDM0MHdHbjlOanAw?oc=5"
   },
@@ -144,16 +147,26 @@
    "summary": "「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く 日本経済新聞",
    "why": "",
    "tag": "AI",
+   "nk": "「生成AIが止まる日」への備え、企業の急務 中崎",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5"
+  },
+  {
+   "title": "Android’s DIY widgets are a bit of vibe-coding fun",
+   "summary": "Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus. What I nee",
+   "why": "",
+   "tag": "AI",
+   "nk": "Android’s DIY widgets ar",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
   }
  ],
  "ai": false,
  "date": "2026-11-28",
- "generated_at": "2026-11-28T16:29+09:00",
+ "generated_at": "2026-11-28T16:37+09:00",
  "stats": {
   "candidates": 69,
-  "to_ai": 36,
+  "to_ai": 35,
   "x_read": 0,
   "tokens_in": 0,
   "tokens_out": 0
