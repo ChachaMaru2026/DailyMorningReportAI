@@ -1,174 +1,142 @@
 {
- "headline": "（AI要約なし：AI要約に失敗）",
+ "headline": "AI株の反発でNasdaqが19ヶ月ぶりの好週、市場はAI需要回復を再評価",
  "market": {
-  "mood": "",
+  "mood": "強気",
   "points": [
-   "Hitachi shares stagnate as investors seek fresher growth sto",
-   "Century-old Hong Kong teahouse reinvents 'yum cha' after dar",
-   "Japan looks to space for security with defense force update"
+   "S&P500が19ヶ月ぶりの好週を記録し、AI株が反発。市場はAIセクターの成長期待を取り戻しつつある",
+   "シカゴ日経平均先物が大幅高（1625円高の5万8970円）で、日本株も上昇に転じる兆し。国内機関投資家のAI関連への買い直し開始か",
+   "ただし個別には不安定（キオクシア等）で、業績と規制環境の見極めが急務。AIガバナンス強化は市場心理に影響"
   ],
+  "nk": "AI株 Nasdaq 相場",
   "sources": [
    {
-    "title": "Hitachi shares stagnate as investors seek fresher growth story",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/business/markets/equities/hitachi-shares-stagnate-as-investors-seek-fresher-growth-story"
+    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - BusinessToday Malaysia",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnE2TmNJSDdzd1ZXemRjTlNkWmZndDhzckRMTXBOUU5DdHR4Y3dxa0N1RHp4RXM5ckNZTFkzTldXOVlscThEcWJJcmdtSFR3VWdpX1lTU2pNT1ZUX2IyeTdQN0xqUHVhazR1TERBbEJnMV9fdVM2bWR1OGNZckp0b2V1NzZVRll0ZXBhOG9yUjhTNUVDcVhTaDRJcjc?oc=5"
    },
    {
-    "title": "Century-old Hong Kong teahouse reinvents 'yum cha' after dark",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/business/food-beverage/century-old-hong-kong-teahouse-reinvents-yum-cha-after-dark"
+    "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks R",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2lOTVBlRXZFWDg2SUQ0MDVYejFLUUxDQUNXSEx4b2EwU2ppMThRMHpEbE4xejFXeDUwcGp5eWVrd3NtVl95NV84STE5d3hfTGt5N0dSNWFQR1pSbmVKRjNHekhwZ3lSZ2hrUG56YkpIRlNvMThPMV96VDVMZ1BhMlpFX2kzVjBISW00ZEIyZnY3R1BIVFpnYlpxZTZwZmVUY3k0aWZfVkx2Y1haVzBvTzl2ZGtMWGdlS1dkdlNJX0pVUnlPWVF6bFZOQTFvRDRFN2toWjZ2eWtNcWNMdTBSVDd3?oc=5"
    },
    {
-    "title": "Japan looks to space for security with defense force update",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/japan-looks-to-space-for-security-with-defense-force-update"
-   },
-   {
-    "title": "Taiwan votes for thousands of officials with all eyes on Taipei mayor races",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/politics/taiwan-votes-for-thousands-of-officials-with-all-eyes-on-taipei-mayor-races"
-   },
-   {
-    "title": "【キオクシア】「100株・93万円」で購入した翌日、日経平均“歴代3位の3643円安”に！ 1日で「8万円超の含み損」ですが、友人は「長期保有なら大丈夫」「下落",
+    "title": "シカゴ日本株先物概況・27日 日経平均先物は1625円高の5万8970円 - 日本経済新聞",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tUm52aUR0N2t0bWFscHFsSzFMZzctX21sRHgzaVdIWWFqZk11SWxlVVN0Y0NlcTFGbEZFM1ZPWHB0NGFHWExpZkdhc2ZrTTFISEVmZkRKZTZKQ0lEVmg4MUJOSnlIbktyODBlVjVQQlVtRy1lazNvUTlsTXVIVE0?oc=5"
-   },
-   {
-    "title": "日経平均株価 終値は1633円安の5万7011円 AI投資の採算性懸念で - ABEMA",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRURhdXN2bW5EMl85Z2FGM002WVlpUkZuWkpuLUJQSGV4cTNfdkIzenNWQ2pHdVlhN1NPRFhyTWQyNzEySjhNR2xaRjl3bTctRXl2ejJyUkJXckU?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJRWtWaHJpSDRuU2w4Rk45WTBldlZGeEZnZDRpckdkU1JTU05Mc3pNM1F3R25YWVNPOFlIRDNiRV9Qdkp0WlhwR2cxRDhRSWZoSGFHVjZnOHdBWEV6ekdTMmx2clNsekJNRjhOQg?oc=5"
    }
   ]
  },
  "governance": [
   {
-   "title": "AI法改正案 概要まとまる 重大事故時“報告義務”など（ABEMA TIMES） - Yahoo!ニュース",
-   "summary": "",
-   "why": "",
+   "title": "AI法改正で重大事故報告義務化へ",
+   "summary": "政府がAI法改正概要をまとめ、重大事故時の報告義務や罰則を導入。海外勢にも適用される見通し。国内企業のコンプライアンス体制整備が急務になる。",
+   "why": "金融機関のAI活用案件は、今後事業影響の重大性評価や事故報告体制を審査要件に組み込む必要が高まる。規制先読みが競争力の差に。",
    "tag": "ガバナンス",
-   "nk": "AI法改正案 概要まとまる 重大事故時“報告義務",
+   "nk": "AI法改正 報告義務",
    "source": "Googleニュース AIガバナンス",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cXVZWVVYNFA0WEh1N2hMbE9fSGdBeUVPX1NaQk1MTjN5X0g1Y1pBMTd3MmpTN2lzdkdHcUJXR3pzcnZKVURwNU9IZmxzTEQ1bXZsQldQNmVZVVlSUE84NDk1REpmNE56TlhsVy1lcFZTSjRxcThURFZPUjNZOWM?oc=5"
   },
   {
-   "title": "AI法改正案 概要まとまる 重大事故時\"報告義務\"など - Howl.Link",
-   "summary": "",
-   "why": "",
+   "title": "AIエージェント自律化に伴うガバナンス技術化",
+   "summary": "自律性の高まるAIエージェントに対し、技術的なガバナンスが求められている。単なるルール作りでは実効性が不足する現実が浮かび上がる。",
+   "why": "エージェント型AI導入を検討する際、単なる内部ルール設計では不十分。技術側での検証・監視機構の実装コストと効果を財務審査に含める必要がある。",
    "tag": "ガバナンス",
-   "nk": "AI法改正案 概要まとまる 重大事故時\"報告義務",
-   "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90QkNUczRybG1SZDU5aXFPNkpTX3BGSUk4bkdOYmhXd1Q3YnZoOVQxOV9NejNVbi1laWRN?oc=5"
-  },
-  {
-   "title": "問われる人間関与の実効性 自衛隊ＡＩガバナンス―防衛省 - 時事ドットコム",
-   "summary": "",
-   "why": "",
-   "tag": "ガバナンス",
-   "nk": "問われる人間関与の実効性 自衛隊ＡＩガバナンス―",
-   "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZZTVwRkMyZEE0STA3Zi1CN1NiUEg4UGhscWttR0F0ZVNqZXFlek9udHhGcnZ3RHdpX0ZaM0VzdW9BQlJlc3BVNmRaS29pTVpqYzBTVWV4YnFyZlh4c19qSzZuaw?oc=5"
+   "nk": "AIエージェント ガバナンス",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm1CUDNGTVJrQm5WMWd0RXVaY3d2ekxnWTNtSDJIMnZXQkJCZ3o4RmhGcEQzWlFfVjJyNEVpTjU2U3htdUVjUHpPSzZRYkZaYUZOc3lVbkY0N25KT1RDZmVsanE1ZFRPcVBzREFfQmRUM0l1U2RlTkhDQktTMm9uaS1LeWc0dHQ4OGlJZEdqcTdra3pGUjJEWHBvY3N6UQ?oc=5"
   }
  ],
  "items": [
   {
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone dete",
-   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. S",
-   "why": "",
+   "title": "リーマン予想の証明主張からAGI論争",
+   "summary": "AIがリーマン予想を証明したという主張が話題に。超知能（AGI）の実現可能性や時期についての議論が加熱。数学的難題の解法が技術進化の目安となる。",
+   "why": "AGI到来時期の推定は、10年単位のキャリア設計と投資戦略の根拠。市場心理に大きく影響する。",
    "tag": "AI",
-   "nk": "Import AI 482: Huawei ke",
-   "source": "Import AI（Jack Clark）",
-   "url": "https://jack-clark.net/2026/11/23/import-ai-482-huawei-kernel-benchmarks-airborne-drone-detection-and-a-national-labs-ai-science-benchmark/"
+   "nk": "リーマン予想 AGI",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2al9ldlNUeVB3V01RNERlRGVuOVZNeDBKMnBEQ1JkWE1GcTVIZ1NJeUQ5NFU1Ny1NUzQtMnBxblB0enZRQWZINW9BVU94cG5SNVdsejJ6YzA3Y3Q5SjMzSGxRMzBOVmFVdmFES0NmTjRGUTRGcEE?oc=5"
   },
   {
-   "title": "生成AIが授業の話し合いを支援する「協働学習ボード」を2027年度に提供へ〜スタディポケット - 教育家庭新聞",
-   "summary": "",
-   "why": "",
+   "title": "Copilotの財務スキルが25種類超に拡張",
+   "summary": "Microsoft Copilotの金融・会計機能が先行利用で4.4万回呼び出され、数週間要する業務が数時間に短縮。金融部門での生産性革新が現実化。",
+   "why": "金融機関内での事務作業効率化は直結する成本削減。同時に不要スキル変化の予測データになり、人材再配置計画に必須。",
    "tag": "AI",
-   "nk": "生成AIが授業の話し合いを支援する「協働学習ボー",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xeW05MUxhbnZSX2NPNTM1eEZzRWdPejJpOWVkUU40RHVaRnFfMEJtU282cGRnTS1qY2hlVEJoVlVHdVhaSnNJaEdkbU5ZUkJObnVj?oc=5"
-  },
-  {
-   "title": "Sakana AIが防衛特化子会社「Sakana Defense」設立、自衛隊指揮統制AIなど体制強化 - ビジネス+I",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "nk": "Sakana AIが防衛特化子会社「Sakana",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWWlNU2JHN3l6dHg1bHQ3WWhNZUNLekV5ZHdIWWJHYjFqbW5jbVJ2SjA0LXVoYlJHREpJc3YtaGtZS01KRmJfTlhUT09UZFE?oc=5"
-  },
-  {
-   "title": "ラヴィット！白熱！生成ＡＩ画像クイズ＆世代差ランキング！冬の名曲＆給食!!エビダン - TBSテレビ",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "nk": "ラヴィット！白熱！生成ＡＩ画像クイズ＆世代差ラン",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MWGkxV2JLZVRydWZ1MHl6eWpadVh6Y0FmX3VmXzNPblRjT3dhVkpaX2FJQnA2VjdKRlVvbW43cEJNaVVJaWpVZW9aRllZRWJzT0FjSi13?oc=5"
-  },
-  {
-   "title": "98%が使う生成AI。Z世代が友人に言えない本音を「AIに預ける」切実な理由（Masumi｜ライター） - エキスパート",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "nk": "98%が使う生成AI。Z世代が友人に言えない本音",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzlnXzFkSEdWaHh0eng5Q0RHY1RmdnZSZTFBY2R0T2F6RFdmT2xZeUt1dmNJTkptVGRRR2R1ZEpYVDZHa09hd01QT0F0V1JVMG11MHh5NzFlMmpYWE5SR3VQTlhpOEVrWktaU2JmclA0TDBtazFfNlh3SEgwVDUxUU5KQm9oQlI1?oc=5"
-  },
-  {
-   "title": "「数週間ではなく数時間で」――Copilotの財務スキルが25種類超に、先行7日で4.4万回呼ばれた - shirito",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "nk": "「数週間ではなく数時間で」――Copilotの財",
+   "nk": "Copilot 財務",
    "source": "Googleニュース AIと仕事・スキル",
    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBtamVreHBkZmtSQnBCV193UnZLMkRrX00xYW5WQndJSEFUeHVIQW5hR19KZ282ejBuM3RyOXI0WERRdw?oc=5"
   },
   {
-   "title": "生成AIと自動化でJavaアプリケーション・ライフサイクルを加速 - IBM",
-   "summary": "生成AIと自動化でJavaアプリケーション・ライフサイクルを加速 IBM",
-   "why": "",
+   "title": "電通3000人のGemini使いこなし研修開始",
+   "summary": "電通が生成AI（Gemini Enterprise）導入後、実務活用できる人材育成に3000人規模で着手。現場での生成AI活用推進を組織的に加速。",
+   "why": "金融機関でも同様の人材育成が必須課題。競合他行の研修内容や習得期間は、採用・異動戦略に影響。ベンチマーク情報として価値高い。",
    "tag": "AI",
-   "nk": "生成AIと自動化でJavaアプリケーション・ライ",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xZDc1V3FnNnMzdmZzbFI4VHowTTE4MUl6bk1oaFpCWVhwX09KQU55ZFZtZXp4bjdDRm12ZmJkbFZBTVRKaWlJU0UwTG5aQWhoZk9CZ3BveFppR2pfUGdDa2NscWVxZURwVTVCbEFfcUZhNk5XaHJSZ3FJbw?oc=5"
+   "nk": "生成AI 人材育成",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html"
   },
   {
-   "title": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査 - NHKニュース",
-   "summary": "生成AIへの不安 「犯罪に悪用される」が73% NHK世論調査 NHKニュース",
-   "why": "",
+   "title": "PwC8.5万人への批判的思考力研修",
+   "summary": "PwCがAI時代の必須スキルとして8.5万人向けに批判的思考力研修を展開。AIの出力を検証・判断する人間スキルを全社的に強化。",
+   "why": "金融の審査職では批判的思考がAI時代も不可欠。他金融機関の研修カリキュラムを参考にした能力開発投資が、組織競争力を左右する。",
    "tag": "AI",
-   "nk": "生成AIへの不安 「犯罪に悪用される」が73% ",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE14LXFzV1l1M2IwVVpxVXZOYmhKZ3I1RFd2c2tRbFVSU0RrRlA1aFN0RHhyOWdCcjlTdmJJVXlZZTRYdlhRRWdSbGZjVWpiSlNka3BKMDM0MHdHbjlOanAw?oc=5"
+   "nk": "批判的思考 AI研修",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2ctMEZOYmthZkpNYld6ZFA5ejN6QzFlSGRDcFlRQXMzMmg1Rm84NjBzNDhTa3FoUVl2OEQtVno5YTg5emxjYTBkSnp1WlcyTkxicjlreHdpc1hIY01LTmdUZ1FBeTJwano1ZEtibURVV2stRmM3UjlVaE5tTzdlWkt5WmhVM1hXdE1EUm9n?oc=5"
   },
   {
-   "title": "「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く - 日本経済新聞",
-   "summary": "「生成AIが止まる日」への備え、企業の急務 中崎尚弁護士に聞く 日本経済新聞",
-   "why": "",
+   "title": "アマダと日立、AIエージェント実装で保守高度化",
+   "summary": "製造業でAIエージェントとフィジカルAIを組み合わせ、工場自律化と保守サービス高度化を実現。B2B向けAI活用の具体例が出現。",
+   "why": "金融機関からの顧客企業へのAI活用支援提案の具体例。エージェント型AIの産業への波及を先読みし、融資・投資判断の参考になる。",
    "tag": "AI",
-   "nk": "「生成AIが止まる日」への備え、企業の急務 中崎",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pQWQ5dC1UWktjbEtzUXBKWkhJdW5fSHN6d3AwQWVMdTBWbnZWZ2xwdHhoenY0YUM3ekxLdXQ5V1F3RzQybkxWbmxJMXliRXJGeTBaMEdIZVZxazliZEdfYm9RR3F5YWY2cFRWcA?oc=5"
+   "nk": "AIエージェント 製造業",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html"
   },
   {
-   "title": "3 Gold Stocks for Your Black Friday Watchlist - Alamos Gold ",
-   "summary": "",
-   "why": "",
+   "title": "AI導入効果を「コスト削減」から「ビジネス変革」へ",
+   "summary": "AI導入時の期待値が「業務コスト削減」に偏りがち。ITRの調査指摘では、ビジネス変革に結び付ける期待設定の見直しが経営課題。",
+   "why": "金融機関のAI案件審査では、コスト削減のみの提案は将来価値が限定的。変革シナリオの構想力が、今後の事業成長機会を見極める鍵。",
    "tag": "AI",
-   "nk": "3 Gold Stocks for Your B",
-   "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUjNHakZ3NkdodjVIYVZxZVlWT3BqOXZWQUl4VWU4eG1tV3VYWkNCYW9HVVdEODNGWFI3c2psN1Y2TF9pYTVUTk94Y25xbTlpdTdTczhjTW5Nay10NmtjUWFqQmJ1bHRGZE1PQUZHOHdlSmFfXzV4N3VUYk4wSFk4dVg5eEtVNnJsQWFqVWlNb3FzOEJGdG54QlN4R2lXNlNzeWxrbDg4REY?oc=5"
+   "nk": "AI導入効果 ビジネス変革",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html"
+  },
+  {
+   "title": "AI時代の人材マネジメント（経団連発表）",
+   "summary": "経団連が2026年11月に「AI時代の人材マネジメント」の指針をまとめた。企業の人事戦略転換が整理される動き。",
+   "why": "国内大企業の人材マネジメント方針が明文化される。金融機関の採用・配置戦略も再検討が迫られ、自行の組織設計に直結する参考資料。",
+   "tag": "AI",
+   "nk": "人材マネジメント 経団連",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hQ3A0YndIZTVUSVRBUFBoaEhLQXlhaHc2cmQyaC02NXVFUHdBWUo0NDdBR1B2NWdrV2ZwYWFzNFdyWWZJNS1xOFNOQ3IwOGdjRXdtY2pMSUkxRW84ckI3dWF4WkIzUmdWME9R?oc=5"
+  },
+  {
+   "title": "Anthropicの安全性理念が超知能開発競争で揺らぐ",
+   "summary": "「安全性重視」で知られるAnthropicが、超知能（AGI）開発競争の中で方針転換の兆し。AIの安全性ガバナンスの業界標準が流動化している。",
+   "why": "規制当局やガバナンス設計の参考にしていたAnthropicの方針変化は、金融機関のAI安全基準再検討を促す。ガバナンス枠組みの時代遅れリスクが顕在化。",
+   "tag": "AI",
+   "nk": "Anthropic AGI安全性",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html"
+  },
+  {
+   "title": "Sakana AI、防衛特化子会社で自衛隊AI開発加速",
+   "summary": "Sakana AIが「Sakana Defense」を設立し、自衛隊向け指揮統制AIなど開発を強化。公共セクターのAI活用が民間企業を巻き込む形で拡大。",
+   "why": "防衛・国防分野のAI需要が顕在化すると、政策立案と融資判断に影響。地政学リスクに対応したAI活用が進展する見立てが、産業シナリオに組み込まれる。",
+   "tag": "AI",
+   "nk": "Sakana AI 防衛 自衛隊",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWWlNU2JHN3l6dHg1bHQ3WWhNZUNLekV5ZHdIWWJHYjFqbW5jbVJ2SjA0LXVoYlJHREpJc3YtaGtZS01KRmJfTlhUT09UZFE?oc=5"
   }
  ],
- "ai": false,
+ "ai": true,
  "date": "2026-11-28",
- "generated_at": "2026-11-28T16:48+09:00",
+ "generated_at": "2026-11-28T16:49+09:00",
  "stats": {
   "candidates": 86,
-  "to_ai": 44,
+  "to_ai": 45,
   "x_read": 0,
-  "tokens_in": 0,
-  "tokens_out": 0
+  "tokens_in": 5790,
+  "tokens_out": 2317
  }
 }
