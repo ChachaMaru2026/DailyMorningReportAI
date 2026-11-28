@@ -29,17 +29,43 @@
     "url": "https://asia.nikkei.com/politics/taiwan-votes-for-thousands-of-officials-with-all-eyes-on-taipei-mayor-races"
    },
    {
-    "title": "日経平均株価 終値は1633円安の5万7011円 AI投資の採算性懸念で - ABEMA",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vRURhdXN2bW5EMl85Z2FGM002WVlpUkZuWkpuLUJQSGV4cTNfdkIzenNWQ2pHdVlhN1NPRFhyTWQyNzEySjhNR2xaRjl3bTctRXl2ejJyUkJXckU?oc=5"
-   },
-   {
     "title": "日経平均株価の指数情報・推移 - Yahoo!ファイナンス",
     "source": "Googleニュース 日経平均",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5"
+   },
+   {
+    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - BusinessToday Malaysia",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnE2TmNJSDdzd1ZXemRjTlNkWmZndDhzckRMTXBOUU5DdHR4Y3dxa0N1RHp4RXM5ckNZTFkzTldXOVlscThEcWJJcmdtSFR3VWdpX1lTU2pNT1ZUX2IyeTdQN0xqUHVhazR1TERBbEJnMV9fdVM2bWR1OGNZckp0b2V1NzZVRll0ZXBhOG9yUjhTNUVDcVhTaDRJcjc?oc=5"
    }
   ]
  },
+ "governance": [
+  {
+   "title": "AI法改正案 概要まとまる 重大事故時“報告義務”など（ABEMA TIMES） - Yahoo!ニュース",
+   "summary": "",
+   "why": "",
+   "tag": "ガバナンス",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cXVZWVVYNFA0WEh1N2hMbE9fSGdBeUVPX1NaQk1MTjN5X0g1Y1pBMTd3MmpTN2lzdkdHcUJXR3pzcnZKVURwNU9IZmxzTEQ1bXZsQldQNmVZVVlSUE84NDk1REpmNE56TlhsVy1lcFZTSjRxcThURFZPUjNZOWM?oc=5"
+  },
+  {
+   "title": "AI法改正案 概要まとまる 重大事故時\"報告義務\"など - Howl.Link",
+   "summary": "",
+   "why": "",
+   "tag": "ガバナンス",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE90QkNUczRybG1SZDU5aXFPNkpTX3BGSUk4bkdOYmhXd1Q3YnZoOVQxOV9NejNVbi1laWRN?oc=5"
+  },
+  {
+   "title": "問われる人間関与の実効性 自衛隊ＡＩガバナンス―防衛省 - 時事ドットコム",
+   "summary": "",
+   "why": "",
+   "tag": "ガバナンス",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5ZZTVwRkMyZEE0STA3Zi1CN1NiUEg4UGhscWttR0F0ZVNqZXFlek9udHhGcnZ3RHdpX0ZaM0VzdW9BQlJlc3BVNmRaS29pTVpqYzBTVWV4YnFyZlh4c19qSzZuaw?oc=5"
+  }
+ ],
  "items": [
   {
    "title": "サンプル投稿：エージェントのオーケストレーションは『役割分担＋検証役』が肝。単体で全部やらせるより安定する。",
@@ -58,6 +84,14 @@
    "url": "https://x.com/i/web/status/101"
   },
   {
+   "title": "生成AIが授業の話し合いを支援する「協働学習ボード」を2027年度に提供へ〜スタディポケット - 教育家庭新聞",
+   "summary": "",
+   "why": "",
+   "tag": "AI",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xeW05MUxhbnZSX2NPNTM1eEZzRWdPejJpOWVkUU40RHVaRnFfMEJtU282cGRnTS1qY2hlVEJoVlVHdVhaSnNJaEdkbU5ZUkJObnVj?oc=5"
+  },
+  {
    "title": "Sakana AIが防衛特化子会社「Sakana Defense」設立、自衛隊指揮統制AIなど体制強化 - ビジネス+I",
    "summary": "",
    "why": "",
@@ -72,14 +106,6 @@
    "tag": "AI",
    "source": "Googleニュース 生成AI",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MWGkxV2JLZVRydWZ1MHl6eWpadVh6Y0FmX3VmXzNPblRjT3dhVkpaX2FJQnA2VjdKRlVvbW43cEJNaVVJaWpVZW9aRllZRWJzT0FjSi13?oc=5"
-  },
-  {
-   "title": "生成AIが授業の話し合いを支援する「協働学習ボード」を2027年度に提供へ〜スタディポケット - 教育家庭新聞",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1xeW05MUxhbnZSX2NPNTM1eEZzRWdPejJpOWVkUU40RHVaRnFfMEJtU282cGRnTS1qY2hlVEJoVlVHdVhaSnNJaEdkbU5ZUkJObnVj?oc=5"
   },
   {
    "title": "98%が使う生成AI。Z世代が友人に言えない本音を「AIに預ける」切実な理由（Masumi｜ライター） - エキスパート",
@@ -124,10 +150,10 @@
  ],
  "ai": false,
  "date": "2026-11-28",
- "generated_at": "2026-11-28T15:48+09:00",
+ "generated_at": "2026-11-28T16:19+09:00",
  "stats": {
-  "candidates": 47,
-  "to_ai": 29,
+  "candidates": 59,
+  "to_ai": 35,
   "x_read": 0,
   "tokens_in": 0,
   "tokens_out": 0
