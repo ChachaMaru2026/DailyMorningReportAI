@@ -1,142 +1,114 @@
 {
- "headline": "AI株の反発でNasdaqが19ヶ月ぶりの好週、市場はAI需要回復を再評価",
+ "headline": "NVIDIA騒動で市場が国債見直し、AIの実装フェーズへの転換シグナル",
  "market": {
-  "mood": "強気",
+  "mood": "様子見",
   "points": [
-   "S&P500が19ヶ月ぶりの好週を記録し、AI株が反発。市場はAIセクターの成長期待を取り戻しつつある",
-   "シカゴ日経平均先物が大幅高（1625円高の5万8970円）で、日本株も上昇に転じる兆し。国内機関投資家のAI関連への買い直し開始か",
-   "ただし個別には不安定（キオクシア等）で、業績と規制環境の見極めが急務。AIガバナンス強化は市場心理に影響"
+   "NVIDIA関連の市場反応が国債売却につながり、金利上昇圧力が生じている。AIインフラ投資の実装段階への移行を示唆",
+   "企業のAI活用が進むにつれ、単なる期待値から実装効果の検証へシフト。収益貢献の確実性が問われる局面",
+   "AI関連銘柄と国債市場の連動が強まり、マクロ環境の変化に敏感。金融機関の資産配分判断にも影響"
   ],
-  "nk": "AI株 Nasdaq 相場",
+  "nk": "NVIDIA 国債 AI投資",
   "sources": [
    {
-    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - BusinessToday Malaysia",
-    "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTnE2TmNJSDdzd1ZXemRjTlNkWmZndDhzckRMTXBOUU5DdHR4Y3dxa0N1RHp4RXM5ckNZTFkzTldXOVlscThEcWJJcmdtSFR3VWdpX1lTU2pNT1ZUX2IyeTdQN0xqUHVhazR1TERBbEJnMV9fdVM2bWR1OGNZckp0b2V1NzZVRll0ZXBhOG9yUjhTNUVDcVhTaDRJcjc?oc=5"
-   },
-   {
-    "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks R",
-    "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2lOTVBlRXZFWDg2SUQ0MDVYejFLUUxDQUNXSEx4b2EwU2ppMThRMHpEbE4xejFXeDUwcGp5eWVrd3NtVl95NV84STE5d3hfTGt5N0dSNWFQR1pSbmVKRjNHekhwZ3lSZ2hrUG56YkpIRlNvMThPMV96VDVMZ1BhMlpFX2kzVjBISW00ZEIyZnY3R1BIVFpnYlpxZTZwZmVUY3k0aWZfVkx2Y1haVzBvTzl2ZGtMWGdlS1dkdlNJX0pVUnlPWVF6bFZOQTFvRDRFN2toWjZ2eWtNcWNMdTBSVDd3?oc=5"
-   },
-   {
-    "title": "シカゴ日本株先物概況・27日 日経平均先物は1625円高の5万8970円 - 日本経済新聞",
+    "title": "NVIDIA騒動で市場が国債見直し、「ひつじ辛抱」のシグナルか - 日本経済新聞",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJRWtWaHJpSDRuU2w4Rk45WTBldlZGeEZnZDRpckdkU1JTU05Mc3pNM1F3R25YWVNPOFlIRDNiRV9Qdkp0WlhwR2cxRDhRSWZoSGFHVjZnOHdBWEV6ekdTMmx2clNsekJNRjhOQg?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbk9hYmM2dTRXSkhvNjBTYUVKZWFsWWpqVXJ5R0duVzg2TndqdjVjZnk2bzllSzdjMXcxXzZtTHNWQWxPUVV3S0U2em96eUUyWlNSS1FBSy0wOEkxODV4WVhncllLWk5Ca2dlMg?oc=5"
    }
   ]
  },
  "governance": [
   {
-   "title": "AI法改正で重大事故報告義務化へ",
-   "summary": "政府がAI法改正概要をまとめ、重大事故時の報告義務や罰則を導入。海外勢にも適用される見通し。国内企業のコンプライアンス体制整備が急務になる。",
-   "why": "金融機関のAI活用案件は、今後事業影響の重大性評価や事故報告体制を審査要件に組み込む必要が高まる。規制先読みが競争力の差に。",
+   "title": "日本のAI法改正で重大事故時の報告義務化",
+   "summary": "日本国内のAI法改正案がまとまり、AIが重大事故を引き起こした場合の報告義務が盛り込まれた。金融機関でのAI活用審査時にも報告体制の整備が必須になる見通し。",
+   "why": "社内AI案件の審査基準にリスク報告フローを組み込む必要が生じる。規制先行を見据えた内部ルール整備が競争力になる。",
    "tag": "ガバナンス",
-   "nk": "AI法改正 報告義務",
+   "nk": "AI法改正 報告義務 金融",
    "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11cXVZWVVYNFA0WEh1N2hMbE9fSGdBeUVPX1NaQk1MTjN5X0g1Y1pBMTd3MmpTN2lzdkdHcUJXR3pzcnZKVURwNU9IZmxzTEQ1bXZsQldQNmVZVVlSUE84NDk1REpmNE56TlhsVy1lcFZTSjRxcThURFZPUjNZOWM?oc=5"
-  },
-  {
-   "title": "AIエージェント自律化に伴うガバナンス技術化",
-   "summary": "自律性の高まるAIエージェントに対し、技術的なガバナンスが求められている。単なるルール作りでは実効性が不足する現実が浮かび上がる。",
-   "why": "エージェント型AI導入を検討する際、単なる内部ルール設計では不十分。技術側での検証・監視機構の実装コストと効果を財務審査に含める必要がある。",
-   "tag": "ガバナンス",
-   "nk": "AIエージェント ガバナンス",
-   "source": "Google News AI governance",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZm1CUDNGTVJrQm5WMWd0RXVaY3d2ekxnWTNtSDJIMnZXQkJCZ3o4RmhGcEQzWlFfVjJyNEVpTjU2U3htdUVjUHpPSzZRYkZaYUZOc3lVbkY0N25KT1RDZmVsanE1ZFRPcVBzREFfQmRUM0l1U2RlTkhDQktTMm9uaS1LeWc0dHQ4OGlJZEdqcTdra3pGUjJEWHBvY3N6UQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82TmY3QjVlQ01DWF9TU0FUeVozdUstU1ZUZVZwaEhvT2ZDRlloSHJ6MDZDdXl6OWd2azktVkxEdUpCaE1saGZQZGdhWTVFeExyeHdLOXJfbVpfM0k?oc=5"
   }
  ],
  "items": [
   {
-   "title": "リーマン予想の証明主張からAGI論争",
-   "summary": "AIがリーマン予想を証明したという主張が話題に。超知能（AGI）の実現可能性や時期についての議論が加熱。数学的難題の解法が技術進化の目安となる。",
-   "why": "AGI到来時期の推定は、10年単位のキャリア設計と投資戦略の根拠。市場心理に大きく影響する。",
+   "title": "AGI到来時に企業価値の大半が消滅する可能性",
+   "summary": "Leopold Aschenbrennerの分析では、超知能AIが誕生すれば大多数の企業が価値を失う一方、AI研究機関の収益は2027年末までに年率1兆ドルを超える。産業全体の再編が不可避。",
+   "why": "キャリアと資産形成の双方で、AGI時代の生存戦略を今から構築する必要がある。職種選択と投資判断に直結する情報。",
    "tag": "AI",
-   "nk": "リーマン予想 AGI",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2al9ldlNUeVB3V01RNERlRGVuOVZNeDBKMnBEQ1JkWE1GcTVIZ1NJeUQ5NFU1Ny1NUzQtMnBxblB0enZRQWZINW9BVU94cG5SNVdsejJ6YzA3Y3Q5SjMzSGxRMzBOVmFVdmFES0NmTjRGUTRGcEE?oc=5"
+   "nk": "AGI 企業価値 産業転換",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQSlV0REE4VVJHSlQyRW1RMVVfT05zbnM5bXhlVV9TbXF6RTAwWkY4Z3pjd2xYSjM3aVhDQlZtN09tTWNfQ3BIS3lIT3V5NnRUeS1BQjZSWFBUaFJZMlFYeGVHN0tMVVBIa1pZUlVDLUY1MGRpeEN2NlBnblp3OWZEZS04WThPQ2ZqT0lqd3JHNENNNWs1VXQzWlE4alpyVDNfdmxIM0RnOW5MTUpBaDBmTjZUTk5iZVRyWVNlOXBIQi0zX19wcUFSVVNjUDNPR2VWVE9zX1BEMkJzQW81QXJITldKSW9teFcyU1laMmw5MjBYa2x5OHJVRGZ3ZXJvODJ6eTY3YW43ZnExWUY3MWJpRU4ycVRWREYzUVE0NC1ZZ29DWWR3YUZEa1dsYlV6WjVpWmk3Tg?oc=5"
   },
   {
-   "title": "Copilotの財務スキルが25種類超に拡張",
-   "summary": "Microsoft Copilotの金融・会計機能が先行利用で4.4万回呼び出され、数週間要する業務が数時間に短縮。金融部門での生産性革新が現実化。",
-   "why": "金融機関内での事務作業効率化は直結する成本削減。同時に不要スキル変化の予測データになり、人材再配置計画に必須。",
+   "title": "AIエージェント実装の新パラダイム：スキル・ループ・ハーネス",
+   "summary": "AIエージェント開発の潮流が、スキル設計・自律ループ・ハーネス機構の3要素に統一されつつある。業務自動化の実装モデルが標準化に向かっている。",
+   "why": "金融機関でのAI活用案件が実装段階に入る際、このフレームワークに基づいた提案評価が必要。ベストプラクティスの認識が審査効率を上げる。",
    "tag": "AI",
-   "nk": "Copilot 財務",
+   "nk": "AIエージェント 業務自動化",
    "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBtamVreHBkZmtSQnBCV193UnZLMkRrX00xYW5WQndJSEFUeHVIQW5hR19KZ282ejBuM3RyOXI0WERRdw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTVZXZktqaVJ3VlJUVzgzVGtYWGhmREg5Zk5hSG5CUElYenVVbjFRR2pkWElBZExiVGdHMmpkOHI5M0hHcHR4LXJXd3k0RHd0UVZ5aVllbEttSFpGVGFR?oc=5"
   },
   {
-   "title": "電通3000人のGemini使いこなし研修開始",
-   "summary": "電通が生成AI（Gemini Enterprise）導入後、実務活用できる人材育成に3000人規模で着手。現場での生成AI活用推進を組織的に加速。",
-   "why": "金融機関でも同様の人材育成が必須課題。競合他行の研修内容や習得期間は、採用・異動戦略に影響。ベンチマーク情報として価値高い。",
+   "title": "SaaS終焉論の行方：AIとSaaSの関係性を再検証",
+   "summary": "ITRの国内ソフトウェア・クラウドサービス市場調査で、AIエージェント台頭下でのSaaS市場の動向が判明。2029年度までの見通しは、SaaS終焉ではなく役割変化を示唆。",
+   "why": "金融機関のシステム投資判断や、既存ソフトウェア資産の価値評価に直結。AIとSaaSの共存パターンの理解が経営判断の質を高める。",
    "tag": "AI",
-   "nk": "生成AI 人材育成",
+   "nk": "SaaS AI エージェント",
    "source": "ITmedia AI+",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news038.html"
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html"
   },
   {
-   "title": "PwC8.5万人への批判的思考力研修",
-   "summary": "PwCがAI時代の必須スキルとして8.5万人向けに批判的思考力研修を展開。AIの出力を検証・判断する人間スキルを全社的に強化。",
-   "why": "金融の審査職では批判的思考がAI時代も不可欠。他金融機関の研修カリキュラムを参考にした能力開発投資が、組織競争力を左右する。",
+   "title": "Excel依存からの脱却がAI時代の必須課題",
+   "summary": "DXとAI活用の障壁となる企業のExcel依存。現場の反発や既存業務慣行を乗り越えた企業の事例から、脱却のカギが浮かぶ。業務改革がAI導入の前提条件。",
+   "why": "金融機関のAI案件審査で、既存システムとの統合リスクを見極める必要がある。Excel依存が深いほど実装コスト・期間が増加する現実は業務価値評価に不可欠。",
    "tag": "AI",
-   "nk": "批判的思考 AI研修",
+   "nk": "Excel DX AI活用",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/29/news002.html"
+  },
+  {
+   "title": "AIに雇用を奪われるのはAIと無関係な職業から",
+   "summary": "北京大学国家発展研究院の研究で、AI技術と直接関係のない職業ほどAIによる雇用喪失リスクが高いことが判明。職種の再評価が急務。",
+   "why": "自分のエンプロイアビリティを判断する際の重要な指標。伝統的スキル依存の職種ほど危機にさらされている実態を知ることで、学び直し戦略の優先順位が変わる。",
+   "tag": "AI",
+   "nk": "AI雇用 職業転換 スキル",
    "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOa2ctMEZOYmthZkpNYld6ZFA5ejN6QzFlSGRDcFlRQXMzMmg1Rm84NjBzNDhTa3FoUVl2OEQtVno5YTg5emxjYTBkSnp1WlcyTkxicjlreHdpc1hIY01LTmdUZ1FBeTJwano1ZEtibURVV2stRmM3UjlVaE5tTzdlWkt5WmhVM1hXdE1EUm9n?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LVmtOeWZwazRhSlhSYjhGb3kwNTZGQXozTkJPYTRCUmZGNDVvc1NhdTN6anpIWU1FYnFZSFRuTVVPX0dKcHhibEVaNG1LaTRpaWFEdVVWa0ZIWnNkV2V1cGY0cVFFZw?oc=5"
   },
   {
-   "title": "アマダと日立、AIエージェント実装で保守高度化",
-   "summary": "製造業でAIエージェントとフィジカルAIを組み合わせ、工場自律化と保守サービス高度化を実現。B2B向けAI活用の具体例が出現。",
-   "why": "金融機関からの顧客企業へのAI活用支援提案の具体例。エージェント型AIの産業への波及を先読みし、融資・投資判断の参考になる。",
+   "title": "生成AIが金融詐欺の準備期間を数ヶ月から数日に短縮",
+   "summary": "楽天証券の情報漏えいを受け、生成AIが詐欺準備期間を劇的に短縮する実態が指摘された。金融機関のサイバーリスク対策が急速に高度化を求められている。",
+   "why": "AIガバナンスの一部として、セキュリティ脅威の進化速度を組織全体で認識する必要がある。旧来の防御体制では不十分な時代が到来している。",
    "tag": "AI",
-   "nk": "AIエージェント 製造業",
-   "source": "ITmedia AI+",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/27/news050.html"
-  },
-  {
-   "title": "AI導入効果を「コスト削減」から「ビジネス変革」へ",
-   "summary": "AI導入時の期待値が「業務コスト削減」に偏りがち。ITRの調査指摘では、ビジネス変革に結び付ける期待設定の見直しが経営課題。",
-   "why": "金融機関のAI案件審査では、コスト削減のみの提案は将来価値が限定的。変革シナリオの構想力が、今後の事業成長機会を見極める鍵。",
-   "tag": "AI",
-   "nk": "AI導入効果 ビジネス変革",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2611/27/news025.html"
-  },
-  {
-   "title": "AI時代の人材マネジメント（経団連発表）",
-   "summary": "経団連が2026年11月に「AI時代の人材マネジメント」の指針をまとめた。企業の人事戦略転換が整理される動き。",
-   "why": "国内大企業の人材マネジメント方針が明文化される。金融機関の採用・配置戦略も再検討が迫られ、自行の組織設計に直結する参考資料。",
-   "tag": "AI",
-   "nk": "人材マネジメント 経団連",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hQ3A0YndIZTVUSVRBUFBoaEhLQXlhaHc2cmQyaC02NXVFUHdBWUo0NDdBR1B2NWdrV2ZwYWFzNFdyWWZJNS1xOFNOQ3IwOGdjRXdtY2pMSUkxRW84ckI3dWF4WkIzUmdWME9R?oc=5"
-  },
-  {
-   "title": "Anthropicの安全性理念が超知能開発競争で揺らぐ",
-   "summary": "「安全性重視」で知られるAnthropicが、超知能（AGI）開発競争の中で方針転換の兆し。AIの安全性ガバナンスの業界標準が流動化している。",
-   "why": "規制当局やガバナンス設計の参考にしていたAnthropicの方針変化は、金融機関のAI安全基準再検討を促す。ガバナンス枠組みの時代遅れリスクが顕在化。",
-   "tag": "AI",
-   "nk": "Anthropic AGI安全性",
-   "source": "ITmedia AI+",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2611/27/news035.html"
-  },
-  {
-   "title": "Sakana AI、防衛特化子会社で自衛隊AI開発加速",
-   "summary": "Sakana AIが「Sakana Defense」を設立し、自衛隊向け指揮統制AIなど開発を強化。公共セクターのAI活用が民間企業を巻き込む形で拡大。",
-   "why": "防衛・国防分野のAI需要が顕在化すると、政策立案と融資判断に影響。地政学リスクに対応したAI活用が進展する見立てが、産業シナリオに組み込まれる。",
-   "tag": "AI",
-   "nk": "Sakana AI 防衛 自衛隊",
+   "nk": "生成AI 詐欺 サイバーセキュリティ",
    "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1mWWlNU2JHN3l6dHg1bHQ3WWhNZUNLekV5ZHdIWWJHYjFqbW5jbVJ2SjA0LXVoYlJHREpJc3YtaGtZS01KRmJfTlhUT09UZFE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdUl1TkFORmM0VW1OWTVBZkkzZFE4Q2Zqd0dtY0VpeWhnZW9BQUI5WVRtNUhJdXlYZ0w5YmNBdkVIMjMwQmJyempObDhwcFM2YjR3el9Rd1VnTmRtSVN6M0hFYUx5eEhvak80MjBIZmZrZXZqQmhQWHlsOFpDeDZmbm1BYUdaRFkx?oc=5"
+  },
+  {
+   "title": "SpaceX衛星網がAGI時代の計算リソース基盤に",
+   "summary": "FCC承認により、SpaceXは100万衛星の配置を進める。宇宙データセンター構想でAGI到来時の計算資源を先制確保する戦略が浮かぶ。",
+   "why": "AGI競争がインフラ・スケール競争に移行していることを示唆。AGI企業の勢力図は、計算能力の物理的支配をめぐる戦いになる可能性がある。",
+   "tag": "AI",
+   "nk": "SpaceX AGI データセンター",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVHhQWFowVkFhanFiaWNCTG5GRXh6dmhLMU9jbm1NS0ZNYkl1NFdzd1g1UVFuVmhzM2FMd2tXT3J5THl0U0ZNa1A1WTNUR2hIa2FWREFWbXZ2NWZaOGwzZE83RTJma0Vyc1lVa1hhQmpiREpscktKNU4tZDRRYmNyc25uaFQydlRxNVEzRS1XMU9seGE1d0JLdQ?oc=5"
+  },
+  {
+   "title": "AIは雇用を奪わず再スキルで新規雇用を創出",
+   "summary": "Diego Castresanaが主張するAIと雇用の関係性：AIは人員削減ではなく、再スキル施策で新しい職業機会を生み出す。歴史的には技術革新は雇用総数を増加させてきた。",
+   "why": "AIが雇用危機をもたらすという恐怖論との対立軸。個人のキャリア展開と組織の人材戦略において、どの見方が妥当かの判断材料になる。",
+   "tag": "AI",
+   "nk": "AI雇用 再スキル 職業創出",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd0tQcVJRenBXbVBjbXhHUzh6RlZEb29Xd1lYY1F2NjJFbGlwUmFvcnctYWVHWTB2RTVyQzlTMmNJUXRSLWlqbzJyT29OMW5zWnhnOFFna1diVkJ4MGFsUGtjbDRMZUlHN3Y5ZTY1S05Ldlo1NUZPNDIwcDlpd2dPRngwRjJXc3hOTEFZNFdHc3ZnTGxXZlZvRHRQcmVTMnhudnlienNRdUh2ZXllQ2ZXazBmYw?oc=5"
   }
  ],
  "ai": true,
- "date": "2026-11-28",
- "generated_at": "2026-11-28T16:49+09:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T11:24+09:00",
  "stats": {
   "candidates": 86,
-  "to_ai": 45,
+  "to_ai": 39,
   "x_read": 0,
-  "tokens_in": 5790,
-  "tokens_out": 2317
+  "tokens_in": 4780,
+  "tokens_out": 1930
  }
 }
