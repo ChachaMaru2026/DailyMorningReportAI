@@ -15,11 +15,11 @@
 <style>
   :root {
     --bg: #f6f3ee; --card: #ffffff; --ink: #1d1d1f; --sub: #6b6b70; --line: #e6e1d8;
-    --accent: #2f5d50; --ai: #2f5d50; --mk: #8a5a1f; --x: #3c4a8f; --gov: #7a3e6e; --done: #b9b4ab;
+    --accent: #2f5d50; --ai: #2f5d50; --mk: #8a5a1f; --x: #3c4a8f; --gov: #7a3e6e; --beauty: #a24a5e; --done: #b9b4ab;
   }
   @media (prefers-color-scheme: dark) {
     :root { --bg: #16171a; --card: #202226; --ink: #ecebe8; --sub: #9a9aa0; --line: #2e3035;
-            --accent: #8fc3b2; --ai: #8fc3b2; --mk: #e0b071; --x: #a9b4f0; --gov: #e3a6d6; --done: #55575c; }
+            --accent: #8fc3b2; --ai: #8fc3b2; --mk: #e0b071; --x: #a9b4f0; --gov: #e3a6d6; --beauty: #f0a3b4; --done: #55575c; }
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body {
@@ -45,7 +45,16 @@
   .tag { font-weight: 700; letter-spacing: .03em; }
   .tag.AI { color: var(--ai); } .tag.市場 { color: var(--mk); } .tag.X { color: var(--x); }
   .tag.ガバナンス { color: var(--gov); }
+  .tag.美容 { color: var(--beauty); }
   ol.gov { margin-bottom: 20px; }
+  ol.beauty { margin-top: 0; }
+  ol.beauty li { border-left: 4px solid var(--beauty); }
+  .todo { margin-top: 8px; padding: 9px 11px; border-radius: 10px; font-size: 14px;
+          background: color-mix(in srgb, var(--beauty) 9%, transparent); }
+  .todo b { display: block; font-size: 11.5px; color: var(--beauty); letter-spacing: .04em; margin-bottom: 2px; }
+  .badges { display: flex; gap: 6px; margin-top: 8px; }
+  .badge { font-size: 11.5px; color: var(--sub); border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; }
+  .badge.研究 { color: var(--beauty); border-color: var(--beauty); }
   ol.gov li { border-left: 4px solid var(--gov); }
   .num { margin-left: auto; font-variant-numeric: tabular-nums; }
   h2 { font-size: 16.5px; line-height: 1.5; margin: 5px 0 4px; font-weight: 650; }
@@ -94,6 +103,8 @@
   <ol id="govList" class="gov"></ol>
   <div class="section-label" id="picksLabel" hidden>今日の注目</div>
   <ol id="list"></ol>
+  <div class="section-label" id="beautyLabel" hidden style="margin-top:22px">美容 ─ お金をかけずにできること</div>
+  <ol id="beautyList" class="beauty"></ol>
   <div class="end" id="end" hidden><strong>今日はここまで。</strong>続きはまた明日。</div>
   <footer id="footer" hidden>
     <span id="stats"></span>
@@ -148,8 +159,10 @@
     }
     var gov = b.governance || [];
     var items = b.items || [];
-    var total = gov.length + items.length;
-    // 読んだ印のキー：ガバナンスは "g0"、注目は 0 のように区別して保存する
+    var beauty = b.beauty || [];
+    var total = gov.length + items.length + beauty.length;
+    var basisLabel = { "研究": "研究で確認", "専門家": "専門家の意見", "体験": "個人の体験" };
+    // 読んだ印のキー：ガバナンスは "g0"、美容は "b0"、注目は 0 のように区別して保存する
     function fill(listId, arr, prefix) {
       var list = $(listId);
       list.innerHTML = "";
@@ -164,6 +177,10 @@
           '<h2>' + esc(it.title) + '</h2>' +
           (it.summary ? '<p class="sum">' + esc(it.summary) + '</p>' : '') +
           (it.why ? '<p class="why">' + esc(it.why) + '</p>' : '') +
+          (it.action ? '<div class="todo"><b>今日からできること</b>' + esc(it.action) + '</div>' : '') +
+          ((it.basis || it.cost) ? '<div class="badges">' +
+            (it.basis ? '<span class="badge ' + esc(it.basis) + '">' + esc(basisLabel[it.basis] || it.basis) + '</span>' : '') +
+            (it.cost ? '<span class="badge">' + esc(it.cost) + '</span>' : '') + '</div>' : '') +
           '<div class="row"><span class="links"><a class="src" href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener">元の記事</a>' +
           nikkei(it.nk) + '</span>' +
           '<button class="read" type="button">' + (isRead() ? "読んだ ✓" : "読んだ") + '</button></div>';
@@ -184,9 +201,15 @@
       $("picksLabel").hidden = false;
     }
     fill("list", items, "");
+    if (beauty.length) {
+      fill("beautyList", beauty, "b");
+      $("beautyLabel").hidden = false;
+    }
     function progress() {
       var done = read.filter(function (id) {
-        return typeof id === "string" ? +id.slice(1) < gov.length : id < items.length;
+        if (typeof id !== "string") return id < items.length;
+        var n = +id.slice(1);
+        return id[0] === "b" ? n < beauty.length : n < gov.length;
       }).length;
       $("progress").hidden = !total;
       $("count").textContent = done + " / " + total;
