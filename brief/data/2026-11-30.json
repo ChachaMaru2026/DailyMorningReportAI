@@ -1,0 +1,159 @@
+{
+ "headline": "AI株調整局面で市場は米国株高を支えに底堅い展開、オートデスク鉄道設計など実装進む",
+ "market": {
+  "mood": "強気",
+  "points": [
+   "米国株高がアジア株を支え、AI株の買い戻しが入る状況。日経平均は底堅い値動きで、調整一服の兆し",
+   "エヌビディアCEO公聴会など規制動向への警戒は残るが、市場全体の需給は堅調。配当再投資も支援材料",
+   "金融機関のAI活用（参天製薬のコパイロット導入）など実装事例が増え、AI市場の実質的な価値創造が投資家に認識される局面"
+  ],
+  "nk": "日経平均 AI株 米国株",
+  "sources": [
+   {
+    "title": "日経平均、エヌビディアCEO公聴会次第で5万5000円割れも AI株の調整深まるリスク - BigGo ファイナンス",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GVXgxR3BGVmEtX2RPYVdWYzd4NG10ZUNOQ3IyWVhzMU9FekYwZEMxMEtlMjkyUl9DZFJUNFdCR0FMbEdrbkc3N0tmeTd5UGRLZjRkejVweEpuQ1RxNmxaWFVoZmx5eXBRODhUMl96cC1JaTZV?oc=5"
+   },
+   {
+    "title": "今日の株式見通し＝底堅い、米株高が支え ＡＩ株に買い戻し - Reuters",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONC1rSzU3OVFlRzhSOXFCVnNwd3NLdnZjazRaVFFjQjZEclhqdUdxdlBBdThGdkdVbk8tNTl0eFJ5SFVMWnhpdkpJeGlQMXRlQTNpT3JKdnlSWGJIcG1aVWh3YVNnR04yYjl3ZEtZSkk4Q3R1RzcweTIxcExDQWRJYVU3M2VBMGs2RjkyUUpqRGw?oc=5"
+   },
+   {
+    "title": "日経平均株価、米株高が追い風 配当再投資も支え（先読み株式相場） - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFT016eVJ2VTN4dUxQSzZOckV4eG5jTVN1VTZmT3llOW9MNDlQbkVnYlFkSkxuVFpDamJvMVRPQ1RBaHQwZTE5dW0tSVhIZmFPWEZKNmVZZjhPMkdzemE5b2MzcnExU1pyNGVVQw?oc=5"
+   },
+   {
+    "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap - Bloomberg.com",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHNvMndKSWJRSklyMW01NmZlOVVfRkVyR05HS0pvT3VEVzNldmM1dmc3UG5vQV94S2F2SkVDVWZrdHBnZXNFQ3hwNVFEZjZjbTBXOVR0dTdQOXlfVDdXTmFyd2hoRThFVlNkX2tfb3hrV0hGU2Y4TFFFRXNaa1NaZG93TGdybFlvZnl4WHhERjdKdXVV?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "CrowdStrike、約6兆9800億円でZscaler買収へ",
+   "summary": "EDR・ゼロトラスト・AIセキュリティを統合し、セキュリティ業界が再編。AIが高度化する中でセキュリティの統合管理が必須化する流れを象徴",
+   "why": "自社のAI活用で、エージェント化によるアクセス権限拡大に伴いセキュリティ統合の重要性が急速に高まる",
+   "tag": "ガバナンス",
+   "nk": "CrowdStrike Zscaler セキュリティ",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUmE4NF8wMnVYNDVfb0NHSkZvWUc1dWhnazhvaWZ2a3R0NWpYSGhYazhWUTZCOUVDal9sMTgwbVhwcXBlSUhTMng3cHNjUDVURzdHRHg1ODVFX3dHeVVyY0k3X29XdzMwNEdIdTZyZTdwNjE0WjRWc01LN1lLU0JuVzBoWGlkQVp1WnNVZUdtaXFWYW85R1RPQTl0MnNLV1Y3a2c?oc=5"
+  },
+  {
+   "title": "AI法に間接罰妥当、内閣府が報告案",
+   "summary": "日本のAI規制で事業者への間接罰導入が検討される。規制側が実装の実効性を重視し始めた段階",
+   "why": "金融機関内のAI活用審査で、単なる社内ルール以上に法的責任ラインの明確化が急務になる",
+   "tag": "ガバナンス",
+   "nk": "AI法 規制 間接罰",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwbjg5dG5CdWlIVElZVW9sdlVvTEdsd3JsTHNvd3NXYm5iNUluQU9MaDFXazNma0RORXBESTVfcWZZUl95LTNWbzdvSTRNenVnSjBrUUFpc2Q?oc=5"
+  },
+  {
+   "title": "AI法改正へ、事業者の報告義務化を検討",
+   "summary": "検討会がAI法改正で事業者への報告義務化を提言。規制が従来の事後対応から事前報告体制へシフト",
+   "why": "AI案件の審査・ガバナンスで、今後は規制機関への報告体制構築が社内ルール同様に必須要件になる",
+   "tag": "ガバナンス",
+   "nk": "AI法改正 報告義務 事業者",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81cERoX3oxbEwzYmRhSTdRcktCdV9mZ0wwekQ5STZ5ekwwMktKbGVGbi1hLV9GSXZ6VXNQMlhtTzA3cWFEdWoyNnNZcE5ZWUF1MmxHUVgwN1ROekE?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "みずほFG、5000人をAIで解雇せず再配置",
+   "summary": "みずほフィナンシャルグループが解雇ではなくAI導入に伴う人の再配置を実施。金融機関でのAI時代の雇用戦略のモデルケース",
+   "why": "金融業界のAI導入で雇用維持の実例が出ることで、同業他社の人事戦略・コスト圧力が変わる可能性がある",
+   "tag": "AI",
+   "nk": "みずほ AI 再配置",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQks5bmVjRmN1cmdWcDJ2a2dycTQwem8xQkc0cFJ6cTAwc2xWNUFka1ZZSWxUZ2xBQnNJZ2dTN1RTY1pzVjBRZzBpaWhZUkJEclFZUXdyMlhXRGZvOVBRT1VMWVdnbUxkdngzcll5bzJlY3VLZ0tNbjFpODJfVDU3bXZ1ZVhPV2lWWlppc0JR?oc=5"
+  },
+  {
+   "title": "参天製薬、1年でコパイロットから4000のAIエージェント生成",
+   "summary": "マイクロソフトのコパイロット導入で約1年で4000個のAIエージェントを生成し、ROI黒字化を達成。現場主導の導入モデルが機能した事例",
+   "why": "金融機関でのAI活用で、企業全体でのエージェント数・導入速度の見通しが立つようになった。費用対効果の予測ベンチマークになる",
+   "tag": "AI",
+   "nk": "参天製薬 Copilot エージェント",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html"
+  },
+  {
+   "title": "Kalshi市場で64%がOpenAI的AGI、2030年前達成と予想",
+   "summary": "予測市場トレーダーがOpenAIによるAGI発表を2030年までに確率64%で起きると予想。市場参加者の間でAGI到来の時間軸がより短期化している",
+   "why": "AGI到来時期の市場的コンセンサスが形成されつつあり、今後10年間のキャリア・スキル・資産戦略に直結する",
+   "tag": "AI",
+   "nk": "AGI OpenAI 予測市場",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDdMaDB4aWhfaW0ySGl6OW5yLWNMLXNfc1NmbTk2cjV4c0JjbXI1aC1ZNnVhMlBzVXoyY0lPUnZSeGNPMlFEOU82UEdVNFR4T3d0V3BYU0c3R2lKb2JWOTZIR01JQQ?oc=5"
+  },
+  {
+   "title": "Claude Codeでエンジニアの役割変化、米求人は15%増加",
+   "summary": "コーディングエージェント実用化後も米ソフトウェア開発求人が15%増加。エンジニアの仕事がなくなるのではなく役割が変わる。現象が起きている",
+   "why": "AIエージェント化で職が消滅するのではなく変化する実例。自分のスキルの再構成可能性が示唆される",
+   "tag": "AI",
+   "nk": "Claude Code エンジニア 求人",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2611/30/2000003515/"
+  },
+  {
+   "title": "企業の生成AIコスト5割超が前年比増、エージェント普及と従量課金が背景",
+   "summary": "企業の生成AI支出が5割以上増加。エージェント普及と従量課金モデルの組み合わせで利用量・コストが飛躍的に増加している段階",
+   "why": "AI導入後の実運用では当初予算を大幅に超過するリスクが顕在化。案件審査時にコスト管理・スケーリング戦略の検証が必須",
+   "tag": "AI",
+   "nk": "生成AI コスト エージェント",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBHZWJObElwSExLOXFhdlUyUmtLQ1FycFdLWnR4NW9yTTM5UFYzejVSZGo3WFdzb21zX2Z4UWYxbjdwQ2pIaV9qa3RIZ2F6d2d4bHFfa3gtWlBoMzE5QW9yb2hUVQ?oc=5"
+  },
+  {
+   "title": "オートデスク、鉄道設計で点群からAI支援へ3層技術戦略",
+   "summary": "オートデスクが点群データからAIで設計モデルを自動生成・最適化する鉄道設計技術を展開。インフラ業界でのAI実装が具体化",
+   "why": "金融機関が融資・投資対象を評価する際、インフラ業など実装事例が増えると投資対象の価値判断基準が変わる",
+   "tag": "AI",
+   "nk": "オートデスク 鉄道 AI設計",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news003.html"
+  },
+  {
+   "title": "AIがもたらすギガワット資本主義、電力調達が競争力を左右",
+   "summary": "AI企業の消費電力が激増し、電力調達戦略が競争力の分け目に。エネルギー確保が今後のAI企業の成否を決める",
+   "why": "AI市場で勝つ企業・業界がエネルギー集約的になれば、金融・投資判断基準がハードウェア・エネルギーに傾斜し、既存産業と競争構図が変わる",
+   "tag": "AI",
+   "nk": "AI 電力 ギガワット",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVhWNy0yWGxSZjB1a2NLT25Qbl9ZU1pXQ09BNFRIMWFDazFnZndkZ1A0TnFVRXBibGdsQm1FM0ZsTlJIMlNKS28xMk1QWk5qQjVVb2hTRFdhTjh4UUFRRlZadGxfTTQxTUN6ZnlZMG0zbGhrUUhRVEIzUHZTVUZ2MUk5ZjhwcDVSQmhseQ?oc=5"
+  },
+  {
+   "title": "Sakana AI、早ければ来年上場目指す",
+   "summary": "日本の生成AI企業Sakana AIが2026年の上場を目指す。日本発のAI企業がIPOに向けた段階に進む",
+   "why": "日本のAI企業がIPOを目指す動きは、国内のAI産業生態系が投資段階から上場段階へ転換する兆しで、スキルセットの国内需要も変わる",
+   "tag": "AI",
+   "nk": "Sakana AI 上場 日本",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "やりすぎ美容の落とし穴、美容皮膚科医が警告",
+   "summary": "美容皮膚科医が経験した「ケアのやりすぎで肌が悪化する」事例を紹介。多くの人が必要以上のスキンケアで肌バリアを傷つけている",
+   "action": "朝晩のシンプルなスキンケア（洗顔・保湿・日焼け止め）に絞り込み、週1回程度のパックなど集中ケアは控える。手持ちのアイテムで十分",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUthWmxleVJTQ0hXZDVaRUVBU1Zyc3FZZWJtczNCMlNsd0pFaWpTM0JXNXphcE1HQnVCU1hfMUhHUlg5UURnSUYyaFdpek1EUDUzaFdnY1NrRGVOSVFNQUQteUU3Sk45a2FWc2duT1JFSWxDdjQ4dXBNeFpXcGpnODZrYmFFc203anZXNHU2ONIBggFBVV95cUxPUjRTSWdDdV9OV0wyWUFZMUlyQUFMLXR2V1lSVVJtTTVuR1hMeldHVUdVYUFqTFg5Y01TYUlMdFZhbllBa3gtbWtBMlZZeWZncWhCMi1WZlNOY0x0LWQxeDA4Z1ZIVTFtYl9FbzJWRkl2VXlsRDlKeXBJb0YySWZsLXFR?oc=5"
+  }
+ ],
+ "ai": true,
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T09:09+09:00",
+ "stats": {
+  "candidates": 100,
+  "to_ai": 56,
+  "x_read": 0,
+  "tokens_in": 7271,
+  "tokens_out": 2228
+ }
+}
