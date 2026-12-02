@@ -1,0 +1,167 @@
+{
+ "headline": "日本政府がAI規制見直しの工程表を2027年3月までに策定へ",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "Warren Buffett関連の報道が複数あるが、市場全体の具体的な動きや指数情報は限定的",
+   "市場の短期的な方向性を示す明確な材料が不足している",
+   "地政学・産業別の報道が散発的で、市場心理を統一的に読むには不十分"
+  ],
+  "nk": "日経平均 相場",
+  "sources": [
+   {
+    "title": "Japan is 'positively changing' for drugmakers, industry chief says",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says"
+   },
+   {
+    "title": "SpaceX challenger Rocket Lab expands beyond launches into satellites",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites"
+   },
+   {
+    "title": "Papua New Guinea rejects Bougainville's push for independence",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence"
+   },
+   {
+    "title": "Warren Buffett's US-built investing culture leaves Japan legacy",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-s-us-built-investing-culture-leaves-japan-legacy"
+   },
+   {
+    "title": "Singapore Airlines, Tata back Air India with fresh $3.2bn funding",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/transportation/singapore-airlines-tata-back-air-india-with-fresh-3.2bn-funding"
+   },
+   {
+    "title": "How Warren Buffett became an oracle of Asian investment",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/life-arts/obituaries/how-warren-buffett-became-an-oracle-of-asian-investment"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "政府、AI規制見直しの工程表を2027年3月までに策定",
+   "summary": "日本政府がAI規制の見直しに向けた工程表を、2027年3月までに策定する方針を示した。急速に進化するAI技術に対応するため、既存ルールの改善を計画中。",
+   "why": "金融機関内のAI活用案件承認時に参照する規制環境が今後2年で大きく変わる可能性が高い。先制的なガバナンス整備が競争優位につながる。",
+   "tag": "ガバナンス",
+   "nk": "AI規制 日本 政策",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVDRRSHAyMmlYZ0YxZldnUExZZERmNi1acGFXUE02a2VMdjNIbWlUdk14eVhwaEJKS0M1aVdldENtNkxWTV9LMTJ4eUtvR0k1WGh4WDFMaVFDVW8?oc=5"
+  },
+  {
+   "title": "EU AI Act、ディープフェイク・非合意画像の禁止が発効",
+   "summary": "EUのAI規制（AI Act）で、2024年12月2日からヌード化アプリなど非合意画像生成の禁止が適用開始。金融機関に関わる詐欺リスク低減に寄与。",
+   "why": "規制先行地域での実例が国内ルール設計の参考になる。AI生成コンテンツの悪用防止は金融機関の顧客保護・内部統制で重要な論点。",
+   "tag": "ガバナンス",
+   "nk": "AI Act EU 非合意画像",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVMtSzNWVWVrUGxPdUFaQU9SN3RuWEhNenRBMXFjMUhPT0lvUVYtbkVQVEpHbkJlTHdBMGlldlhjME1wODhhVFRwLUVaejM4RkFHOUlKYUpSckVFWWtSYmNsRzJLWUpzakk4QTZ1aDJZTFppa0psY2Y3blhtcUF1N1hsQ0o2TlJaOVZuY3VHc1M0TjR3dEhjMmc4bXQyd3pYZ1p0WEpOX3lGd1E?oc=5"
+  },
+  {
+   "title": "AIエージェントの法的責任：誰が答えるのか",
+   "summary": "AIエージェントが独立して行動した際の法的責任の帰属が不明確な状態。企業の責任回避、規制対応の実務的な課題が顕在化し始めている。",
+   "why": "金融機関がAIエージェント導入時に最初に直面する問題。責任ラインの明確化なしに本格導入は難しく、規制整備の進展を見守る必要がある。",
+   "tag": "ガバナンス",
+   "nk": "AIエージェント 法的責任 規制",
+   "source": "IAPP（Googleニュース経由）",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFIxb2J5TThXSTNlUF9tRkVFN2NwU0FYOVphVjNvYzdOTV9Zd0pscTdYSjM1ckt1anhOM05lNlNCOVpwY1NfaGtRcU1kYWJFamROcnZQZG9xb1VITE9hWXVwMUFubUdjTkRudmo3TURobWR4RmdfNEYwRlhFN1pHNmhGZnlpclVoR0lZVXpNaGV0clV2NC14YXhwSlFtb09kWHFOZTBncHZxV2s?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "みずほFG、数千体のAIエージェント活用を構想",
+   "summary": "みずほフィナンシャルグループが、将来的に数千規模のAIエージェント展開を計画。アクセス権限・利用コスト・実行状況の一元管理体制を整備中。",
+   "why": "大規模エージェント導入時のガバナンス・コスト管理の実事例。金融機関での業務変革のロードマップになる。",
+   "tag": "AI",
+   "nk": "AIエージェント 金融 ガバナンス",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html"
+  },
+  {
+   "title": "Kong Konnect、AIエージェント管理機能を拡充",
+   "summary": "APIプラットフォーム「Kong Konnect」が、AIエージェント・MCPサーバの複雑な連携環境で、権限・認証・利用コスト・実行状況を一元管理できるツール機能を追加。",
+   "why": "AIエージェント時代の実装課題（権限管理・コスト可視化）への技術ソリューション。金融機関の案件審査時に要件定義の参考になる。",
+   "tag": "AI",
+   "nk": "AIエージェント 管理 プラットフォーム",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html"
+  },
+  {
+   "title": "組織内のAI導入ギャップ：単独では限界",
+   "summary": "Ethan Mollick氏がAI活用の組織内格差を指摘。個別のシングルプレイヤーAIでは、マルチプレイヤー環境での実ビジネス価値創出に限界がある。",
+   "why": "AI案件の事前評価で、単なる技術導入ではなく組織横断的な連携設計の重要性を示す。金融機関内での推進体制を問い直す契機。",
+   "tag": "X",
+   "nk": "AI導入 組織 ビジネス価値",
+   "source": "One Useful Thing（Ethan Mollick）",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+  },
+  {
+   "title": "Claude、MCP統合で「Skills over MCP」をベータ展開",
+   "summary": "Anthropicが、MCPサーバがスキル提供も可能にする「Skills over MCP」のパブリックβ版と、長時間インタラクティブ作業対応の「Tasks」機能正式版を発表。",
+   "why": "エージェントオーケストレーション・マルチステップタスク処理の成熟度向上。金融業務の複雑な決済・審査プロセス自動化への適用可能性が高まった。",
+   "tag": "AI",
+   "nk": "Claude MCP エージェント",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html"
+  },
+  {
+   "title": "AWS、AIネイティブなOffice製品群を発表",
+   "summary": "AmazonがAIネイティブのDocs・Sheets・Slides（Quick シリーズ）を発表。事務作業の生成AI統合が標準仕様に。",
+   "why": "金融機関の日常業務ツール（報告書作成・データ分析・プレゼン）のAI化が加速。スキル陳腐化と働き方変革への対応が急務。",
+   "tag": "AI",
+   "nk": "AWS AI Office生成AI",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003640/"
+  },
+  {
+   "title": "超知能開発の基準・タイムライン：OpenAI・Anthropic動く",
+   "summary": "OpenAIが超知能の共通基準提案、Anthropicが次期AI訓練を最低6週間延期。AGI段階での安全性・能力制限をめぐる業界内協議が始まった。",
+   "why": "AGI到来時期・その経済影響が業界で本格議論化。今後10年のキャリア・投資判断に不可欠な見通しが形成途上。",
+   "tag": "AI",
+   "nk": "AGI 超知能 安全性",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVGxjU3ZmcUxNNGZDTE4xcEVZVUQ2UnFHbU94ODN3NEpqczFLeTY2TkN5azhHSFQwWW5FM0NjdnNXZS1DNG9JS3cyTzZfYlEwUHp3VFRxTTZNSktxaXk5N2k5T2J2enN50gFoQVVfeXFMT1RUbGNTdmZxTE00ZkNMTjFwRVlVRDZScUdtT3g4M3c0SmpzMUt5NjZOQ3lrOEdIVDBZbkUzQ2N2c1dlLUM0b0lLdzJPNl9iUTBQendUVHFNNk1KS3FpeTk3aTlPYnZ6c3k?oc=5"
+  },
+  {
+   "title": "Ora、AIエージェント研究で$75M調達",
+   "summary": "Ora（Sequoia・Index・Bessemer出資、$435M評価）がGoogle・Anthropic・OpenAIと連携し、AIエージェント研究を推進。ウェブ対応エージェントの事業化が加速中。",
+   "why": "エージェント企業の資金調達・協業の形が、市場の投資家予想を映す。エージェント時代の勝者予測材料。",
+   "tag": "AI",
+   "nk": "AIエージェント スタートアップ 資金調達",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+  },
+  {
+   "title": "3DデータとデジタルツインでフィジカルAI導入へ",
+   "summary": "bestatがアイ・ディー・クロスリンクと協業し、現場3Dデータからデジタルツイン検証・最適化を一貫支援。製造現場のフィジカルAI導入を推進。",
+   "why": "金融機関が融資・投資判断時に問うべき産業別AI適用可能性。製造業向けAI案件の具体像が明確化。",
+   "tag": "AI",
+   "nk": "デジタルツイン フィジカルAI 製造",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html"
+  },
+  {
+   "title": "Google Search Console、AI検索のクリック数・率を可視化",
+   "summary": "Googleが「Search Console」にAIモード・AI Overviewsからのクリック数・クリック率表示機能を追加。検索収益化への透明性向上。",
+   "why": "デジタル広告市場のAI検索シフトによる収益構造の変化が可視化され始めた。メディア・マーケティング企業の事業モデルに影響。",
+   "tag": "AI",
+   "nk": "Google AI検索 Search Console",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003635/"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-02",
+ "generated_at": "2026-12-02T22:08+09:00",
+ "stats": {
+  "candidates": 102,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7336,
+  "tokens_out": 2221
+ }
+}
