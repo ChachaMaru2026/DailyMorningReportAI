@@ -1,0 +1,131 @@
+{
+ "headline": "Nvidia CEO議会喚問で米テック株が反落、AI相場の勢いが一服",
+ "market": {
+  "mood": "弱気",
+  "points": [
+   "Nvidia幹部への議会での厳しい追及を受け、AI銘柄に売圧力が生じている",
+   "米国市場ではAI関連の上昇基調が一旦失速し、テク株と他銘柄で明暗が分かれている",
+   "日経平均は5日続伸も、海外のNvidia報道に反応して後場に上げ幅が縮小している"
+  ],
+  "nk": "Nvidia議会喚問 AI株",
+  "sources": [
+   {
+    "title": "Nvidia's Huang leaves US lawmakers with questions after 12-hour grilling",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-s-huang-leaves-us-lawmakers-with-questions-after-12-hour-grilling"
+   },
+   {
+    "title": "Wall St set for mixed open as AI rebound fizzles, Fed in focus - Reuters",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5"
+   },
+   {
+    "title": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; War",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
+   },
+   {
+    "title": "Nasdaq futures fall as AI rebound loses steam - Yahoo Finance",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5"
+   },
+   {
+    "title": "東証14時 日経平均は上値重い 米エヌビディアを巡る報道相次ぐ - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5abFNZVUpUd1YyZUFCVFItZi0zLXVWV1Jobm1zb2lJdWFFMllSNEZCaVJxbEtHUXBsV1lZdlQ3R0pVQkdOb2ZpcVZvMTlBU3BiNDJOWmpMWWFfR0cxWm14MjdMX25GdVkydEhBYw?oc=5"
+   },
+   {
+    "title": "東証後場寄り 日経平均は上げ幅縮小 ソフトバンクGが下げに転じる - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bmt0RC1ydkNzTHQ4ZmZzQjNlVFE0MFl5cnEyYU1nUTdMb09YSUhmZml4S2xXWG14eldVVjdrRk1BT01BWmdwQVNacnZGcWdPSkpkUjBHd2paNGJpT1d5d1JyNHprckVhcVNJdg?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "日本政府、AI規制見直し工程表を来春までに策定",
+   "summary": "政府は1万6000以上の法令などを再点検し、AI規制の見直し工程表を2027年3月までに策定する方針。金融機関にとって国内規制環境の変化を先読みする重要な情報。",
+   "why": "社内AI案件の審査基準が今後変わる可能性があり、現在の規制状況を把握し、将来フレームとの差分を把握しておくべき。",
+   "tag": "ガバナンス",
+   "nk": "AI規制見直し 工程表",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XeEVFaVhqUnpCcGpOb3BKSWJXUnVBV1ViZzJkcHJSMVpRVDBjR0JtU2NnNEZ2TXF6ZC1xeDNTaGNBbTlxWW1oVHJ5bWg5Unl0VUhCd185eUxnSWo1YjNUTlFkTGkwUUdsajM3LUdsNlRvdDdVQkE?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "ホワイトカラー職争奪、AI企業が4類型の職種を高給で奪い合い",
+   "summary": "ホワイトカラー職が全体的に縮小する中で、AI企業が特定の4類型の職種に高給を提示して人材を集約しているという動き。今後の職種の淘汰と集約が起きている。",
+   "why": "AI時代に金融機関内でも雇用される職種・スキルが選別されるため、自分のキャリアを設計する際の重要な指標になる。",
+   "tag": "AI",
+   "nk": "AI企業 職種 人材争奪",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtQmJCXy1kcVVtVlJ2MldpQXFxVUp3M0ttQVNHYmM3SlRadUdxbW5kNEZJeXRMeW03RlJKUGVLeXdkOFY4cTAzMU95aE50YXNOMmQ1TFNuVko0T0tnM3piUEJpOUMzTFRkeWxscEp0Q2VzeVRG?oc=5"
+  },
+  {
+   "title": "OpenAI、超知能の能力制限を提唱・訓練一時停止検討",
+   "summary": "OpenAIが超知能（superintelligence）の能力に制限を加える必要があると提唱し、9月にはモデル訓練を一時停止した。AGI到来への準備と安全性の議論が加速している。",
+   "why": "AGI時代の社会・経済がどう変わるかの見通しを立てるため、開発企業の安全性への姿勢や技術的な制限の実装状況を知ることは必須。",
+   "tag": "AI",
+   "nk": "OpenAI 超知能 安全性",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwbzczOGR2b1hTY3FiYVdtQzgwRDBZSUpfblA5TFltbkI3WFhkem9MNVJTNmxiMnZBNnFqUThYd0w3V2p6Wk9qTndBYk5IaEtCQjlRV2VfX2lfVWtMMkdF?oc=5"
+  },
+  {
+   "title": "Googleが検索を「個人知識エージェント」に転換へ",
+   "summary": "Google は2027年の内部ロードマップで検索を個人の関心を知り行動を起こせる「個人知識エージェント」へ転換する計画。AIがユーザーの意思決定に深く関与する時代が来ている。",
+   "why": "金融サービスの意思決定支援や顧客対応がAIエージェントに置き換わる可能性が高まり、金融機関のビジネスモデルが大きく変わる可能性がある。",
+   "tag": "AI",
+   "nk": "Google Search AI エージェント",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+  },
+  {
+   "title": "OpenAI、ChatGPT Plusに自律エージェント「Dots」を展開",
+   "summary": "OpenAIが自律エージェント「Dots」をChatGPT Plus（月額20ドル）で利用可能にした。AIエージェントの実装が商用化レベルに進んでいる。",
+   "why": "業務プロセス自動化の新しい形態。金融機関内のAI活用案件でも、エージェント型アーキテクチャが実装の選択肢になってくる。",
+   "tag": "AI",
+   "nk": "OpenAI Dots エージェント",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+  },
+  {
+   "title": "生成AI安全利用のための「A10 AI Firewall」実装事例",
+   "summary": "NTTデータが生成AIの安全な利用を支援する「A10 AI Firewall」を導入。生成AIの社内活用時のリスク管理の実装例を紹介している。",
+   "why": "金融機関で生成AIを社内導入する際のガバナンス手法の具体例。自社のルール作りや監視の仕組みの参考になる。",
+   "tag": "AI",
+   "nk": "生成AI ファイアウォール セキュリティ",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aNk5hQ3J1WVFmbjBRbFhHYUhHb2w2LUUwc2RmcTU3UXZ6dkZlNGZWYlpGQVh6a0RSVm95NnVmdjMzSjNlckIyMzFTZnVheEZkNk92VWk5RUtKdGoyMkJrVDZneXhOb0h5QUFZR01uY3dmSDNJRjFF?oc=5"
+  },
+  {
+   "title": "Nvidia、がん研究向けのオープンモデル「CodonFM 5B」発表",
+   "summary": "Nvidiaは微細な遺伝情報を解析するがん研究向けオープンモデルなど新モデルを発表。医療・生物学分野でのAI活用が具体化している。",
+   "why": "業界特化型AIの開発が急速に進むため、金融機関が投資対象や融資先を評価する際の市場動向を知る必要がある。",
+   "tag": "AI",
+   "nk": "Nvidia 医療AI モデル",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003644/"
+  },
+  {
+   "title": "Motional、ラスベガスで無人タクシーサービス本格展開",
+   "summary": "Hyundai傘下のMotionalが完全無人のロボタクシーサービスをラスベガスで開始。自動運転技術の商用化が進展している。",
+   "why": "自動運転は膨大な資本が必要な産業。融資・投資判断の対象として、技術成熟度と市場需要の現状を把握することは重要。",
+   "tag": "AI",
+   "nk": "自動運転 ロボタクシー 商用化",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T00:20+09:00",
+ "stats": {
+  "candidates": 102,
+  "to_ai": 55,
+  "x_read": 0,
+  "tokens_in": 6927,
+  "tokens_out": 1607
+ }
+}
