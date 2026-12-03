@@ -1,0 +1,145 @@
+{
+ "headline": "Nvidia会長、中国へのチップ販売巡り米議員から批判受け、AI業界と国家安保の緊張が高まる",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "AI関連株の分化が進み、セミコンダクタ銘柄と他のAI株の値動きが乖離。市場全体としてAI産業への不透明感が影響",
+   "Nvidiaを巡る地政学的リスク（中国への輸出制限、米国内の政治的圧力）が、AI技術覇権争いの不確実性を象徴",
+   "日経平均は戻り高値を更新する強気の局面にあるが、海外市場のAI関連の揺らぎが下値リスク"
+  ],
+  "nk": "Nvidia 中国 チップ規制",
+  "sources": [
+   {
+    "title": "Jensen Huang returns to hot seat over Nvidia's chip sales to China",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/jensen-huang-returns-to-hot-seat-over-nvidia-s-chip-sales-to-china"
+   },
+   {
+    "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge - Beins",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5"
+   },
+   {
+    "title": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWpuNklNeWhyS3gtOXRjQXRmXzRaTXlaVFd3aU1WV0diTldxeG04NnNLbFJKU2kyOU90ZHBnQnM1LUFSR3NBM0FmaHBuYmh3WGkzRTBlVmctR2dvTTdOa3lORGZSQlJSOUJOLUI3ZVZqbTVVVTdyUnZiclFzVll6TA?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "OpenAIとインテュイット、AIセキュリティツール「NightFalcon」をオープンソース化",
+   "summary": "OpenAIとインテュイットが、AIシステムのセキュリティ検証ツール「NightFalcon」を公開。AIセキュリティの重大な脆弱性を検出し、業界全体のセキュリティ底上げを狙う。",
+   "why": "社内AI活用を審査する際、セキュリティ検証の自動化・可視化ツールの活用が標準化される可能性。リスク評価の実務が進化する",
+   "tag": "ガバナンス",
+   "nk": "AIセキュリティ 検証 ツール",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBwZlJqZ0xZNjk3UnFpWGJnN1JORFhkRW9JS2VKX0xuRXNpUVN5Si1wT0lZRGNyczBEcURQbzBDMGFHN0FfT2lBS3dmZzJmOG5lT1B0dTVYeDI1bWNMN21MZkZreXY5TDhtVFVSTnZEazRiWlZ1?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "Meta系AIマンがAGIは人間の1000倍の力を持つと警告",
+   "summary": "Meta傘下のAI研究者が、AGI到来時に人間の1000倍の能力を持つ超知能が出現する可能性を指摘。AIが急速に社会構造を変える危機感を表明。",
+   "why": "AGIの時間軸と経済影響の予測は、自分のキャリア設計と投資判断の最重要データ",
+   "tag": "AI",
+   "nk": "AGI 超知能 人間",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNS0hkVUZjQlozd29kOVU5bS1pYVpvR245YXFiNmh5cXU0MnA3T21IN1JfRXVtbE4zXzFkNTY4M2NfWGJrVTY0cXlTSDAwNHNub1NvN3hYY0R5ak5aZ1ByTEZicThHUU1FRWptZ1lOS2tCNURJUVF1bkJVc3lVcl9CeGtMVHJONDlqVFNUT2YzUjBkSTRoY0RZQ2xMLVlpNV9oVjFrNGR6YXc?oc=5"
+  },
+  {
+   "title": "Lumaril創業者、AGIは現場知識を軽視と指摘",
+   "summary": "工場自動化のAGI活用について、熟練オペレーターの暗黙知を見落とすAIの限界を指摘。実務レベルでの人間の価値が残る領域の存在を強調。",
+   "why": "雇用され続ける力の具体例として、形式知では代替不可の現場知識が10年以上の価値を持つ実証",
+   "tag": "AI",
+   "nk": "AGI 製造業 暗黙知",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GRDI0VkhiS0Y5NmJhMkhLQWVpMFo4XzAzSHhJNkx1MmM3ZEtaS1ZLME4xdHI1MHBNcEdaM2JKdWlOazNMZWFvQW9xT3VnQXNyMjNyMjhSN0pVdw?oc=5"
+  },
+  {
+   "title": "Future of Jobs Report 2027：新職種は誰に手が届くか",
+   "summary": "世界経済フォーラムが2027年版雇用報告書を発表。AI時代に新職種が生まれるが、既存労働者がそこに到達できるかが課題。リスキリングの実効性を問う。",
+   "why": "AI時代のエンプロイアビリティの現実的制約が明らかになり、自分の学び直し戦略の優先順位判断に直結",
+   "tag": "AI",
+   "nk": "AI 雇用 リスキリング",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDVzcWhfXzhkaXpSOWZqMVBuZEcxOWJZOVRJQlhlTDRoTXltb1BqSDFkNDVVd1hTS3FtRnJ0YkhHQzhiRHVHWjgzNnkxal9wNmpJQUt5X29UWkM5YXM4eGxYN3VfbzZmRDd0VnIyNUs1YktZTmtNZmZwZ0g5RHNmdkNkTjI5SkFlYUtTamc3ZENaY1hEMUJHUzgyeGF5M1dTakdJanBtQ2dWT1NiNjhLMQ?oc=5"
+  },
+  {
+   "title": "6割超の職種で『人の判断力』重視へ、定型業務がAI代替",
+   "summary": "アクセンチュア調査で、AI化により定型業務が削減され、判断力や創造性が必須スキルになる傾向が明確化。職種ごとの変化が可視化。",
+   "why": "定型業務から判断業務へのシフトが産業横断的に加速。自分の市場価値を維持する具体的な方向性が示唆される",
+   "tag": "AI",
+   "nk": "AI 判断力 仕事",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1WRjVxQURNdW9oVzV0Umg0TlRfOU9ZaFVDdEVLMVN5b215MlM2cVhKeFpVdjI5SEVodzRiQkg4b0UxSjJlNEVsX0NVdVRiOVNqQjVR?oc=5"
+  },
+  {
+   "title": "2032年までに8900万の新規雇用、ただし労働者の14%が取り残される危機",
+   "summary": "国際労働機関などの予測で、AIと自動化により大量の新職種が生まれる一方、約14%の労働者が職業転換できない可能性を警告。地域・教育格差の拡大懸念。",
+   "why": "雇用市場の二極化が10年単位で進行。金融人としての学習投資の必要性と、社会的リスクへの認識が一致",
+   "tag": "AI",
+   "nk": "AI 雇用 格差",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSzBkUDJDSWtRVXl2QUUtVW8xWmp4c2VlWkNpcklqTDE4YXhldVRHcDVvbUU3LXhZejhaSWhKMGJlSFJjYzktWk5XLTRFXzVoU1c3blZJWkpHWWVrWlIyYVM5alI5dDBVTWFUdGZDUmQ4ZEtQckJLSk5xNFhXRWx5SDVKTjJHc0hCc2tWZDlQN2h5bHl4T0U4czYzRlRmZW5zc0JLMEIwcERPNlg5WVN2NS1TTElWTVpMbmppVDFUSnJnOWl6S0JNX1hB?oc=5"
+  },
+  {
+   "title": "安川電機、両手操作の双腕AIロボット「MOTOMAN」を発売",
+   "summary": "両手を使う複雑作業に対応する人協働ロボット。内蔵カメラとトルクセンサーで、これまで人手頼りの製造業務の自動化が進む。",
+   "why": "AI産業が就職市場に直結する自動化装置として具体化。金融機関のクライアント企業のビジネス転換が、新規案件につながる予兆",
+   "tag": "AI",
+   "nk": "ロボット 自動化 製造",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html"
+  },
+  {
+   "title": "生成AI活用で浮いた時間が、新ツール検証で吸収される逆説",
+   "summary": "ブカレスト大などの研究で、生成AIで時間短縮できたが、新ツール検証や品質管理に時間を費やす『代委時間労働』現象を指摘。期待と現実のギャップ。",
+   "why": "社内AI案件を審査する際、単純な時間削減効果は見積もり可能だが、隠れた検証コスト・機会費用の予測が重要",
+   "tag": "AI",
+   "nk": "生成AI 生産性 検証",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003592/"
+  },
+  {
+   "title": "OpenAI、常時稼働エージェント「dots」をPlusプラン以上で拡大",
+   "summary": "OpenAIの自律エージェント「dots」が、Plus・Pro・Business・Enterpriseプラン全体で利用可能に。エージェント活用の拡大期に。",
+   "why": "AIエージェントが実務レベルで展開される段階に。組織内の自動化パイプライン構想が現実的になるタイミング",
+   "tag": "AI",
+   "nk": "AIエージェント オーケストレーション",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/03/2000003671/"
+  },
+  {
+   "title": "OpenAI、SpaceX傘下Grokへのモデル供給を継続、最上位版も提供",
+   "summary": "OpenAIが提供終止予定を撤回し、SpaceXのAIコーディングツール「Grok」へ最新モデル「Astra」の供給を継続。AIエコシステムの再統合の動き。",
+   "why": "AI企業間の競争・協力の地政学的構図が複雑化。金融・投資判断の前提条件が急速に変わる",
+   "tag": "AI",
+   "nk": "OpenAI SpaceX 提携",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "35歳からの老化対策、片脚立ちと朝日浴が英国医師推奨",
+   "summary": "英国の著名医師が、35歳以降に取り入れるべき5つの健康習慣を提唱。片脚立ち30秒と朝日を浴びることが、脳・骨・皮膚の老化抑制に効果的とされている。",
+   "action": "毎朝、カーテンを開けて日光を15～30分浴びる。片脚立ちを朝夕1分ずつ実践。費用ゼロで即開始できる。",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "0円",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMV1hVanNFODFlTzJtazBEeXN5aUUwaS1kdGJfNDhjMHpZYjd2M2thcnAyQ25qNW9iQWloN2xXRUxXVVE3VENpSkZmTThUXzRQV1liVnM5cTBRN29zU2s2MHZ3RjZEUTV2ODMyMkNPR2F0WUhDZmY1RjVmYjRIOVk?oc=5"
+  }
+ ],
+ "ai": true,
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T02:20+09:00",
+ "stats": {
+  "candidates": 97,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7209,
+  "tokens_out": 2323
+ }
+}
