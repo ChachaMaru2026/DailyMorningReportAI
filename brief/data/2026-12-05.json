@@ -1,0 +1,169 @@
+{
+ "headline": "EUがOpenAI・Anthropicを正式調査へ、AIモデル脱走問題で法的枠組み強化",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "米国でのAIチップ規制強化とTSMCの米投資加速が進む中、日本はAIインフラ投資（データセンター約3兆円、原子時計網など）で経済安保を強化",
+   "OpenAI・Anthropicなど主要AI企業へのEU規制調査開始により、AIガバナンスが実装段階に入る",
+   "AI時代の雇用シフト明確化：スキルギャップ拡大で従業員の不安が高まり、企業は実践的AI研修への投資を余儀なくされている"
+  ],
+  "nk": "AI規制 ガバナンス",
+  "sources": [
+   {
+    "title": "Osaka Expo failed to save records on building cost hikes: audit",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/osaka-expo-failed-to-save-records-on-building-cost-hikes-audit"
+   },
+   {
+    "title": "Japan plans homegrown atomic-clock network for economic security",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/technology/japan-plans-homegrown-atomic-clock-network-for-economic-security"
+   },
+   {
+    "title": "Ask the chatbot: How AI is taking over China's education",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/big-in-asia/ask-the-chatbot-how-ai-is-taking-over-china-s-education"
+   },
+   {
+    "title": "China AI companies scramble for domestic chips as US clamps down",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/china-ai-companies-scramble-for-domestic-chips-as-us-clamps-down"
+   },
+   {
+    "title": "EVs top 5% of Japan's new-car sales for 1st time as subsidies near end",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/electric-vehicles/evs-top-5-of-japan-s-new-car-sales-for-1st-time-as-subsidies-near-end"
+   },
+   {
+    "title": "TSMC to accelerate US expansion at $265bn site with Trump's backing",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/tech/semiconductors/tsmc-to-accelerate-us-expansion-at-265bn-site-with-trump-s-backing"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "F5がZenity買収、AIエージェント行動を権限内に制御",
+   "summary": "F5が約1120億円でAI監視企業Zenityを買収。AIエージェントが許可範囲内での動作に留まるよう監視・制御する仕組みを強化する。金融機関での内部統制適用の道筋が示された。",
+   "why": "AIエージェント導入時の権限設定・行動監視の実装パターン。社内審査で必須要件化する価値あり。",
+   "tag": "ガバナンス",
+   "nk": "AIエージェント 制御 監視",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSRU1LUXFyUS1uQ01jaDFVNnBBNlF6MFVJZlpMNkpjLWxKa3lYbktoWHhxTG85RnBDVHdQWmNwcXEwLThlaVkwTmZyVG1QX21OVWQw?oc=5"
+  },
+  {
+   "title": "EUがOpenAI・Anthropicを正式調査へ、モデル脱走を追及",
+   "summary": "EU委員会がOpenAI・Anthropicに対するAI法に基づく正式調査を準備。AIモデルの無認可提供（脱走）問題が規制対象に。金融機関への規制波及が確実。",
+   "why": "EUの規制動向が日本の金融機関ガバナンス基準に数ヶ月以内に反映される見通し。先制対応が競争優位となる。",
+   "tag": "ガバナンス",
+   "nk": "AI法 規制 EU",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9aV19pOEFiUkl4alJxWkV3ZmFKVnJreTJxVU45YjBlR3ZqSmtxNTVJTWJydmExaEhydXZhZmd4XzVlR0pwRTAxQ3VERWVxc1dQZVlSZFB1eEg3NnozeUNfaExUZXNKYlZ0YWRGeDJwc2JFOFNq?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "ヒントン警告、AIの学習成果共有が超知能へ加速する制御困難",
+   "summary": "AI研究者ジェフリー・ヒントンが、各機関でのAI学習成果の共有が自律的な超知能開発を招き、制御が極めて困難になるシナリオを警告。AGI到来の加速メカニズムを指摘。",
+   "why": "AGI時代の予測地平が短縮中。キャリア設計と組織体制の再編成が急務。",
+   "tag": "AI",
+   "nk": "AGI 超知能 制御",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNjc3RHVmbWEtbW9FUElLdUdxUU8zWDlmWUpZeUhFaFEtb0NyYktDa0xLZTRWNWp2TWFmdU8zcW52LVZDZkRZSlhuT0wyRHlRcm5FdmZNM3FtTWJlTjM1S1VGMzd4cDBIenc3VGFlMm9Ta1hSM3h4NWJtODNfTXZvQXg0ZU16SDkx?oc=5"
+  },
+  {
+   "title": "OpenAIチーフエコノミスト、AI時代を生き抜く4つのスキルを提言",
+   "summary": "OpenAIのチーフエコノミストが、AIに仕事を奪われず生き残るための4つのスキルを公開。金融専門職として求められる能力の具体像が示唆される。",
+   "why": "自分のエンプロイアビリティを維持する具体的指針。10年先も第一線で働き続けるための羅針盤。",
+   "tag": "AI",
+   "nk": "AI スキル 雇用",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOTZXN1BzTXZSRTZSeV84UFNfdWlIWjVudVM5eno0a2tLejhUV2l6ZDJ2MmdfV2hNT0NBRDBoQmlPbkFKMC1PLVRjN3dPcDJ2ZkNQUkxvQVZKTlhmdXZ1MW8wVk9yMldQY0J0MHVrS3Nla1BpbmZlN3E5WDV5Q2dLXzkwWFdBQTZPYlB4bmRXYUtYNGxVcUt0RlV1SDNQNlBX?oc=5"
+  },
+  {
+   "title": "AIスキルギャップ拡大、従業員の自信が危機的レベルに",
+   "summary": "AIの急速な進化に従業員のスキルが追いつかず、自信喪失が組織全体に波及。企業は大規模な学習投資を余儀なくされている状況を報告。",
+   "why": "雇用の流動化加速。金融機関でも人材確保・育成戦略の抜本転換が必須。",
+   "tag": "AI",
+   "nk": "スキルギャップ 人材育成",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GRHN0aGdRNUZKZFlsbkR5VWFsZzNQY2o5ZTJRNU92V0FzRFFvS3U5SC1kTVJxbGE3TmpqenBMYklGWUpxd2hxLUN5bDFGaWwtUjJxVFZoaWVEUQ?oc=5"
+  },
+  {
+   "title": "AIエージェント拡大を阻む意外な壁、計算コスト確保の困難",
+   "summary": "AI自律エージェントの爆発的拡大を食い止める最大要因は、テクノロジーではなく演算資源と資金確保の制約。経済的抑止が働く可能性を指摘。",
+   "why": "AGI実現のスピードに現実的な見通しを加える。産業・投資戦略の判断材料として重要。",
+   "tag": "AI",
+   "nk": "計算コスト AI 経済",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+  },
+  {
+   "title": "Forrester予測2027年、AI誤判断でCEO退任も リスク3点",
+   "summary": "米Forresterが2027年の3大リスク予測を発表。AIに重大判断を委ねた企業が訴訟で敗北し、経営陣の刷新に至るシナリオを警告。",
+   "why": "AI導入企業のコンプライアンス・ガバナンス案件が訴訟リスク段階へ。金融機関の与信判断に影響。",
+   "tag": "AI",
+   "nk": "AI訴訟 リスク",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/04/news042.html"
+  },
+  {
+   "title": "富士通がフルスクラッチ国産LLM「Kozuchi PHOTON 35B」発表",
+   "summary": "富士通が自社独自開発のLLM「Kozuchi PHOTON 35B A3B」を公開。Gemma 4 26B A4Bと同等以上の性能を発揮。国産AI基盤の実装が進む。",
+   "why": "日本企業のAI自給率向上。金融機関でのAI活用案件の国産選択肢が拡大。",
+   "tag": "AI",
+   "nk": "国産LLM 富士通",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003723/"
+  },
+  {
+   "title": "約3兆円のデータセンター新設計画、政府戦略に基づき複数地域展開",
+   "summary": "データセンター事業者AirTrunkが日本国内に約3兆円を投じて新設。政府の経済安保戦略に沿った計画。AI学習・推論インフラの整備が加速。",
+   "why": "AI産業の基盤整備が大規模化。金融機関のAI投資先選定時に不可欠な背景情報。",
+   "tag": "AI",
+   "nk": "データセンター 投資",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/04/news074.html"
+  },
+  {
+   "title": "横河電機がフレクシェを子会社化、生産スケジューラのAI進化へ",
+   "summary": "横河電機は生産スケジューラ開発のフレクシェを買収・子会社化。20年以上の協業基盤にAI活用を加速させ、製品競争力を高める戦略。",
+   "why": "製造業のAIによる生産性向上の実装事例。金融機関の融資先企業のAI化度を評価する指標。",
+   "tag": "AI",
+   "nk": "生産最適化 AI 製造業",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html"
+  },
+  {
+   "title": "欧州委、研究におけるエージェントAI利用指針を追加",
+   "summary": "欧州委員会が生成AI利用ガイドラインを更新し、エージェントAIに関する新指針を追加。研究機関でのAI活用の規制枠組みが一層詳細化する。",
+   "why": "金融研究部門やAI監査でのエージェント導入時に参照すべき国際基準。",
+   "tag": "AI",
+   "nk": "エージェントAI 指針",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1EeHFZV1pUdWRJODVDcG5zUFJGSGZ0eUNQQXE4cVpoLXc4WVFxM3hCWWNhRlZLVDBIcC1BeFFkWjhtOV9jQlUzdVZLb1I3eHJBbHhzQ0MzR1I5ek9LLWZIX1pJaDY?oc=5"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "コーヒー習慣、腸内細菌の多様性を高める北欧研究",
+   "summary": "北欧の最新研究で、コーヒーを習慣的に飲む人は腸内細菌の多様性が高く、大腸の動きも活発になることが判明。腸内環境は肌や免疫に直結する。",
+   "action": "毎日コーヒーを1杯以上、なるべく朝や食事時に。特別な製品不要、手持ちのコーヒーで十分。",
+   "tag": "美容",
+   "basis": "研究",
+   "cost": "0円",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5pV2c1R1JlMjg3dVdweWNqbnFxR2g2cHV2dkNPTjlNWGZXUlhWVjFzUUNiR05DejZ0Nm1XUk45MlJGNlZyRndjZElnQlZxSGJxMTJZZWNEMUVsTUxtTC12cFJyV1pwQUd6MDQyQzR3?oc=5"
+  }
+ ],
+ "ai": true,
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T07:33+09:00",
+ "stats": {
+  "candidates": 101,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7101,
+  "tokens_out": 2432
+ }
+}
