@@ -1,0 +1,135 @@
+{
+ "headline": "製造業はAI普及も利益向上に至らず、スキル価値と雇用の再構成が加速",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "AI株投資判断が揺らぎ、エヌビディアCEOの議会証言でも不透明性が浮き彫り",
+   "市場全体で規制懸念（米民主党のAI規制強化、英国の安全性確約要求）が材料に",
+   "製造業など実務層でのAI導入は進むも、ROI向上には至らず導入効果の検証が課題"
+  ],
+  "nk": "エヌビディア 議会 規制",
+  "sources": [
+   {
+    "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Busin",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "英国、主要AI企業から安全性確約を獲得",
+   "summary": "英国がフロンティアモデル開発企業から最新のAI安全性に関する誓約を確保。規制と産業の協働姿勢が進展。",
+   "why": "AGIに向かう過程で、各国が安全性ガバナンスを競争軸に。日本の金融機関も国際的な安全基準への準拠と自社基準作りが急務。",
+   "tag": "ガバナンス",
+   "nk": "AI安全性 規制 英国",
+   "source": "IAPP（Googleニュース経由）",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmxkWjRzT2d4V19TWUwxODdzenptNUVOSm9KcFdmSkU2RUxfb2JVVUFJRk5ZVzdVQUxfN0labGVhNTVmYlF1V3FZUFB6TDE3RlF3QkxYck5WbWlUNTRpYm52NFd0SlhxeUdsX3Q1eHl5T1NNMGFyWHJLdV9tV180X2huRmQ4ZmtZRFczX19hU0s2LWRxZGhUX2paYmg?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "AIへの依存で逆に人間がスキル喪失した事例",
+   "summary": "ユーザーがAIに頼りすぎることで、自身のスキルが低下した経験。リスキルへの取り組みを始めた記事。AIとの共存で自分の能力を保つ課題が浮上。",
+   "why": "あなた自身のキャリア10年の継続性にも直結。AI時代の雇用維持は、AIに任せるだけでなく自分の判断力・創造性を磨き続ける必要がある。",
+   "tag": "X",
+   "nk": "AI スキル喪失 リスキル",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2xZRkwzTzBWQ1IzTXVOckR0NHJlZHdBbUM0dXdJanpTS0tMaVdrSjVsbGxweXJjZ3laTk1pemRvVVJubGFSZFZkYjU4eWg4c3k3U1g2SGhISzhDMUNpV0YyTFFyMG9CTllLNkxkSHl4OWE1MEFNbkdwbl9pWnZrdGxKQnBzR0tDUnhRMkJhRHl1ZDB1dmk0?oc=5"
+  },
+  {
+   "title": "ByteDanceのSeed、AGIロードマップを初公開",
+   "summary": "字節跳動傘下のSeedがAGI達成への戦略を初公開。蒸留を断念し、中国製の計算資源に賭ける方針を示唆。AGI競争の地政学的側面が明確化。",
+   "why": "AGI到達時期や各国の開発速度が投資・産業の予測を左右。中国勢の動きはAI産業の将来地図を引き直す可能性があり、戦略的監視が必須。",
+   "tag": "AI",
+   "nk": "ByteDance AGI 計算資源",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VU9ES0RsTV9SRWtMNHZIeDFBTk5HeG90cWkxcXdnTEVHQVI1Y3RtUFpEd1hjSUhBbXhWUGxvQmVvNHM0eHBFRmdCWWZvM29GNUhrM1EtMGNnTXlTZFkzZ3FHRGc2aGRRNW8wclFYUjM1Y2Et?oc=5"
+  },
+  {
+   "title": "インド起業家、AIが雇用減と同等の新規雇用創出と主張",
+   "summary": "Kiran Mazumdar-Shaw（インド）がAIによる失職数と新規雇用数が相殺される可能性を指摘。職種転換のプロセスが問題と示唆。",
+   "why": "AI時代の雇用シナリオを理解する上で、楽観論と悲観論の中間にある現実。産業転換の速度と人材再配置の容易さが勝負。",
+   "tag": "X",
+   "nk": "AI 雇用 産業転換",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aUU1KRTh0dWdqb0lMaVJ1VURGWlltOEhvNmY1MHdaSlZvd2NfOEJlS0VNTnNkVjNXOWVWbVkxaFJZWEFaUFl5R1Y5cnhndXF3Z0VZ?oc=5"
+  },
+  {
+   "title": "営業現場で求められるAI時代のスキル12項目",
+   "summary": "AIが営業・事業開発を変える中で、強化すべき人間にしかできないスキルセットを12項目で整理。判断力、戦略構想、顧客信頼構築など。",
+   "why": "金融機関でもAI案件審査業務が自動化される中、あなたが「判断者」として残るために必要な付加価値スキルの明確化に有用。",
+   "tag": "X",
+   "nk": "営業 AI スキル",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iWENwcThuenAxbWhwb3lRZVl5U3pFZVdIOUFUZGlCbWc4LWVaLWJsUmpteXMzZ1JCRzMxbEFQZjR6ZTlnYlZVUWo3MXpHeHdTd01WaE9Db0FVZw?oc=5"
+  },
+  {
+   "title": "ByteDance Seed、AGI達成へ中国計算資源に依存",
+   "summary": "ByteDanceのSeed部門がAGIロードマップを初めて公開。モデル蒸留を放棄し、中国製チップへの投資を加速させる戦略を採用。",
+   "why": "AGI競争の地政学的リスク。中国による独立した計算基盤確保は、AI産業の覇権構図を変え、金融市場・投資戦略に影響する可能性。",
+   "tag": "AI",
+   "nk": "中国 AGI 計算資源",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rcVUwamFKT2xzWFI1M3JsY0RVeUQ0QWdQelNOUEFMbm5ET0l0N0VGemhTZFNCY1FXUHJRSFM4LWsyVlZuY29DMnVWekM1SmU3M2lMQ3g3VDlsMnhCVWFRZ2JIRl9lc2RxekVEMUhjamF4b3VXemc?oc=5"
+  },
+  {
+   "title": "OpenAI、9月の学習停止を認めて超知能の上限提言",
+   "summary": "OpenAIが学習停止を認め、超知能開発に上限設定が必要と主張。AGI到達の可能性と安全性をめぐる内部姿勢が議論に。",
+   "why": "AGI達成時期の見通しと、その後の社会・経済・産業への影響が不確定。企業や投資判断にも直結する情報であり、開発企業の発言は市場シグナル。",
+   "tag": "AI",
+   "nk": "OpenAI AGI 学習",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWNkTGE4aDJZWWlYMkpCbUozWHpYVVcwc01uUTZMVVVIeFFXWnNsalQ5WE1HWGJLdGtGVUVUZ3BoRVh2bEhxMnd2a0JXLXJlTjJINE5XYnRMaE1NVXRpTG9HUGd2R0lRXzdDcjlxaVhkMDQzSWI1UnNoQWdSc05FN0t2eVJIYkk?oc=5"
+  },
+  {
+   "title": "OpenAI・Anthropic、暗号化脆弱性を共同で確認",
+   "summary": "OpenAIとAnthropicが、インターネット暗号化に組み込まれた脆弱性を別々に特定。セキュリティ当局も注視。",
+   "why": "金融機関にとって、AI企業のセキュリティ態勢と透明性は投資判断・パートナー選定の重要な指標。",
+   "tag": "AI",
+   "nk": "暗号化 セキュリティ AI",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+   "title": "OpenAI年間売上503億ドル、四半期は伸び鈍化",
+   "summary": "OpenAIの推定年間売上が503億ドルに達したが、四半期ベースで停滞。新モデルの請求問題と広告収益の改善を指摘。",
+   "why": "AGI企業のビジネスモデルと収益性の実態。ユーザー数成長が売上成長に繋がらないなら、AI産業の経済効果の見通しを修正する必要。",
+   "tag": "AI",
+   "nk": "OpenAI 売上 収益",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+  },
+  {
+   "title": "「AI時代、実働2.5時間で年収2000万円」の25歳起業家",
+   "summary": "タイ在住の25歳がAIに業務を丸投げし、実働時間を最小化しながら高収入を得ている例を紹介。AI時代の稼ぎ方の変化を示唆。",
+   "why": "雇用と資産形成の未来像。AIを使いこなす側に回れば職種不問で所得を保証できる可能性がある一方、競争激化も予想される。",
+   "tag": "X",
+   "nk": "AI 副業 リモート",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "美容皮膚科医が実践する7つの簡単・美肌習慣",
+   "summary": "美容皮膚科医が老化防止のために実践している習慣を紹介。紫外線対策・保湿・洗浄・睡眠・食事・運動など、科学的根拠のある基本ケアが中心。",
+   "action": "毎日の日焼け止め使用、十分な保湿、夜10時以降の就寝、週2～3回の軽い運動から始める。",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4waVBGWndCMTd1Ui1vSVRlWk8ybkNUZE0zTVZNR1ZLeFcyWXRlY3hCY29lMmpBU19vUFN3MC1jODRBeDkxWFlIT0dITXgxYXpzSUE2V0stVFN1aC1WaHgwYnVwLVh1R1EzZEJ5S0FVdE9pbTFva1JNT25FcGVmSFk?oc=5"
+  }
+ ],
+ "ai": true,
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T07:20+09:00",
+ "stats": {
+  "candidates": 101,
+  "to_ai": 51,
+  "x_read": 0,
+  "tokens_in": 6309,
+  "tokens_out": 2433
+ }
+}
