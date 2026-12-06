@@ -1,135 +1,139 @@
 {
- "headline": "製造業はAI普及も利益向上に至らず、スキル価値と雇用の再構成が加速",
+ "headline": "高性能AI事業者に重大事案の報告義務、日本政府が法改正へ",
  "market": {
   "mood": "様子見",
   "points": [
-   "AI株投資判断が揺らぎ、エヌビディアCEOの議会証言でも不透明性が浮き彫り",
-   "市場全体で規制懸念（米民主党のAI規制強化、英国の安全性確約要求）が材料に",
-   "製造業など実務層でのAI導入は進むも、ROI向上には至らず導入効果の検証が課題"
+   "日経平均先物が100円安で推移し、市場全体では弱含み傾向",
+   "2027年の日経平均予想が7万3000～7万6000円と現水準から上値余地がある一方、AI相場の逆回転リスクを警戒",
+   "AI関連株が調整局面にあり、投資家の銘柄選別が進む"
   ],
-  "nk": "エヌビディア 議会 規制",
+  "nk": "日経平均 AI株 2027年",
   "sources": [
    {
-    "title": "S&P 500 Breaks Support As Nvidia Delays 10-Q; Fed Set To Hike - Investor's Busin",
+    "title": "シカゴ日経平均先物 大取終値比 100円安 （12月4日） - 株探",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wNVpsYzV1TXA1dlVvU3lzY013UE16SGh0UWdMV0x5UFhSY3lKaVNnbzlEUS1DaWNrX09jcGszeFMxMXBvUWkxZmpYeE54eWJmS0RDSlRzUC1PWWZqQXpzMQ?oc=5"
+   },
+   {
+    "title": "日経平均、27年末に7万3000円 利上げ加速で銀行株に注目 - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84LXBLTmxmWDRoalBFbnF2RnFaVWFjck5BZUJMSGhrLWxhVVhNX0lQZjk3ZmExYkJHY2JQTnQtQ1RQRmFwNms5X2hmZVFMSE9HSXhjUV9ZV3I4X1ZubWgtblczajJpZXRmNGhoSzAzZzN1dHBudXpEZmc5YXh2UQ?oc=5"
+   },
+   {
+    "title": "野村HD奥田CEOが占う27年日経平均高値「7万6000円」の重要条件と、警戒すべきAI相場の「逆回転リスク」 | 総予測2027 - ダイヤモンド・オンライン",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CcnFlSUJzT2t0bGZlRUt5dlpsblNyangxUTExZWMzSGNtTUttT1R0bTVDTV9ZMTU5STdMZjNtM0p6MlNpOHctV29EYlc?oc=5"
+   },
+   {
+    "title": "Artificial Intelligence Stocks Are Crashing. What Should Investors Do Now? - Nas",
     "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQODBLbnU0UTFldDVQNktuMFBka2M1U1dyYWthWkQwOHBHTXc0Zk5Xd0pNSEs1OWhhME5qZl9OTlhwZ2lrbDNfU04zT25vbklCV3NsZGVuUVZCTzM3RGgyNmgzV0twT0pwaWlFVkRZNmpWUm5QXzc5WlFmdDFuYjhBaHdSSnpmZUZlaGx1ZEpqWjI2bU5aVlZZTV9WZ0tqUFVMWVFqR3gwWEpMd1dBRVlQdmV4U2dNNDZuN210RnhCMHhuc2xySXFhczRrTHJ2SWM?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZHc5SDhBWEZZcVhGTjFNQzBhd3ZFRThxaG1NcEc4NHFXYUVEMGNqa18za3hHMDM2TXhPVHNTajF2V0tpQWFBUUZvQllrdUhRVjRfTlI2UkllSHE4TG1UYWktcGZfVG5YQkZjQ1ZWam9JeTZyRjROS1JDOTVpRnRzNkVvcHJyekdLaU84YWNGeTFqYWNqV0xJYndrUVpsdDEzY1VEeFdFUQ?oc=5"
    }
   ]
  },
  "governance": [
   {
-   "title": "英国、主要AI企業から安全性確約を獲得",
-   "summary": "英国がフロンティアモデル開発企業から最新のAI安全性に関する誓約を確保。規制と産業の協働姿勢が進展。",
-   "why": "AGIに向かう過程で、各国が安全性ガバナンスを競争軸に。日本の金融機関も国際的な安全基準への準拠と自社基準作りが急務。",
+   "title": "高性能AI事業者に重大事案の報告義務",
+   "summary": "日本政府の有識者会議が、高性能AI事業者に対して重大事案の報告を義務付ける法改正案をまとめた。サイバー脅威への対応を強化する動き。",
+   "why": "自社のAI活用案件審査時に、ベンダーやサービス提供者の報告義務体制を確認すべき。規制動向を先読みしたガバナンス設計が重要。",
    "tag": "ガバナンス",
-   "nk": "AI安全性 規制 英国",
-   "source": "IAPP（Googleニュース経由）",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmxkWjRzT2d4V19TWUwxODdzenptNUVOSm9KcFdmSkU2RUxfb2JVVUFJRk5ZVzdVQUxfN0labGVhNTVmYlF1V3FZUFB6TDE3RlF3QkxYck5WbWlUNTRpYm52NFd0SlhxeUdsX3Q1eHl5T1NNMGFyWHJLdV9tV180X2huRmQ4ZmtZRFczX19hU0s2LWRxZGhUX2paYmg?oc=5"
+   "nk": "AI 重大事案 報告義務",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPbWNJNGVIcVBtdk9EcTJvZkVjQW9XS19fVjBzNDNaY3AzeGRGUkdTTWRTSkQ4SUxPVXZMTDE4VS1KNUdkMm1OVjd4TXg2QlZzalJPaWZfOEpQYWZPV3pabEdSZFRUcGN5SjFuMHAyTVRNbWFXWW16cEVKcFcxMnlRQUNKUUhvUVJ3WVpsOWJVZUhBRlhvaHI2bnd3eFcxQ2RUUHYwTWdfdlFfNE91MjdIQVNDamMxUzktVS1odzhCNUVDOVpuZElmV1pSUkt6b0drSXoxYlMweERWRWtwQVdMUlFfWnV5NlRaYjdXTTBnVEN6TnQ3b3EtR2hqWXYwVVlhc3RnUE9FSmYzX3l5dUZvQVBBN3pKOG1nRWVqN3F2bFlMVVhvQkhaM0k2RVE1T1ROeVdPU2V6M0VsZTY4QzIyQUpQY3RXTE9xSk1kRkd1YjZpVXBKRkxtU0EwLTRXRExqbkhNbEJKcGQ2MTV4Mm5GNk8xelZpSldUZzdoV1JXT3FnWHJRTWI4WFBER05sZkxiT1hCZ0o4aEZyOUVBS0ozLUF5QWV0M1RZOU9kblZZeGE3aE1YQjZZbzZNWEpBWTUwdm5US0dpTER6bHJpcEo4aFppX2FYRUZHcUdnU2puRy1GR1RRSGhRajBhT3YyWGFsSDVGS0N6OFhZR0M4SHVUemc5SVVlTkJxcHVQdW5DQkhNVXdkVlhOV19Sc0lBNjRFdzE0NjF3b3VfU0ZvVVhUQmd1ejJiSFFYYmpHWjNVdGF3Ti1zdnFR?oc=5"
   }
  ],
  "items": [
   {
-   "title": "AIへの依存で逆に人間がスキル喪失した事例",
-   "summary": "ユーザーがAIに頼りすぎることで、自身のスキルが低下した経験。リスキルへの取り組みを始めた記事。AIとの共存で自分の能力を保つ課題が浮上。",
-   "why": "あなた自身のキャリア10年の継続性にも直結。AI時代の雇用維持は、AIに任せるだけでなく自分の判断力・創造性を磨き続ける必要がある。",
-   "tag": "X",
-   "nk": "AI スキル喪失 リスキル",
-   "source": "Google News AI jobs skills",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc2xZRkwzTzBWQ1IzTXVOckR0NHJlZHdBbUM0dXdJanpTS0tMaVdrSjVsbGxweXJjZ3laTk1pemRvVVJubGFSZFZkYjU4eWg4c3k3U1g2SGhISzhDMUNpV0YyTFFyMG9CTllLNkxkSHl4OWE1MEFNbkdwbl9pWnZrdGxKQnBzR0tDUnhRMkJhRHl1ZDB1dmk0?oc=5"
-  },
-  {
-   "title": "ByteDanceのSeed、AGIロードマップを初公開",
-   "summary": "字節跳動傘下のSeedがAGI達成への戦略を初公開。蒸留を断念し、中国製の計算資源に賭ける方針を示唆。AGI競争の地政学的側面が明確化。",
-   "why": "AGI到達時期や各国の開発速度が投資・産業の予測を左右。中国勢の動きはAI産業の将来地図を引き直す可能性があり、戦略的監視が必須。",
+   "title": "Claude Codeで認証情報漏えい、設定ファイルに残存",
+   "summary": "AIコーディングエージェントの設定ファイルや作業履歴に認証情報が残り、公開リポジトリから発見される事例が1カ月で相次いだ。エージェント導入時の具体的リスク。",
+   "why": "AI案件でエージェント型ツール導入を検討する際、情報漏えいの実例から学ぶ必要がある。",
    "tag": "AI",
-   "nk": "ByteDance AGI 計算資源",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE91VU9ES0RsTV9SRWtMNHZIeDFBTk5HeG90cWkxcXdnTEVHQVI1Y3RtUFpEd1hjSUhBbXhWUGxvQmVvNHM0eHBFRmdCWWZvM29GNUhrM1EtMGNnTXlTZFkzZ3FHRGc2aGRRNW8wclFYUjM1Y2Et?oc=5"
+   "nk": "AIエージェント 認証情報 セキュリティ",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html"
   },
   {
-   "title": "インド起業家、AIが雇用減と同等の新規雇用創出と主張",
-   "summary": "Kiran Mazumdar-Shaw（インド）がAIによる失職数と新規雇用数が相殺される可能性を指摘。職種転換のプロセスが問題と示唆。",
-   "why": "AI時代の雇用シナリオを理解する上で、楽観論と悲観論の中間にある現実。産業転換の速度と人材再配置の容易さが勝負。",
-   "tag": "X",
-   "nk": "AI 雇用 産業転換",
-   "source": "Google News AI jobs skills",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aUU1KRTh0dWdqb0lMaVJ1VURGWlltOEhvNmY1MHdaSlZvd2NfOEJlS0VNTnNkVjNXOWVWbVkxaFJZWEFaUFl5R1Y5cnhndXF3Z0VZ?oc=5"
-  },
-  {
-   "title": "営業現場で求められるAI時代のスキル12項目",
-   "summary": "AIが営業・事業開発を変える中で、強化すべき人間にしかできないスキルセットを12項目で整理。判断力、戦略構想、顧客信頼構築など。",
-   "why": "金融機関でもAI案件審査業務が自動化される中、あなたが「判断者」として残るために必要な付加価値スキルの明確化に有用。",
-   "tag": "X",
-   "nk": "営業 AI スキル",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iWENwcThuenAxbWhwb3lRZVl5U3pFZVdIOUFUZGlCbWc4LWVaLWJsUmpteXMzZ1JCRzMxbEFQZjR6ZTlnYlZVUWo3MXpHeHdTd01WaE9Db0FVZw?oc=5"
-  },
-  {
-   "title": "ByteDance Seed、AGI達成へ中国計算資源に依存",
-   "summary": "ByteDanceのSeed部門がAGIロードマップを初めて公開。モデル蒸留を放棄し、中国製チップへの投資を加速させる戦略を採用。",
-   "why": "AGI競争の地政学的リスク。中国による独立した計算基盤確保は、AI産業の覇権構図を変え、金融市場・投資戦略に影響する可能性。",
+   "title": "AIは1時間で攻撃コード生成、修正に18日の「防御空白」",
+   "summary": "AIが1時間未満で攻撃コードを生成する一方、修正版公開には平均18日かかり、防御が大きく後れを取る状況が顕在化。金融機関のセキュリティ体制への影響大。",
+   "why": "金融機関は攻撃対象になりやすく、防御側の対応遅れは重大リスク。AI活用の黒い側面を直視して対策を立てる必要がある。",
    "tag": "AI",
-   "nk": "中国 AGI 計算資源",
-   "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1rcVUwamFKT2xzWFI1M3JsY0RVeUQ0QWdQelNOUEFMbm5ET0l0N0VGemhTZFNCY1FXUHJRSFM4LWsyVlZuY29DMnVWekM1SmU3M2lMQ3g3VDlsMnhCVWFRZ2JIRl9lc2RxekVEMUhjamF4b3VXemc?oc=5"
-  },
-  {
-   "title": "OpenAI、9月の学習停止を認めて超知能の上限提言",
-   "summary": "OpenAIが学習停止を認め、超知能開発に上限設定が必要と主張。AGI到達の可能性と安全性をめぐる内部姿勢が議論に。",
-   "why": "AGI達成時期の見通しと、その後の社会・経済・産業への影響が不確定。企業や投資判断にも直結する情報であり、開発企業の発言は市場シグナル。",
-   "tag": "AI",
-   "nk": "OpenAI AGI 学習",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOWNkTGE4aDJZWWlYMkpCbUozWHpYVVcwc01uUTZMVVVIeFFXWnNsalQ5WE1HWGJLdGtGVUVUZ3BoRVh2bEhxMnd2a0JXLXJlTjJINE5XYnRMaE1NVXRpTG9HUGd2R0lRXzdDcjlxaVhkMDQzSWI1UnNoQWdSc05FN0t2eVJIYkk?oc=5"
-  },
-  {
-   "title": "OpenAI・Anthropic、暗号化脆弱性を共同で確認",
-   "summary": "OpenAIとAnthropicが、インターネット暗号化に組み込まれた脆弱性を別々に特定。セキュリティ当局も注視。",
-   "why": "金融機関にとって、AI企業のセキュリティ態勢と透明性は投資判断・パートナー選定の重要な指標。",
-   "tag": "AI",
-   "nk": "暗号化 セキュリティ AI",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-  },
-  {
-   "title": "OpenAI年間売上503億ドル、四半期は伸び鈍化",
-   "summary": "OpenAIの推定年間売上が503億ドルに達したが、四半期ベースで停滞。新モデルの請求問題と広告収益の改善を指摘。",
-   "why": "AGI企業のビジネスモデルと収益性の実態。ユーザー数成長が売上成長に繋がらないなら、AI産業の経済効果の見通しを修正する必要。",
-   "tag": "AI",
-   "nk": "OpenAI 売上 収益",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-  },
-  {
-   "title": "「AI時代、実働2.5時間で年収2000万円」の25歳起業家",
-   "summary": "タイ在住の25歳がAIに業務を丸投げし、実働時間を最小化しながら高収入を得ている例を紹介。AI時代の稼ぎ方の変化を示唆。",
-   "why": "雇用と資産形成の未来像。AIを使いこなす側に回れば職種不問で所得を保証できる可能性がある一方、競争激化も予想される。",
-   "tag": "X",
-   "nk": "AI 副業 リモート",
+   "nk": "AI サイバー攻撃 防御",
    "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PYXp6LUdHOFRFRUp1N3hENWRMcUZoQnB2c2ZDZ2dVMzJfQTFVVjBXVU14X2c2cFRqNWt3aTFsb0psN2VnZEFqRGwxb0JGUnM4VmVRS3lDX2JMLWNxR0FLaFhJeE13TkM4c1FsTzVWSDVkcXFXSkJJWkdBYllYMW8?oc=5"
-  }
- ],
- "beauty": [
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52X1lycW5lYVlJaGdCemZCdnlIaTF3bEVTWjFGeGZVTG5HMWI4TW9WdGdpcGVmQ3VBVk1rcnFfR1ZDa0NmdjRrMnVjRDZhczQ?oc=5"
+  },
   {
-   "title": "美容皮膚科医が実践する7つの簡単・美肌習慣",
-   "summary": "美容皮膚科医が老化防止のために実践している習慣を紹介。紫外線対策・保湿・洗浄・睡眠・食事・運動など、科学的根拠のある基本ケアが中心。",
-   "action": "毎日の日焼け止め使用、十分な保湿、夜10時以降の就寝、週2～3回の軽い運動から始める。",
-   "tag": "美容",
-   "basis": "専門家",
-   "cost": "手持ちで",
-   "source": "Googleニュース 皮膚科医のスキンケア",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4waVBGWndCMTd1Ui1vSVRlWk8ybkNUZE0zTVZNR1ZLeFcyWXRlY3hCY29lMmpBU19vUFN3MC1jODRBeDkxWFlIT0dITXgxYXpzSUE2V0stVFN1aC1WaHgwYnVwLVh1R1EzZEJ5S0FVdE9pbTFva1JNT25FcGVmSFk?oc=5"
+   "title": "会社資料をAIに入れる際は契約・設定・内容の3つで判断",
+   "summary": "生成AIに企業資料を入力する際、企業はサービス契約、AI設定、資料内容の3要素を見落としやすい。金融機関でのAI利用ルール作りに直結。",
+   "why": "自社でAI活用案件が増えると、情報セキュリティと契約管理の両立が課題になる。実例から学ぶ価値が高い。",
+   "tag": "AI",
+   "nk": "生成AI 情報保護 契約",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNclFUWHdwbENwdjZ1aHA4VXZyWmNMdURJT0otTm9xaHZEWmp3T0lVUll4SThjOEpGdGlEYkJwLXFYUFFHZmtCQ19MVGlxRlFDMk9ZR1dPNlFZOEVYOV9CM19HbWZzWGJKTnQtdVFHQkFRYjVPX1QybGtqT2ljT0xxcE04SVZNSWly?oc=5"
+  },
+  {
+   "title": "複数のAIでチームを組む「ハーネス」構築術",
+   "summary": "Claude Codeなど複数のAIエージェントを連携させ、一つのタスクチームのように機能させる新しい手法が出現。業務オーケストレーションの実践例。",
+   "why": "AIエージェント時代の業務設計では、単体ではなく複数ツール連携がスタンダードになる可能性。事例を参考に社内検討を先行させるべき。",
+   "tag": "AI",
+   "nk": "AIエージェント オーケストレーション",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DUS1QNGJNSkgtUmRPZTVmNUZWNlY5ZEtsQlhPdU9ualVDUGNNMnlzWEZqeGhFWGloQ3Y0b2otbExHdm5wZnhhQVB1RWNoaFh4ZjV4XzlTRXY4WjhCTW0yelhaSHZLQQ?oc=5"
+  },
+  {
+   "title": "生成AIでRFP作成は有用だが丸投げ厳禁、目的を自ら定義",
+   "summary": "システム構築のRFP作成で生成AIを活用する際、AIに丸投げせず、構築の目的と要件定義は人間が主導すべき。AI活用の正しい使い方を示唆。",
+   "why": "AI案件の審査でも、ベンダーやシステム化構想がAIに丸投げされていないか確認が必要。建設的なAI活用のモデルケース。",
+   "tag": "AI",
+   "nk": "生成AI RFP システム構築",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNcWszTHhJUl95Yk9JcjRNQ0hIS0RUb0UyMC1oRW5acGwyVmNzbVc0UXdJUFNxcGVYSnlyODVhZ0ZFdlJESUtBUldrN0ZISlRDd2txMERvdjhGcFFHaFNDbTdYT1dnYXhQSjdldTZpZlpBakNrZ3RHWVBpa3lJbmRINU94T29hN1dnNGNKaA?oc=5"
+  },
+  {
+   "title": "トランプ大統領がAIからSI（超知能）へ呼称変更",
+   "summary": "トランプ大統領がAIから超知能（SI）への呼び方を推進。技術の将来性を強調する米国のAI政策シフト。規制や投資判断に影響の可能性。",
+   "why": "米国のAI戦略転換は日本企業や規制にも影響。AGI到来時期や経済への影響を見通す上で、政策シグナルは重要。",
+   "tag": "AI",
+   "nk": "トランプ AI 超知能",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZzJDc1hFUVZCMFdiMXBodGdRRTFrNWNlYTdRa0c2WXJHWjE4WVBGZ1RyUGRfdktEZkhuMThnXzI5YlkteDQ5a3JjbUxOLS1JQ3RsSnVoSXM4WlhwRU1QOG8wN2ViQ2xCRXRqNlZSTlVIc3Z0cWxNNVVZVExVX01fSkN3bmdCb2pD?oc=5"
+  },
+  {
+   "title": "2032年までにAIが8900万人の新規雇用を生み出す見通し",
+   "summary": "AUがAIにより2032年までに8900万人の新規雇用が生まれると予測。雇用の増減が入り混じる中での労働市場の再構成を示唆。",
+   "why": "AI時代にエンプロイアビリティを高めるには、産業別・職種別の雇用シフトを把握する必要がある。キャリア設計に直結。",
+   "tag": "AI",
+   "nk": "AI 雇用 2032年",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHpOcjE4ei1OMmVLX0g2MG1QdTViM2phLUhCNUNiaFhrZjF0RHdPdTRQQnVlem45empPU1o3QUE0WlpHRi1CYnBYZW4xUnpoV3h0ZHNuY2REUTBXMnd4aHpKNUZGdkhUS1pkX1NwOVpoc1RqbW1rakM4VFp0NUh0M1dTQlBmTjFvdnlsUjR6QWtReHlQYVo5N2RCbGxXYlA0MDFHaEthb3NkUmhJY3B6a2hnLWUxWkQ0Sm8zalRR?oc=5"
+  },
+  {
+   "title": "韓国AI活用企業の44%が新卒採用削減、大企業は半数",
+   "summary": "韓国経営者総協会調査で、AI活用企業44%が新卒採用を削減。大企業では約50%が採用見通しを下方修正。雇用減少の具体的兆候。",
+   "why": "AI導入による雇用減少が韓国で既に統計で現れた。日本の金融機関でも同様の傾向が進む前に、人材戦略を再考する時間は限られている。",
+   "tag": "AI",
+   "nk": "AI 採用 労働市場",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrUnZSMUVveVRQTjdpWDc4QmEzUWY5bjBOSXNOYjlxNUstZkE5UnFuZHNucjhLeGhHdDlPSjZ0VzUxTlpUX1hTeW9UNlFYZlMtZTBhTnRNd0dONFNNNzJCNFUwVU9Db25XTmxRQVF0enB5T1hP?oc=5"
+  },
+  {
+   "title": "AnthropicとOpenAI、暗号脅威は「差し迫った脅威ではない」",
+   "summary": "AnthropicとOpenAIが共同声明で、AIが発見した暗号の弱点は即座の脅威ではないとしつつ、PQC移行を2027年上半期に前倒し実施。",
+   "why": "金融機関は暗号通信の安全性が事業継続に直結。AIと暗号の関係を理解し、移行計画の要件定義に反映させるべき。",
+   "tag": "AI",
+   "nk": "AI 暗号 耐量子化",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003749/"
   }
  ],
+ "beauty": [],
  "ai": true,
- "date": "2026-12-06",
- "generated_at": "2026-12-06T07:20+09:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T07:24+09:00",
  "stats": {
-  "candidates": 101,
-  "to_ai": 51,
+  "candidates": 100,
+  "to_ai": 55,
   "x_read": 0,
-  "tokens_in": 6309,
-  "tokens_out": 2433
+  "tokens_in": 7091,
+  "tokens_out": 2307
  }
 }
