@@ -1,4 +1,19 @@
 {
+ "2026-12-09": [
+  "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/",
+  "https://kn.itmedia.co.jp/kn/article/2612/09/2000003824/",
+  "https://www.itmedia.co.jp/business/articles/2612/09/news049.html",
+  "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tcmg0Q1F5SGhEUXFta3VkZFFmSFVlZXhyb05KSWVReHV2dFBWdmIwUnl6Mm1DQmYyc1d2YzdEcjF4QXJ3Qlc1M0FXODZycEN6dFM4?oc=5",
+  "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZOHAzNVJMSHZsa0xEZTJRMW5zX2lVUVVPOWZ6N1ltMl83WHdMY0xDYjloUG94TkJaM3ZMX0YwTGJrMGxiLW4xazl1eEFvX2ZUVG1TSVQ3WXBCY1YtZ1YtVE5YTVF2aG5lY245WXNrTG0?oc=5",
+  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00VEd3clA3MHZJVkFKZGQ3NEt1UFlGRE5vVXlJM2luU0NEYmhoTEhnTHJ0ajZxdFFVLTBfX19SY2puNWF6YldiOWh5WS1hZFNKenR6d3ZVNk10WUNWdkJ4Z0RxVTMwekNa?oc=5",
+  "https://www.itmedia.co.jp/news/article/2612/09/2000003849/",
+  "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWNwV3pPbC1mYWhWYmpCNU5ZVlBVS3RraEFhX3FObV9KY3dBWHRCUTFuTlY2MC1CYnFZWjNIWXZabzkzMllRcllzMFEwc0FLOHBXNlVCWXV2cU50d04yS21hU1UwVG96My1Nek4tUUhMZ2JzVWN6NUs4RG41aTZkTl9Cb0xsMlJoa1VhNVN4WQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiekFVX3lxTE43dEtNRlJPa21ubWNMOU01M1NoZ0hpRkNfVXNlWEtmUjRCZXZFMnI4dGtVMGhxaWtFN0RlVVBCMGxjSUxMbnlDeXNBVldYRGswZHNnNGRCV0xQYXd2ZWN2WkVWYlp4SXZfZVNPQTVYLVcycmtoYks5Y213?oc=5",
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5",
+  "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXhjUWFGa0RfdDBVWmJIXzExTUs5VmpraWxXcDVEZS1nU09zNll3VzctZVhBZUxuU2tCUVI4MmZ6c2xsb28xR0o1eEZuTjlsSmI5UXRNN25qZTlvakdwT0Z1b0tJeHpBeE9nTU9haWZiVnRWeDc1bGdUVzBQdXNaTGVQcmR4UQ?oc=5",
+  "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5",
+  "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTUJhLXhEMHllTTJVMUZJWUI1cUdTU2xrZTZJTWVNRHpBdVpmd1N1bjItNktQQi1aanVfd1F0djZva1VXY0ZCRnE1WnlZMExidnVIc3FOWjI4RVNtd2NkWEIwelJ3WkxlU2IyRw?oc=5"
+ ],
  "2026-12-08": [
   "https://www.itmedia.co.jp/news/article/2612/08/2000003808/",
   "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news030.html",
@@ -95,25 +110,5 @@
   "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXpNTTJfampTMUo4bi1WM1lVMGt1MTNxdnMwM3NWNjBQTVo3N0l6anotX3FFd1JOLTAwX3VuSE9hVHpJMHd5XzU0enN3MVBJMktXNTVHeHRzYm56WnVVRXNZXzZ2dnZZMUpIcVJQZTN0SmNXV3ZjRklvV2lMdGM0a0lxWmFQY0FKSkRsSFZNTV8yOGctM2ZDOW8wUQ?oc=5",
   "https://news.google.com/rss/articles/CBMibEFVX3lxTE5abFNZVUpUd1YyZUFCVFItZi0zLXVWV1Jobm1zb2lJdWFFMllSNEZCaVJxbEtHUXBsV1lZdlQ3R0pVQkdOb2ZpcVZvMTlBU3BiNDJOWmpMWWFfR0cxWm14MjdMX25GdVkydEhBYw?oc=5",
   "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bmt0RC1ydkNzTHQ4ZmZzQjNlVFE0MFl5cnEyYU1nUTdMb09YSUhmZml4S2xXWG14eldVVjdrRk1BT01BWmdwQVNacnZGcWdPSkpkUjBHd2paNGJpT1d5d1JyNHprckVhcVNJdg?oc=5"
- ],
- "2026-12-02": [
-  "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news038.html",
-  "https://atmarkit.itmedia.co.jp/ait/articles/2612/02/news040.html",
-  "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
-  "https://atmarkit.itmedia.co.jp/ait/articles/2612/01/news074.html",
-  "https://www.itmedia.co.jp/news/article/2612/02/2000003640/",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVGxjU3ZmcUxNNGZDTE4xcEVZVUQ2UnFHbU94ODN3NEpqczFLeTY2TkN5azhHSFQwWW5FM0NjdnNXZS1DNG9JS3cyTzZfYlEwUHp3VFRxTTZNSktxaXk5N2k5T2J2enN50gFoQVVfeXFMT1RUbGNTdmZxTE00ZkNMTjFwRVlVRDZScUdtT3g4M3c0SmpzMUt5NjZOQ3lrOEdIVDBZbkUzQ2N2c1dlLUM0b0lLdzJPNl9iUTBQendUVHFNNk1KS3FpeTk3aTlPYnZ6c3k?oc=5",
-  "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
-  "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
-  "https://www.itmedia.co.jp/news/article/2612/02/2000003635/",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCVDRRSHAyMmlYZ0YxZldnUExZZERmNi1acGFXUE02a2VMdjNIbWlUdk14eVhwaEJKS0M1aVdldENtNkxWTV9LMTJ4eUtvR0k1WGh4WDFMaVFDVW8?oc=5",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVMtSzNWVWVrUGxPdUFaQU9SN3RuWEhNenRBMXFjMUhPT0lvUVYtbkVQVEpHbkJlTHdBMGlldlhjME1wODhhVFRwLUVaejM4RkFHOUlKYUpSckVFWWtSYmNsRzJLWUpzakk4QTZ1aDJZTFppa0psY2Y3blhtcUF1N1hsQ0o2TlJaOVZuY3VHc1M0TjR3dEhjMmc4bXQyd3pYZ1p0WEpOX3lGd1E?oc=5",
-  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcFIxb2J5TThXSTNlUF9tRkVFN2NwU0FYOVphVjNvYzdOTV9Zd0pscTdYSjM1ckt1anhOM05lNlNCOVpwY1NfaGtRcU1kYWJFamROcnZQZG9xb1VITE9hWXVwMUFubUdjTkRudmo3TURobWR4RmdfNEYwRlhFN1pHNmhGZnlpclVoR0lZVXpNaGV0clV2NC14YXhwSlFtb09kWHFOZTBncHZxV2s?oc=5",
-  "https://asia.nikkei.com/editor-s-picks/interview/japan-is-positively-changing-for-drugmakers-industry-chief-says",
-  "https://asia.nikkei.com/business/aerospace-defense-industries/spacex-challenger-rocket-lab-expands-beyond-launches-into-satellites",
-  "https://asia.nikkei.com/politics/papua-new-guinea-rejects-bougainville-s-push-for-independence",
-  "https://asia.nikkei.com/life-arts/obituaries/warren-buffett-s-us-built-investing-culture-leaves-japan-legacy",
-  "https://asia.nikkei.com/business/transportation/singapore-airlines-tata-back-air-india-with-fresh-3.2bn-funding",
-  "https://asia.nikkei.com/life-arts/obituaries/how-warren-buffett-became-an-oracle-of-asian-investment"
  ]
 }
