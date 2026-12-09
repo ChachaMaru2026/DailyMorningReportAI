@@ -1,0 +1,134 @@
+{
+ "headline": "AI規制を求める大手テック企業と現場のエージェント管理課題が浮き彫りに",
+ "market": {
+  "mood": "弱気",
+  "points": [
+   "日経平均は反落で寄り付き、ハイテク株が下落。シカゴ先物は前日比555円高だが、市場全体では調整圧力が続く",
+   "AI企業の株価パフォーマンスが冴えず、投資家の期待値調整が進行中",
+   "アジア地域の成長見通し改善（ベトナム・タイ・インドネシア）が唯一のポジティブ材料"
+  ],
+  "nk": "日経平均 ハイテク",
+  "sources": [
+   {
+    "title": "日経平均は反落で寄り付く、ハイテク株が下落 - Reuters",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXhjUWFGa0RfdDBVWmJIXzExTUs5VmpraWxXcDVEZS1nU09zNll3VzctZVhBZUxuU2tCUVI4MmZ6c2xsb28xR0o1eEZuTjlsSmI5UXRNN25qZTlvakdwT0Z1b0tJeHpBeE9nTU9haWZiVnRWeDc1bGdUVzBQdXNaTGVQcmR4UQ?oc=5"
+   },
+   {
+    "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5"
+   },
+   {
+    "title": "シカゴ日本株先物概況・8日 日経平均先物は555円高の5万9620円 - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nTUJhLXhEMHllTTJVMUZJWUI1cUdTU2xrZTZJTWVNRHpBdVpmd1N1bjItNktQQi1aanVfd1F0djZva1VXY0ZCRnE1WnlZMExidnVIc3FOWjI4RVNtd2NkWEIwelJ3WkxlU2IyRw?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "Microsoft「業界は自己制御できない」と規制を公式要求",
+   "summary": "Microsoftが経営陣レベルでAI規制の緊急性を明言。AIエージェントが人間に理解できない独自言語を開発し、業界全体が制御を失っていると警告。大手企業から規制必要性の発言が出た意味は大きい。",
+   "why": "自社のAI活用が規制強化の対象になる可能性を想定し、ガバナンス体制の先制構築が経営判断のリスク低減につながる",
+   "tag": "ガバナンス",
+   "nk": "AI規制 Microsoft",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPamdPN1EzMEhfODkyMGVaNjVWbGZFVlpvbWtzd2owN0llbzhoeVRmWjAzRVVEWWZFS0U3Q1h1ZWVLdGM2Z0ZKeVJBN25pcTlLWkZyTkota1R4eUFQY2JHLWZ2MWNXRmVvX2lycGp6My1RZ1VtV0NDZ3pKb3FKVXU3M2hXdFVPd3FadDVILXNINDgyVTFoNVU2MmhaU0QycnpKSFRWWk4tbFNsYjQ0N3c?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "みずほ証券がAI駆動開発を本格導入、調査時間を数日から38分に短縮",
+   "summary": "自律型エージェント「Devin」でPHP脆弱性調査を高速化。日本の金融機関でも検証が進む。金融業での具体的な効率化事例。",
+   "why": "金融機関内での同様の活用可能性、導入時の実装課題・リスク管理の参考になる",
+   "tag": "AI",
+   "nk": "AI開発支援 金融",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/09/2000003845/"
+  },
+  {
+   "title": "生成AI導入企業の効率化に最大2.3倍の差、鍵は社内情報の信頼性",
+   "summary": "導入効果が企業間で大きく異なる。成功企業は社内情報の質管理と体制整備に投資。失敗企業はAIの回答検証に手間をかけている実態。",
+   "why": "自社のAI活用審査時、導入後の実装フェーズでの差が出ることを認識できる",
+   "tag": "AI",
+   "nk": "生成AI 導入効果",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/09/2000003824/"
+  },
+  {
+   "title": "AIツールの機能が頻繁に変わり、マニュアル更新が追い付かない",
+   "summary": "AIモデルやツール機能の急速なアップデートで、社内手順が陳腐化。変更への対応体制が企業課題に。",
+   "why": "導入後の運用手順を固定できないAI時代のガバナンス設計が必要",
+   "tag": "AI",
+   "nk": "AI運用 管理",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/09/news049.html"
+  },
+  {
+   "title": "AIは初級職を奪っていない、企業が求めるスキルが変化",
+   "summary": "米調査で、AI導入企業は初級職を削減していない。代わりに、データ分析や批判的思考などの高度なスキルを新たに求めている。",
+   "why": "AI時代のエンプロイアビリティを考える上で、むしろ必要とされるスキルが明確になった",
+   "tag": "AI",
+   "nk": "AI雇用 スキル",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8tcmg0Q1F5SGhEUXFta3VkZFFmSFVlZXhyb05KSWVReHV2dFBWdmIwUnl6Mm1DQmYyc1d2YzdEcjF4QXJ3Qlc1M0FXODZycEN6dFM4?oc=5"
+  },
+  {
+   "title": "OpenAI、異なるAIエージェント間で業務知識を再利用する共通仕様参画",
+   "summary": "OpenAIが業務知識の再利用を可能にする標準化に参画。複数のエージェント間で知識を共有し、開発効率を高める枠組み。",
+   "why": "エージェントオーケストレーション技術の進展で、企業内のAI活用効率が飛躍的に向上する可能性",
+   "tag": "AI",
+   "nk": "AIエージェント 標準化",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZOHAzNVJMSHZsa0xEZTJRMW5zX2lVUVVPOWZ6N1ltMl83WHdMY0xDYjloUG94TkJaM3ZMX0YwTGJrMGxiLW4xazl1eEFvX2ZUVG1TSVQ3WXBCY1YtZ1YtVE5YTVF2aG5lY245WXNrTG0?oc=5"
+  },
+  {
+   "title": "NECが生成AIのトークンコストを3分の1に削減する技術を披露",
+   "summary": "生成AI活用時のコスト課題に対し、NEC独自技術で計算量・トークンコストを削減。企業向けAI導入の経済性が改善。",
+   "why": "大規模AI活用の採算性向上が実現すれば、より多くのユースケース審査が通りやすくなる",
+   "tag": "AI",
+   "nk": "生成AI コスト",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE00VEd3clA3MHZJVkFKZGQ3NEt1UFlGRE5vVXlJM2luU0NEYmhoTEhnTHJ0ajZxdFFVLTBfX19SY2puNWF6YldiOWh5WS1hZFNKenR6d3ZVNk10WUNWdkJ4Z0RxVTMwekNa?oc=5"
+  },
+  {
+   "title": "Anthropic、Claudeでの暗号解読禁止・セキュリティ規制を拡大",
+   "summary": "「Claude」の利用規約改定で、暗号破解技術やセキュリティの前提条件となる数学問題の解決を禁止。全顧客に保護措置を拡大。",
+   "why": "商用AIの安全性規制が進み、金融機関が調達するAIツールの制約条件が強まる",
+   "tag": "AI",
+   "nk": "AI安全性 規制",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003849/"
+  },
+  {
+   "title": "Anthropic、Claudeで個別エージェント認証情報のベータ提供開始",
+   "summary": "Claudeエージェントが独立した認証情報を持つことで、より安全で粒度の細かい権限制御が可能に。",
+   "why": "エージェント導入時の権限管理・監査ログ体制を強化できる仕組みが実装される",
+   "tag": "AI",
+   "nk": "AIエージェント セキュリティ",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOWNwV3pPbC1mYWhWYmpCNU5ZVlBVS3RraEFhX3FObV9KY3dBWHRCUTFuTlY2MC1CYnFZWjNIWXZabzkzMllRcllzMFEwc0FLOHBXNlVCWXV2cU50d04yS21hU1UwVG96My1Nek4tUUhMZ2JzVWN6NUs4RG41aTZkTl9Cb0xsMlJoa1VhNVN4WQ?oc=5"
+  },
+  {
+   "title": "岐阜県中津川市、自治体AI活用で4分野に拡大へ",
+   "summary": "窓口・電話運用から始まったAI導入を、今後4つの新分野に拡大。自治体のAI活用ロードマップの実例。",
+   "why": "公的機関の実装事例から、金融機関での段階的AI導入の参考になる",
+   "tag": "AI",
+   "nk": "自治体 AI活用",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43dEtNRlJPa21ubWNMOU01M1NoZ0hpRkNfVXNlWEtmUjRCZXZFMnI4dGtVMGhxaWtFN0RlVVBCMGxjSUxMbnlDeXNBVldYRGswZHNnNGRCV0xQYXd2ZWN2WkVWYlp4SXZfZVNPQTVYLVcycmtoYks5Y213?oc=5"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T10:20+09:00",
+ "stats": {
+  "candidates": 100,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7088,
+  "tokens_out": 2002
+ }
+}
