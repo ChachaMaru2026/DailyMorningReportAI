@@ -1,0 +1,152 @@
+{
+ "headline": "市場反発も米株先物安で伸び悩み、AIエージェント実装が加速",
+ "market": {
+  "mood": "まちまち",
+  "points": [
+   "日経平均は反発（281円高5万9636円）、FOMC通過で安心感が出たが米株先物安で中盤から伸び悩む",
+   "米国ではAI株が買われナスダック2.3%上昇、AIエージェント実装の事業化が進む段階へ",
+   "新興市場ではスタートアップのAI関連企業が育成段階、タイのAI企業が2027年IPO検討など地政学的リスク回避の動きも並行"
+  ],
+  "nk": "日経平均 AI株 市場",
+  "sources": [
+   {
+    "title": "午前の日経平均は反発、ＦＯＭＣ通過で安心感 米株先物安受け中盤から伸び悩む - Reuters",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWtOU0VyRHVIek8zS1J4c0laQkFJTkdPWGlEMTdjQXhiS0tNcjl2UWlkVWR3SldrcTlnLWVkcDhpc19vcXhpYmxWOFpBTEJYd1hvNkk0eWpUWC1SSjhLME5SYVRRY05NMW1Vc0R2eFIzTDBrNGJZZ0hOd1NpeEdyZFFOd0ZqUQ?oc=5"
+   },
+   {
+    "title": "日経平均前引け 反発 281円高の5万9636円 - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfVmJOaTVKcUlHa2VxUGlWekJrd25WOERuZ2NEaWM3T2I3a3Z4aXZtLU1qbEFzMDlId0p2TUtCMDI4bnE0Zjdaa0xHNDQyMEk1RUppNnY5d2RSXzRtY1Rac19EZWxwUW5sanA1LQ?oc=5"
+   },
+   {
+    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - Moomoo",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFV2SS1Vdjh6UzViSkdkQzlhUFpuOVZCWWJYRXA3Z0lISjczSGJZSUNua1BnZld5aVZGSWhhVnJHZllLdm1Fd0ZVeUQydjBHRVdCaUhOUkZuNk10dFlFVlloZWcxZGVodGduS05FZjlIWXIxdW1JVE5PdW1fb0d6RE5fMFlHREV1ZFRoYlJLdUwzdlBUWTZzLWdZdw?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "NIST、超知能リスク管理枠組み2.0案を公開",
+   "summary": "NISTが次世代AI（超知能）のリスク管理フレームワーク2.0の草案を発表。規制当局と企業の安全性対応が一層求められる段階に。",
+   "why": "金融機関のAI活用審査では、単なるユースケースごとのリスク評価から、超知能時代を見据えた枠組み適応が必須になる",
+   "tag": "ガバナンス",
+   "nk": "NIST AI リスク管理",
+   "source": "NIST News",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
+  },
+  {
+   "title": "EU規制が域外企業にも拡大、NIS2・AI法・サイバーレジリエンス法",
+   "summary": "EU発のデジタル規制がEU域外企業にも適用される「長い腕」の影響拡大。企業のグローバルコンプライアンス負担が増加中。",
+   "why": "金融機関は国内AI活用だけでなく、グローバル規制に対応できるガバナンス設計を今から検討しておく必要がある",
+   "tag": "ガバナンス",
+   "nk": "EU AI法 規制",
+   "source": "IAPP（Googleニュース経由）",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnB6ZnRYUUhRbGFoVXZYWjFQaTZDU3dEQ29ST1dmVmNFZ1BJTkc3RGNRdktWM0dPVDdlZk9wQnZhVG41c2dqa3lZeHdDMDEweWpGU3kwQ1JoQ3c5UUUtdU9vMlJNeWVvLS1pM2NrWEZPVHc5amlSVlY1T0E4emRORWh6anEySVpXUGRxNE1GSXR6VlBQcmw5aVdnOW50XzBrRC04c1FzYnlhN3h5c092SVFVOW5IVExEOGRBQVpIOGR2UQ?oc=5"
+  },
+  {
+   "title": "AIセキュリティ対策は「対策済み」でも説明不足が盲点",
+   "summary": "企業がAIセキュリティ対策を講じていても、取引先への説明・証明ができていない実態が調査で判明。サプライチェーン全体での可視化が課題。",
+   "why": "社内でAI活用案件を審査する際、実装後の説明責任・外部監査対応も評価軸に加えるべき",
+   "tag": "ガバナンス",
+   "nk": "AIセキュリティ 説明責任",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zS0d0YTFwdFhVdF9ESWFIdUdhTXNaV0dEWl9HSExSbVhmLUtfUk81Q1k2eFkzaDR2Z2UyMUtxNUIzMVh6Z2JuS3IzWmg1QU8wRkhZLXFJS2xteUVrM21JTVhlLTBPZTlMWlBra2RBeWk?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "DeepMind責任者、2028年までに最小AGI確率70%と指摘",
+   "summary": "DeepMind副社長Shane LeggがAGIの到来を2028年までに70%の確率で予測。超知能時代への経営判断が急速に迫っている。",
+   "why": "10年以上の第一線での就業継続を想定する際、AGI時代への職業・スキル転換を今から構想する必要が高まる",
+   "tag": "AI",
+   "nk": "AGI 2028 予測",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ydUZGVUhDVWNWbjM3b0o3RW5nVHdPdjZZM3pHYW9OR0JxV3g3b1U3LVBBQVA0d3BMa1JsSHNXZnV3Y3V0RkZ5OVJLOWhKVVdYRGVNaUVHSEZuUG8zTnRnTHJqWXdQcVVMZEI5SjBYTHFCN3VO?oc=5"
+  },
+  {
+   "title": "Google、企業向けAIエージェント「Gemini agent」を本格展開",
+   "summary": "GoogleがGoogle Workspace全体にマルチエージェント「Gemini agent」と業務特化型「minis」を展開。外部モデル（AnthropicやOpenAI）も選択可能、中小企業向け割引も用意。",
+   "why": "金融機関でのAI活用審査時に、エージェント型システムの導入効果・リスク・コスト構造を具体的に判断する必料があり、業界標準例を知ることが急務",
+   "tag": "AI",
+   "nk": "Gemini エージェント Workspace",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
+  },
+  {
+   "title": "Google AI Ultra、サードパーティAIエージェント対応開始",
+   "summary": "Googleが「Hermes Agent」「OpenClaw」など特定AIエージェントで個人向け最上位プラン「AI Ultra」の利用枠を開放。エージェント生態系の統合が加速。",
+   "why": "複数AIモデルの統合利用が可能になる中、企業のAI選択肢や依存リスクの評価基準が変わる",
+   "tag": "AI",
+   "nk": "Google AI Ultra エージェント",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/"
+  },
+  {
+   "title": "全国62事例のAIエージェント導入「用途＆サービス名」整理",
+   "summary": "アイスマイリーが全国企業のAI実装事例62件を整理。どの業種が何のエージェントで何をしているかが一覧化される。",
+   "why": "金融機関で上がってくるAI案件の実行可能性を、他業種の実装状況と比較検討する時間が短縮できる",
+   "tag": "AI",
+   "nk": "AIエージェント 導入事例",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html"
+  },
+  {
+   "title": "AI活用で費用が予算超過、単位経済性での評価へシフト",
+   "summary": "IDC予測：2029年までに大企業IT部門トップの4割が「予算順守」から「AI単位経済性」での評価対象に。成果1件当たりのコスト説明が求められる。",
+   "why": "AI活用案件を審査する際、単なる自動化の有無ではなく、単位経済性まで計算する基準設計が不可欠になる",
+   "tag": "AI",
+   "nk": "AI ROI コスト評価",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html"
+  },
+  {
+   "title": "AIコスト削減は幻想か、人件費実態調査で判明",
+   "summary": "freee調査：76.2%がAI導入前コスト予測を難しいと感じ、39.1%は効果の定量測定もできていない。人的工数含めた総コスト把握が課題。",
+   "why": "AI案件審査時に、導入直後の数字ではなく、運用人員・ステッピングの隠れコストまでを見積りに含める必要がある",
+   "tag": "AI",
+   "nk": "AI コスト 人的工数",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003875/"
+  },
+  {
+   "title": "AIで誰もが開発できるなら、エンジニアの価値はどこにある？",
+   "summary": "Wix日本代表へのインタビュー。ノーコード/ローコード化が進むなか、エンジニアの差別化要因が問われている。",
+   "why": "自分のキャリアが10年以上続くために、自動化される領域と人間にしかできない価値を明確に認識する必要がある",
+   "tag": "AI",
+   "nk": "エンジニア スキル 価値",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ENEZPbk0wZ1AzOFEzMDNCS2pnM000TFdnQ0phUHhzLVdVRDBSd2dmSlQzaHhYazFibzF3dUVfaFJ0cks5MlZJN0Vfbno5VjFXR2VxUEZ3OXdCM2pEWnVjTDM3QU1FUXpu?oc=5"
+  },
+  {
+   "title": "Anthropic等がエージェント認可標準「WAG」発表、OAuth基盤",
+   "summary": "AnthropicやOpenAI等がAIエージェント向けアクセス制御標準「WAG」を共同策定。共有APIキー不要で、エージェント単位の追跡・権限管理が可能に。",
+   "why": "複数エージェント導入時のセキュリティ・管理負担が標準化で軽減されれば、企業のAI活用判断のハードルが下がる",
+   "tag": "AI",
+   "nk": "WAG エージェント 標準",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"
+  },
+  {
+   "title": "AIが刷新したセキュリティ専門家に求められる4つのスキル",
+   "summary": "AIの登場でセキュリティ職人に求められるスキルセットが急速に変化。従来の手法では通用しなくなる段階。",
+   "why": "組織内でAI案件審査を続ける職種も、AIセキュリティの最前線知識を持つ必要があり、継続学習が必須",
+   "tag": "AI",
+   "nk": "AIセキュリティ スキル",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSl9DVTloNEtKMF9rY09RS01rU1puV0pVeXlqdzBOSjBmRk95VG1WYTRlTUJXTUg2MGFrT2VOTV9CZlFHc3JRZHJOSVdaeXloY0Zv?oc=5"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T14:45+09:00",
+ "stats": {
+  "candidates": 102,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7501,
+  "tokens_out": 2139
+ }
+}
