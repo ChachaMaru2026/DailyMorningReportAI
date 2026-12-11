@@ -1,152 +1,143 @@
 {
- "headline": "市場反発も米株先物安で伸び悩み、AIエージェント実装が加速",
+ "headline": "米国株3%下落、AI関連懸念と金利引き上げ懸念で市場が弱気に転換",
  "market": {
-  "mood": "まちまち",
+  "mood": "弱気",
   "points": [
-   "日経平均は反発（281円高5万9636円）、FOMC通過で安心感が出たが米株先物安で中盤から伸び悩む",
-   "米国ではAI株が買われナスダック2.3%上昇、AIエージェント実装の事業化が進む段階へ",
-   "新興市場ではスタートアップのAI関連企業が育成段階、タイのAI企業が2027年IPO検討など地政学的リスク回避の動きも並行"
+   "米国市場がAI資金調達懸念と追加利上げ観測を背景に約3%下落、テック株が打撃を受けた",
+   "日経平均も2000円超の下落で、ダウ平均の大幅下げの流れを受けた",
+   "AI企業の資金調達コスト上昇がAI投資の収益性に対する疑問を生む"
   ],
-  "nk": "日経平均 AI株 市場",
+  "nk": "日経平均 AI株 下落",
   "sources": [
    {
-    "title": "午前の日経平均は反発、ＦＯＭＣ通過で安心感 米株先物安受け中盤から伸び悩む - Reuters",
+    "title": "日経平均2000円安「Xマス・ショック」再来を警戒 景気減速に懸念 - 日本経済新聞",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRWtOU0VyRHVIek8zS1J4c0laQkFJTkdPWGlEMTdjQXhiS0tNcjl2UWlkVWR3SldrcTlnLWVkcDhpc19vcXhpYmxWOFpBTEJYd1hvNkk0eWpUWC1SSjhLME5SYVRRY05NMW1Vc0R2eFIzTDBrNGJZZ0hOd1NpeEdyZFFOd0ZqUQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZd1hyaXRwWUh5cy1pYXVNNnlfWUZTZ2hfUmJUNmJ6ZkNNMDhGWk5rZ1lkQ0YxS2dldUxjRm5YLUFmLU5zZVQwb25yU2xZb2tJY3pIOTB4M05vd0RzTnVLbzdjMEVnV2hDa2VBQQ?oc=5"
    },
    {
-    "title": "日経平均前引け 反発 281円高の5万9636円 - 日本経済新聞",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfVmJOaTVKcUlHa2VxUGlWekJrd25WOERuZ2NEaWM3T2I3a3Z4aXZtLU1qbEFzMDlId0p2TUtCMDI4bnE0Zjdaa0xHNDQyMEk1RUppNnY5d2RSXzRtY1Rac19EZWxwUW5sanA1LQ?oc=5"
-   },
-   {
-    "title": "AI Stocks Power Wall Street Higher, Nasdaq Jumps 2.3% - Moomoo",
+    "title": "European Shares Seen Lower Amid AI Jitters, Interest-rate Concerns - Nasdaq",
     "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRFV2SS1Vdjh6UzViSkdkQzlhUFpuOVZCWWJYRXA3Z0lISjczSGJZSUNua1BnZld5aVZGSWhhVnJHZllLdm1Fd0ZVeUQydjBHRVdCaUhOUkZuNk10dFlFVlloZWcxZGVodGduS05FZjlIWXIxdW1JVE5PdW1fb0d6RE5fMFlHREV1ZFRoYlJLdUwzdlBUWTZzLWdZdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWUtzOVFUMFNybXRuUlUzeDJ0SDVNdEF2WC05eGgtRG1naUlHaWlIbnpyV3A0MFdoU2stMm9NZXFMUHJkdnhIWUN5MzBlRUJmQVk1MmZSLThMNWZuX2IxNUd4U3ZBZG1MV0FIR1p6MmF6Z3JuTUVUcUFDaFZpZ1p3cmkxSjh0RklBVUJyeDdlM0c3eUMtcThjSmF0angtdw?oc=5"
+   },
+   {
+    "title": "Stocks Settle Sharply Lower on AI Funding Concerns and Fed Tightening Fears - Na",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd25FbnZ1S1JpdjRIRzctS0RtdFI4RzhMYzlpbVh5eHd6cGZ6VWVYcjJrQ0NkTzhtZHgtVnNlZHdfcVpvbmREcFkyMEZjWkN5MmtST3VuTDNEMkFWOXpMZEdackJKa050M3JJLThYa3A5UmdERi1oeXBVeXJIeHBHR2pXbjRkODl6MzJBUU54NGRaSzBvUDdOdEd0Yjh6UEhqMWp1VnpRUQ?oc=5"
+   },
+   {
+    "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5"
+   },
+   {
+    "title": "【速報】日経平均株価 一時2000円超下落 ダウ平均大幅下落の流れ受け - Yahoo!ニュース",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9pUVU5SXQwVFk5LXNOTFVLZlVWSHNlUEEwVVRVRXExSHgyQ0pHY1pURzF3ZWswZExvblp1WjA5SmVMRERucW1ZdkY4dlZOckNl?oc=5"
    }
   ]
  },
- "governance": [
-  {
-   "title": "NIST、超知能リスク管理枠組み2.0案を公開",
-   "summary": "NISTが次世代AI（超知能）のリスク管理フレームワーク2.0の草案を発表。規制当局と企業の安全性対応が一層求められる段階に。",
-   "why": "金融機関のAI活用審査では、単なるユースケースごとのリスク評価から、超知能時代を見据えた枠組み適応が必須になる",
-   "tag": "ガバナンス",
-   "nk": "NIST AI リスク管理",
-   "source": "NIST News",
-   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks"
-  },
-  {
-   "title": "EU規制が域外企業にも拡大、NIS2・AI法・サイバーレジリエンス法",
-   "summary": "EU発のデジタル規制がEU域外企業にも適用される「長い腕」の影響拡大。企業のグローバルコンプライアンス負担が増加中。",
-   "why": "金融機関は国内AI活用だけでなく、グローバル規制に対応できるガバナンス設計を今から検討しておく必要がある",
-   "tag": "ガバナンス",
-   "nk": "EU AI法 規制",
-   "source": "IAPP（Googleニュース経由）",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVnB6ZnRYUUhRbGFoVXZYWjFQaTZDU3dEQ29ST1dmVmNFZ1BJTkc3RGNRdktWM0dPVDdlZk9wQnZhVG41c2dqa3lZeHdDMDEweWpGU3kwQ1JoQ3c5UUUtdU9vMlJNeWVvLS1pM2NrWEZPVHc5amlSVlY1T0E4emRORWh6anEySVpXUGRxNE1GSXR6VlBQcmw5aVdnOW50XzBrRC04c1FzYnlhN3h5c092SVFVOW5IVExEOGRBQVpIOGR2UQ?oc=5"
-  },
-  {
-   "title": "AIセキュリティ対策は「対策済み」でも説明不足が盲点",
-   "summary": "企業がAIセキュリティ対策を講じていても、取引先への説明・証明ができていない実態が調査で判明。サプライチェーン全体での可視化が課題。",
-   "why": "社内でAI活用案件を審査する際、実装後の説明責任・外部監査対応も評価軸に加えるべき",
-   "tag": "ガバナンス",
-   "nk": "AIセキュリティ 説明責任",
-   "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zS0d0YTFwdFhVdF9ESWFIdUdhTXNaV0dEWl9HSExSbVhmLUtfUk81Q1k2eFkzaDR2Z2UyMUtxNUIzMVh6Z2JuS3IzWmg1QU8wRkhZLXFJS2xteUVrM21JTVhlLTBPZTlMWlBra2RBeWk?oc=5"
-  }
- ],
+ "governance": [],
  "items": [
   {
-   "title": "DeepMind責任者、2028年までに最小AGI確率70%と指摘",
-   "summary": "DeepMind副社長Shane LeggがAGIの到来を2028年までに70%の確率で予測。超知能時代への経営判断が急速に迫っている。",
-   "why": "10年以上の第一線での就業継続を想定する際、AGI時代への職業・スキル転換を今から構想する必要が高まる",
+   "title": "生成AIで時間が浮いても休暇に回らず、85%が別業務へ",
+   "summary": "デンマーク2.5万人対象の研究で、生成AIで効率化した時間の大多数が別の仕事に充当され、労働時間や賃金構造の変化が起きている。",
+   "why": "AI導入後の実際の組織変化を把握できる。生産性向上が従業員の福祉向上に直結しない実態を理解する上で重要。",
    "tag": "AI",
-   "nk": "AGI 2028 予測",
+   "nk": "生成AI 労働時間 雇用",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/"
+  },
+  {
+   "title": "中国がAIによる業務自動化と雇用・再就職に注力",
+   "summary": "中国の中央経済工作会議で、生成AIによる業種横断的な業務自動化と、それに伴う雇用・再就職対策が政策課題として浮上。",
+   "why": "世界最大級の市場でAI産業政策が産業構造や雇用に与える影響を知ることで、自社戦略の中長期見通しに役立つ。",
+   "tag": "AI",
+   "nk": "中国AI政策 雇用",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFV2Z0hnSWFDMDVaTy1nMHdZbFhCdnJIbGxlVHVGZHJ4cjQ1RjlRRTJBbDYzT19iZ0xCcU1KM29DbHMxajJ2YW9WUWVSb1hUejVvanI0ZUVkMUoybkpnRDdmaldFMUJvRzFUQjBQN2E5Z3Zudl8xYktqeV9DMnpnajFOT3VOSmdI?oc=5"
+  },
+  {
+   "title": "Anthropic CEO、超知能の力を認める",
+   "summary": "Anthropic最高経営責任者ダリオ・アモデイが、トランプ大統領の超知能の影響力に関する見方が正しいと発言。AGIに対する認識が産業で共有されつつある。",
+   "why": "AGI到来時期やAGI後の社会変化が、今や企業トップレベルで真摯に議論されていることを示す。自社の中期計画に反映させるタイミング。",
+   "tag": "AI",
+   "nk": "AGI 超知能",
    "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ydUZGVUhDVWNWbjM3b0o3RW5nVHdPdjZZM3pHYW9OR0JxV3g3b1U3LVBBQVA0d3BMa1JsSHNXZnV3Y3V0RkZ5OVJLOWhKVVdYRGVNaUVHSEZuUG8zTnRnTHJqWXdQcVVMZEI5SjBYTHFCN3VO?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WHNmQUJIbzNDYTlrZzJ5MzRiczlsb25KNjNVNEZjM1drN3I1SlVpVDQ2S2pDd0hoTEtkN2lkTTBlUUVGLVpoUFo5NmVzSUZfYlFXd1NuRU1HYW4wZnU3QjVkMllfZXJUYkcwci00YzFTMVVuVkRmR19oWDlWWHM?oc=5"
   },
   {
-   "title": "Google、企業向けAIエージェント「Gemini agent」を本格展開",
-   "summary": "GoogleがGoogle Workspace全体にマルチエージェント「Gemini agent」と業務特化型「minis」を展開。外部モデル（AnthropicやOpenAI）も選択可能、中小企業向け割引も用意。",
-   "why": "金融機関でのAI活用審査時に、エージェント型システムの導入効果・リスク・コスト構造を具体的に判断する必料があり、業界標準例を知ることが急務",
+   "title": "AIのリモート業務能力が急伸、ただし即座には雇用喪失なし",
+   "summary": "AIのリモート業務能力が急速に成長しているが、直ちに人間の仕事が消えるわけではない。段階的な職務変化が進行中。",
+   "why": "AI導入による雇用への悲観論ではなく、現実的な変化のペースを理解できる。金融機関内のAI活用計画の時間軸を設定する根拠になる。",
    "tag": "AI",
-   "nk": "Gemini エージェント Workspace",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/news/article/2612/10/2000003888/"
-  },
-  {
-   "title": "Google AI Ultra、サードパーティAIエージェント対応開始",
-   "summary": "Googleが「Hermes Agent」「OpenClaw」など特定AIエージェントで個人向け最上位プラン「AI Ultra」の利用枠を開放。エージェント生態系の統合が加速。",
-   "why": "複数AIモデルの統合利用が可能になる中、企業のAI選択肢や依存リスクの評価基準が変わる",
-   "tag": "AI",
-   "nk": "Google AI Ultra エージェント",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/10/2000003911/"
-  },
-  {
-   "title": "全国62事例のAIエージェント導入「用途＆サービス名」整理",
-   "summary": "アイスマイリーが全国企業のAI実装事例62件を整理。どの業種が何のエージェントで何をしているかが一覧化される。",
-   "why": "金融機関で上がってくるAI案件の実行可能性を、他業種の実装状況と比較検討する時間が短縮できる",
-   "tag": "AI",
-   "nk": "AIエージェント 導入事例",
-   "source": "ITmedia AI+",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news039.html"
-  },
-  {
-   "title": "AI活用で費用が予算超過、単位経済性での評価へシフト",
-   "summary": "IDC予測：2029年までに大企業IT部門トップの4割が「予算順守」から「AI単位経済性」での評価対象に。成果1件当たりのコスト説明が求められる。",
-   "why": "AI活用案件を審査する際、単なる自動化の有無ではなく、単位経済性まで計算する基準設計が不可欠になる",
-   "tag": "AI",
-   "nk": "AI ROI コスト評価",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/10/news031.html"
-  },
-  {
-   "title": "AIコスト削減は幻想か、人件費実態調査で判明",
-   "summary": "freee調査：76.2%がAI導入前コスト予測を難しいと感じ、39.1%は効果の定量測定もできていない。人的工数含めた総コスト把握が課題。",
-   "why": "AI案件審査時に、導入直後の数字ではなく、運用人員・ステッピングの隠れコストまでを見積りに含める必要がある",
-   "tag": "AI",
-   "nk": "AI コスト 人的工数",
-   "source": "ITmedia AI+",
-   "url": "https://kn.itmedia.co.jp/kn/article/2612/10/2000003875/"
-  },
-  {
-   "title": "AIで誰もが開発できるなら、エンジニアの価値はどこにある？",
-   "summary": "Wix日本代表へのインタビュー。ノーコード/ローコード化が進むなか、エンジニアの差別化要因が問われている。",
-   "why": "自分のキャリアが10年以上続くために、自動化される領域と人間にしかできない価値を明確に認識する必要がある",
-   "tag": "AI",
-   "nk": "エンジニア スキル 価値",
+   "nk": "AI 雇用 職務変化",
    "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ENEZPbk0wZ1AzOFEzMDNCS2pnM000TFdnQ0phUHhzLVdVRDBSd2dmSlQzaHhYazFibzF3dUVfaFJ0cks5MlZJN0Vfbno5VjFXR2VxUEZ3OXdCM2pEWnVjTDM3QU1FUXpu?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1LOF9IbnA0ZEgxaVdmSEctcXJuZmNzUEJRSWZNbWlTaTBLNjF0dUtuWmxvVUxXR1hPLUw5eEhUMEI3YWpQSVQxdlVxTEVOV0IzSmkw?oc=5"
   },
   {
-   "title": "Anthropic等がエージェント認可標準「WAG」発表、OAuth基盤",
-   "summary": "AnthropicやOpenAI等がAIエージェント向けアクセス制御標準「WAG」を共同策定。共有APIキー不要で、エージェント単位の追跡・権限管理が可能に。",
-   "why": "複数エージェント導入時のセキュリティ・管理負担が標準化で軽減されれば、企業のAI活用判断のハードルが下がる",
+   "title": "Anthropic、AIエージェント『Claude Duet』を日本含む150地域で提供",
+   "summary": "常時稼働型AIエージェント『Claude Duet』の研究プレビューが終了し、Pro以上の有料プランで150以上の国と地域で利用可能に。承認頻度も3分の1削減。",
+   "why": "エージェント型AIの実用化が進み、業務の実装段階に入る。自社での導入可否判断のための具体的な事例が増える局面。",
    "tag": "AI",
-   "nk": "WAG エージェント 標準",
+   "nk": "AIエージェント ビジネス活用",
    "source": "ITmedia AI+",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/09/news072.html"
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/"
   },
   {
-   "title": "AIが刷新したセキュリティ専門家に求められる4つのスキル",
-   "summary": "AIの登場でセキュリティ職人に求められるスキルセットが急速に変化。従来の手法では通用しなくなる段階。",
-   "why": "組織内でAI案件審査を続ける職種も、AIセキュリティの最前線知識を持つ必要があり、継続学習が必須",
+   "title": "Runlayer、AI規制基盤で9000万ドル調達",
+   "summary": "企業のAIエージェント統制基盤であるRunlayerがシリーズBで9000万ドル調達。AIエージェントの組織運用に特化した基盤への投資が活発化。",
+   "why": "AIエージェント導入時に必要なガバナンス層への市場需要が明確で、金融機関でも同様の仕組みが必須になることを示唆。",
    "tag": "AI",
-   "nk": "AIセキュリティ スキル",
+   "nk": "AIエージェント ガバナンス",
    "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RSl9DVTloNEtKMF9rY09RS01rU1puV0pVeXlqdzBOSjBmRk95VG1WYTRlTUJXTUg2MGFrT2VOTV9CZlFHc3JRZHJOSVdaeXloY0Zv?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCczkyLWFORmVYano1N1dNRnFTNzItTkRaUjZOUThhZFpOY3hmeGx3RVFhYlphSEFKcFJDZ2JBTjhZckd6aThfU2lkalVUOVZxTGhObmNZNWQ3dw?oc=5"
+  },
+  {
+   "title": "Microsoft『MAI Code 2.1』、コスト10分の1で最先端レベル",
+   "summary": "MicrosoftのLLM『MAI Code 2.1』がOpenAIの『GPT-6.2 Astra』並みのコーディング性能をコストの約10分の1で実現。コスト効率が大幅改善。",
+   "why": "AI導入時の費用対効果が急速に改善される動きが加速。自社システムの構築・維持でのAI活用判断基準が変わる可能性。",
+   "tag": "AI",
+   "nk": "LLM 開発コスト",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/"
+  },
+  {
+   "title": "Google、文字起こし特化『Gemini Transcribe 1』発表",
+   "summary": "GoogleがGemini Transcribeシリーズを発表。精度向上とAPI料金引き下げを実現し、YouTubeの字幕や汎用アプリに導入。",
+   "why": "金融機関の顧客対応（コールセンター等）やコンプライアンス文書化でも活用できる音声AI技術が実用化段階に。",
+   "tag": "AI",
+   "nk": "音声AI 文字起こし",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/"
+  },
+  {
+   "title": "Meta『Muse』、Adobe連携でPhotoshop/Acrobat統合",
+   "summary": "MetaのAIエージェント『Muse』がAdobe他7社のサービスとコネクタを統合。PhotoshopやAcrobatなどをMuseから呼び出し可能に。",
+   "why": "AIエージェントのマルチツール統合が進み、業務オーケストレーション層の完成度が上がる。金融業務でも同様の統合が必要になる可能性。",
+   "tag": "AI",
+   "nk": "AIエージェント 業務統合",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/"
+  },
+  {
+   "title": "日立とSakana AI、国産AI産業適用で協業",
+   "summary": "日立とSakana AIが国産AI開発で協業。セキュリティとソブリンAI対応を進め、産業への適用を加速させる。",
+   "why": "国内金融機関が調達できるAI基盤の選択肢が広がる。規制対応やデータ主権の観点でも重要な動き。",
+   "tag": "AI",
+   "nk": "国産AI ソブリン",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/"
   }
  ],
  "beauty": [],
  "ai": true,
- "date": "2026-12-10",
- "generated_at": "2026-12-10T14:45+09:00",
+ "date": "2026-12-11",
+ "generated_at": "2026-12-11T16:39+09:00",
  "stats": {
-  "candidates": 102,
+  "candidates": 103,
   "to_ai": 58,
   "x_read": 0,
-  "tokens_in": 7501,
-  "tokens_out": 2139
+  "tokens_in": 7350,
+  "tokens_out": 2042
  }
 }
