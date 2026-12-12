@@ -1,0 +1,124 @@
+{
+ "headline": "OpenAI GPT-6.3 Astraが動画・音声を直接理解、使用量3倍に拡大",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "米国でAI投資の不透明感が続き、市場は荒い値動き。テック大手の新モデル発表が相次ぐも、実装効果の見通しが不明確",
+   "AI規制の方向性が定まらず、政権や企業間の対立。米国での規制枠組みの確立が遅れている",
+   "金融セクター含む産業全体でAI導入の投資判断が難しく、効果測定や人員計画が不確実な局面"
+  ],
+  "nk": "日経平均 AI投資 不透明感",
+  "sources": [
+   {
+    "title": "日経平均は荒い値動き AI投資の不透明感続く - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ySDFDOTM5b0NFR0xyTDZNN0lhYW9uOGt0ZWRlZTNZX0ljM29mbzFjV0FFUGNIOXlQTTdiTHpOZmFVVW11SFpxZF9ha0ZuNHZ0NFIwY05hWUh6YjRDdXdRM2FDdHpZVFdaYi1UYQ?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "Anthropicとトランプ政権、AI規制の計算量基準で対立",
+   "summary": "計算量10の25乗か26乗かをめぐり、Anthropicと米政権が規制枠組みで意見相違。規制の実効性と技術実装可能性のバランスが争点になっている。",
+   "why": "金融機関内のAI活用審査では、計算量基準など規制が確定する前にルール設計が必要。政策不確実性を念頭に置いた柔軟なガバナンス枠組みが重要",
+   "tag": "ガバナンス",
+   "nk": "AI規制 計算量基準 トランプ",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qTnVrUGpUVUx5UWJQLWowU3hrYjlWckVTdDlLX0drZ3gwVVFkQkJkelR2V2hkTDY3emkwWmVpWWRwWkNkeDhGblp2UHlodm9ITFR0Vng1cjE0b2hIZzFuMlVNX2xlT0pvSGc?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "OpenAI GPT-6.3 Astraが動画・音声対応、使用量3倍化",
+   "summary": "新型AIモデルが音声・動画を直接理解でき、自律稼働モード「Persistent mode」を搭載。同料金で前世代の約3倍利用でき、API料金は据え置き。コーディング・専門業務性能も向上。",
+   "why": "金融機関の業務自動化案件評価の際、モデル性能向上の度合いと実装コストの関係が大きく変わる可能性がある",
+   "tag": "AI",
+   "nk": "GPT-6.3 動画音声理解 API",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/"
+  },
+  {
+   "title": "AIエージェントの新潮流は「スキル」「ループ」「ハーネス」",
+   "summary": "AIエージェントの設計・実装パターンが体系化され、スキルの定義、実行ループ、制御ハーネスという3要素が浮上。業務オーケストレーション実装の標準化が進む。",
+   "why": "社内から上がってくるAI活用案件を評価する際、エージェント設計の成熟度で実現性を判断する指標になる",
+   "tag": "AI",
+   "nk": "AIエージェント スキル ループ",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MTVZXZktqaVJ3VlJUVzgzVGtYWGhmREg5Zk5hSG5CUElYenVVbjFRR2pkWElBZExiVGdHMmpkOHI5M0hHcHR4LXJXd3k0RHd0UVZ5aVllbEttSFpGVGFR?oc=5"
+  },
+  {
+   "title": "Geminiエージェント、日本含めグローバル提供開始",
+   "summary": "Google CloudがGeminiエージェントをグローバル展開。「minis」など特化型AI、Microsoft Entra ID連携など、ガバナンス機能を強化。企業向けAIの実装が本格化。",
+   "why": "金融機関でのAI導入は大型クラウドプロバイダーへの依存が深まり、ベンダーロック・インリスク評価が必須要件になる",
+   "tag": "AI",
+   "nk": "Geminiエージェント ガバナンス",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html"
+  },
+  {
+   "title": "AI時代の雇用削減：タイ銀行が45歳以上希望退職",
+   "summary": "タイの銀行がAI導入に備え、45歳以上向けの希望退職制度を実施。AI進化に伴う人員構成の転換が先進国以外でも始まっている。",
+   "why": "10年以上キャリアを続ける道を考える上で、同年代の雇用流動化が自分のスキル・価値の再定義を促す参考情報",
+   "tag": "AI",
+   "nk": "AI導入 雇用削減 人員計画",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdXVMZ0NmZ1U1V0RkaUFaS296R3RnS29MT2E3dXVtdHNWZTRjZ1E2Tjl0RDlSblY1NEpzcmFjbUJvYjdsS1JxVTBGUHEza0FQVmYyazg2SUZhOVdTUUExdHFjdWs3dWlmRVd6TTVEYjlzXzY0WHF6OEgwZFYtQW1YUUNiM01ta0NUSzRfX3FBSGVncllYRXNlTWt2S0hqLTQ?oc=5"
+  },
+  {
+   "title": "2027年に求められるAI時代のスキル10選",
+   "summary": "AIが急速に進化する中、雇用主が求める新しい職業スキルが明確化されつつある。コーディング・データ分析に加え、AIツール運用・倫理判断・変化適応力が重視される傾向。",
+   "why": "自分のエンプロイアビリティを高めるには、AIツール操作だけでなく、ビジネス判断や倫理判断力の磨き方が分岐点になる",
+   "tag": "AI",
+   "nk": "AI時代 スキル 雇用",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeG9TM29uRFl1WGxuNi0yaGIyMi02RVBwSjM2cHVtY3BkSEV3YUZxXzkxTUo5MTg3a1p5UjJuaWJsVEhDRFhlZHJVZDdQdW43N0RmUUZZT3N1YWV4RzFPOC1WLVU3cnYxbV9CX0FON0lXbDdwdURKQW9EMzF2a0kxT2dDMkJFT0RyZzhhMWRyU0lpZ2VRTUhVWEdCNEdTSHlxVXpRc3Y4NXQ4eklPSVVTZlZmeGpsdktCOFHSAcoBQVVfeXFMUDc1UEkzZEdSajhNcWx5WEh0R2plUUxPNVlOeDJyQThNMjEyUWdQWEQ2UTJwajJWZWtEUGM0MUNKU2c2STh0UzQ3SmdkbXVuWUo5Y01IckFfcWdRME5aQTl4RzdNdzNDQlptZHUyVWt3X0ZwYi04WVVEaW84cW9qWHpZekNhdzhYWldvLXEzQjBxaWx0cFo2ZEo3Mm5iOS1LVjBEaTcyT3dTdERubHNWcmdydGRaQXFZRE9nbFVZZXQwY2FGcDBSbU1iZw?oc=5"
+  },
+  {
+   "title": "AI導入の実装ギャップ：スキルだけでは不足",
+   "summary": "従業員スキル向上だけでなく、組織文化・プロセス・リーダーシップの変化がAI導入を成功させるために不可欠。技術と人・組織のズレが課題。",
+   "why": "金融機関内でAI活用案件を審査する際、技術部門の能力評価だけでなく組織全体の変革準備度を見極める視点が必要",
+   "tag": "AI",
+   "nk": "AI導入 実装ギャップ 組織",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlN6TTE1bnZsdlpSNm9LdHV0NDFOSmhyall4Nlo3SmstQjdQbnhzeEpmMHN2Mk1SalJiMm5acFlkbjFjWW5IZmM3cFZmdlU4aE80OVhoS3l2emFsTG5kakJKRDBXNjdkQ0I3Y3JaWmNqMUt5UjdoaHVKMXRXYzVFUUF6eXROUU1BNEJReTdaWUVMb0VjZ3FJSlIyWGxYMU5YSl9ZM1J0VzQ4aFBwX2MtaA?oc=5"
+  },
+  {
+   "title": "ソニー、生成AIでない本物の写真を証明するサービス開始",
+   "summary": "ソニーが写真の真正性を証明する新サービスを開始。生成AI拡大に伴う偽造画像問題への対抗手段として注目。スマホ搭載の可能性も検討中。",
+   "why": "金融取引では本人確認・文書真正性が重要。AIが画像を生成しやすくなる中で、検証技術の進化が金融機関の基盤要件になる",
+   "tag": "AI",
+   "nk": "画像真正性 証明 生成AI",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SRGRsSWpMZURRWl9WNmRVaEtMNXZFX2FnTHpqbUVoRFJRWTlRUlJhMTI4RHNHUzk0T1ZEM095X2ZuRWRONlNyVXE3S0NudzRld1lva3ZPQVZTYjQ5d1dFRXhrelZuZllKSm41NnVwdHBNTGk4RFdZYjl5V1IyaDA?oc=5"
+  },
+  {
+   "title": "韓国出版界、生成AI学習に「定価の30倍」を要求",
+   "summary": "韓国の出版業界がAI学習に使われた本の対価として、定価の30倍の支払いを求める動き。著作権保護の対価基準が実務レベルで決まりつつある。",
+   "why": "金融機関がAI導入時に利用するデータ・コンテンツのコスト見積もりが大幅に上昇する可能性があり、事業採算性の再評価が迫られる",
+   "tag": "AI",
+   "nk": "著作権 生成AI学習料 韓国",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvN0lYRjFWM25BdHc1c01aS1gtdEdUamZVNFJjS2ltQWhMWG1HVWZuTHY2Ylg0Q3RWb0ZyaUVIUlRXMm5ZdHpxQ2FWNXVlc0Z3WGxsRW1TTjhhdGJtdTVwdVVDb3R1UGM?oc=5"
+  },
+  {
+   "title": "日本AIコーディングアシスタント市場、2035年に28億米ドル規模へ",
+   "summary": "日本の開発支援AI市場はCAGR 19.9％で拡大し、2035年に28億4770万米ドル規模に。ソフトウェア開発の自動化・生産性向上が駆動力。",
+   "why": "金融機関のシステム開発・運用コストが大幅に削減される一方で、AI活用の内製化と規制対応の両立が経営課題になる",
+   "tag": "AI",
+   "nk": "コーディング支援 市場規模 日本",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCM0R0M1hfNDZjTHh0anQwck1aSTVLLWZta0ZZRnZrU0NUelkwcm5CZWhTd2dpRXNFd1E0N2w3QVYwQkZPc2g1Y1pPRmxCWjg?oc=5"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T16:44+09:00",
+ "stats": {
+  "candidates": 97,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7355,
+  "tokens_out": 2024
+ }
+}
