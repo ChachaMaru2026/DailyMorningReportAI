@@ -1,111 +1,130 @@
 {
- "headline": "AI研究自動化と規制の国際標準化が企業のガバナンス課題の中核に。",
+ "headline": "日本製造業の景況感が34年ぶり高水準、AI株が買い戻され日経平均反発",
  "market": {
-  "mood": "様子見",
+  "mood": "強気",
   "points": [
-   "AI関連株の決算（Oracle等）と日銀金融政策決定会合（12/18）が来週の日経平均の主要な材料。",
-   "米国・中国がAI覇権競争で異なる課題（米国は規制、中国は技術）を抱えており、企業戦略への影響が継続。",
-   "市場全体は不確実性が高く、政策判断と企業業績の両面から動向を注視する局面。"
+   "日本銀行短観で製造業の景況感が1991年以来の高水準に到達し、基礎的な経済強度が改善している",
+   "AI関連株への買い戻しと原油安による物色の広がりで、日経平均が大幅に反発している",
+   "米ハイテク株の堅調さが追い風となり、市場全体のリスク選好姿勢が継続している"
   ],
-  "nk": "日銀金融政策 AI関連株",
+  "nk": "日経平均 AI株 反発",
   "sources": [
    {
-    "title": "来週（12/14～18）の日経平均株価の予想レンジは、5万5500～5万9500円！ 12/18の日銀金融政策決定会合後の会見、米オラクルなどAI関連株の決算に",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWi1GY2hFSU5VbTZydnlKVmtzSG5ZYnpQX05OeVoydG5SWUY1QkZvLUxsd1ltZ2NieVFjZ1BOYjBZQ3l0OF9fN0FiYVVSbkFrZlVZ?oc=5"
+    "title": "Japan manufacturers' business confidence hits highest level since 1991",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991"
    },
    {
-    "title": "US, China each have an Achilles' heel in the race to dominate AI",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/spotlight/comment/us-china-each-have-an-achilles-heel-in-the-race-to-dominate-ai"
+    "title": "午前の日経平均は大幅反発、ＡＩ株中心に自律反発 原油安で物色に広がり - Reuters",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeENiSFdTUkJYR0dLZlU3WFgyRXg1LXQzWW03VFU3cVpUdlN5dnZIU1hpS0paRmk4YlZwRHhRVklkWUxzeEl4VncwN1FzZUJCcUtYUWxaWVZkUW1mQkh5bVVzc2pmSkNyaGc4LXJrTFlmX21GcF9QeEFSaTNpYVFhYXc1NlFCQQ?oc=5"
+   },
+   {
+    "title": "東証前引け 日経平均は反発 AI関連に買い戻し 日銀短観も支え - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fWlFGaGRjNHFjdTJUWkpELVY2eElicTdwY1JTVW83OUU2TGowTFZFSjRqTWlvWW4yajl2WFNhZ0pNVXFkeS1RMzlfeWxKT0ZiUEcxNWNEaExBa2lrTXpvQzFGS29zdENjTlp0bg?oc=5"
+   },
+   {
+    "title": "日経平均、米ハイテク株高が追い風（先読み株式相場） - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mZEp4ak1qRmtucHZQXzZrX1ptaE9mYTdTR0hvYWhZd2R2UzFTdlVMb0cwTGZmdTVpbGZVajVkamxNQnRPZlM2M21DTktKRkRFUWRPYU5RaTNZN1ZQYTQ2UG9CUEJWOFpXaUJZRQ?oc=5"
    }
   ]
  },
  "governance": [
   {
-   "title": "WTO次長、AI規制の国際標準化を促進",
-   "summary": "WTO次長が各国でのAI規制の「断片化は貿易リスク」と指摘し、国際標準の適用促進を主張。グローバル企業への規制遵守負担が増加する可能性。",
-   "why": "金融機関のAI活用も国際取引に関わる案件であれば、地域別規制の動向追跡と標準準拠体制の整備が急務。",
+   "title": "MS、AI規制を加速するよう議会に要請",
+   "summary": "マイクロソフト社長が2027年前半のAI規制法成立を要請。規制順守費用が新規参入を阻み、大手企業を有利にする構図への警戒が必要。",
+   "why": "規制強化による競争環境の変化は、FinTechやAI新興企業との連携戦略にも影響。規制リスク評価を業務に組み込む重要性が高まる。",
    "tag": "ガバナンス",
-   "nk": "AI規制 国際標準",
+   "nk": "AI規制 Microsoft 競争",
    "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd01KV3Rsc0dVdDFVOGQ2cWgtVGpmQ0VaSzZUSFl0QTlhQlBwRkphcTlJNC1TcDV3b203czU4OVVTYTBacDN3MXBNUUxaWXJiRFQxZ0Y1SDBTenBJbXV2RUNOMlh5Q0d3aElyUzRnWmxVNC04YTJONml1dkNpcTBoWTNoR05IcGxOVmhXWV93?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaV84X01qVGFFQzlHY1ZRaWtGVUFDeXItTk1nRnJfMzNJQllYOFVNeFVqVy0zVk5HbjBsU3dBR1d2cEd2czlhdmpWbTJ0c01pWTFCbC1HZFZnRVI3NFBCMGc1RjBMS0JEemlVdnBTaXBKSHpHZF9jcHBXZWtDZlhVdGpSMUlsRXdY?oc=5"
   }
  ],
  "items": [
   {
-   "title": "生成AI導入で求められるスキルが急速に変化",
-   "summary": "フリーランスから正社員へのUターンが加速。生成AIにより「求められるスキル」が変わり、個別スキルより適応力と判断力の重要度が上昇。",
-   "why": "金融機関内でもAI適用部門の人員配置と研修計画を立て直すさい、どのスキルを優先するかの羅針盤になる。",
+   "title": "生成AI対応職の初任給が11%減、転職減少",
+   "summary": "ChatGPT公開後、生成AIの影響を受けやすい職種で米国の初任給が11%低下。転職も減り、賃金交渉で企業側有利。長期的なキャリア形成に深刻な影響。",
+   "why": "自分のエンプロイアビリティと投資判断の両面で、AI適応職の報酬構造の変化を理解することが10年後の稼ぐ力に直結する。",
    "tag": "AI",
-   "nk": "スキル転職 生成AI",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OUzFSNjlzVDFZWEhrN3NPZm9qeXNCOThST0lUM3NGN255cUItQWZlOWRtWGk2WGhUdDk1MGlWSTBiSGRHWnktdVZjcHZLbFJ3aThpYXlidkp3Z05wZVRRaWM3M3c?oc=5"
+   "nk": "生成AI 雇用 賃金",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/"
   },
   {
-   "title": "AI時代のリーダーに必須な3つの思考シフト",
-   "summary": "ハーバード・ビジネス・レビュー記事。シンプルで実践的なアクションから始める思考の転換がリーダーに不可欠と指摘。",
-   "why": "AI活用案件を審査・推進する立場として、社内リーダーの意識改革と実行能力が事業化成功の鍵。",
+   "title": "AIの成果を検証する能力が企業の競争力に",
+   "summary": "AI出力の質を評価し、フィードバックループを構築する能力が企業の差別化要因に。他社に学習ループを握られないことが重要。",
+   "why": "AI案件審査で『検証』は建前だが、実際にAI活用で勝つ企業はこの能力で他社を凌駕している。自社内での組織能力として養う価値が高い。",
    "tag": "AI",
-   "nk": "リーダーシップ AI導入",
+   "nk": "AI検証 学習ループ 競争力",
    "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11VGxlb2hYSGpHQkRPS2hSdVc0YWZ1amhaQ1ljTV81a2tQWlZscVNiOW5aTk5FZkNVVlBmdFBiY1lOa3VOMEp0eXpIMC1nMTFfT1E?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mNFJQVEYxeWN2dHBIV3NMRWZwcXRmTWR6dm4tQ1l3a25fNUJNTERwcUREbnVGWkRDNFNBMWFweDhiR1VLSGlvMTZrRzNIbFl5ZVE?oc=5"
   },
   {
-   "title": "Muskが2028年までに超知能達成の確率を約100%と予測",
-   "summary": "Elon Muskが超知能（superintelligence）達成の時期を2028年と見積もり、実現確度を約100%と述べた発言。",
-   "why": "AGI到来時期の見通しは、金融機関の中期経営計画やAI投資の優先順位判断に直結する重要な参考値。",
+   "title": "OpenAI・Anthropic元安全部門スタッフが議員に規制強化を要請",
+   "summary": "元社員が開発速度競争が安全対策を蝕いでいると警告し、立法による制約を求めている。企業内のAI安全ガバナンスの限界を示唆。",
+   "why": "金融機関でAI活用案を審査する際、企業の自主ガバナンスだけでは不十分な領域が出てくるリスク。外部規制の流れを先読みする必要がある。",
    "tag": "AI",
-   "nk": "AGI 超知能",
+   "nk": "AI安全 規制 競争",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+  },
+  {
+   "title": "Anthropic CEO、AI企業の経営統合をAGI競争の選択肢に",
+   "summary": "超知能開発競争の加速で、AI企業間の経営統合も視野に入ってくる可能性を提示。業界再編が加速する可能性。",
+   "why": "AGI到来時期の短縮予想が強まるなか、投資対象企業の中長期的なポジション・生き残り戦略を再評価する必要が出てくる。",
+   "tag": "AI",
+   "nk": "AGI 企業統合 競争",
    "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVVfeTQ1d2N2eXd2QmkxaVV4cGVqZHJTZ3lLejVWWFRYdVJNNldfWDJlY3l2UWU4bE05WEdxRlJ1OWJMY1FQLWYtNEZsV19feU05TzZhaEhKbGRWTmtsRm1kMWdlTzdmRS00VC1GQlpobmNmRG15VERFQWdUbG0zVmd5eHc?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QRXNqdXpvZXlGU0ZUVng0UWVXVGhjZDlnOXVQM0dSd09sYWN4YWU1d3hkNXJaU3hMR1dIdWZFNWRwZk5xR28yZC0zdTE2SHBkS3QyTFdURlFRQjZXQmp2dFA2cG5tWk9ZcFRaQjFram9aUQ?oc=5"
   },
   {
-   "title": "Google、AI生成物の検証ツール「SynthID Detector」を拡充",
-   "summary": "Googleが画像・動画・音声の生成と編集履歴を検証するツールSynthID Detectorを拡充。AI生成コンテンツの信頼性確認が進化。",
-   "why": "金融機関でもAI生成文書やデータの真正性検証が必要な場面が増加。検証技術の最新動向の把握は内部統制強化に必須。",
+   "title": "AIエージェントがCAD設計を自動で繰り返し改善",
+   "summary": "FAIのAIエージェント「Φ-DesignAgent」は、設計要件に基づき自動で変更・シミュレーションを反復。設計プロセスの自動化が進行。",
+   "why": "業務オーケストレーションの実例。金融機関でも同様の自動ループが審査業務や企画設計に適用される可能性が高く、参考になる。",
    "tag": "AI",
-   "nk": "AI生成物 検証",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1WQWpoeVRzYXRFYkxwMlV1NjBtMUtNay1CS1R0WnFpbm41bFdYRGFzSm40QlR3Rmk5Tm5QR0ZnQTQ5NXhsWGZ4SnZ5OHpDNkp3N0E?oc=5"
+   "nk": "AIエージェント 自動化 設計",
+   "source": "ITmedia AI+",
+   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html"
   },
   {
-   "title": "アドビ、AI時代の事業変革に直面",
-   "summary": "Barons記事。AIの脅威を乗り越えられるかがアドビの課題。既存事業への脅威と新規機会の双方を抱える状況。",
-   "why": "既存主力事業がAIに侵食されるケースを学べば、金融機関自身の経営リスクや顧客企業の事業シナリオ評価に応用できる。",
+   "title": "Claude利用者49万人調査で『より安全なAI』が最多要望",
+   "summary": "180カ国のClaudeユーザーが求めることは、地域で差がある。北米・欧州・東アジアでは安全性が首位。",
+   "why": "ユーザーニーズが安全性にシフト。規制動向と市場心理の一致を読む参考になる。",
    "tag": "AI",
-   "nk": "ソフトウェア AI競争",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB4cXhSV2VIX2EtNkRNSlhFUDRUU01idW4ydDd0MWZERm92ZDZGMFZjY0t3clhobmRqYjI5MnRtc2c1WlJjaGdJZU9UTWhtdw?oc=5"
+   "nk": "AI安全 ユーザー調査",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/"
   },
   {
-   "title": "AI時代、高所得層と低所得層の二極化が進行",
-   "summary": "AIがもたらす経済格差。AIスキルを持つ労働者と持たない労働者の所得差が拡大する傾向。",
-   "why": "雇用と資産形成の見通しが分かれる時代。自分自身と部下のエンプロイアビリティ戦略を立てるうえで、必ず参考にすべき大局的流れ。",
+   "title": "AI時代のキャリア選択、持続可能性をどう判断する",
+   "summary": "AI時代に仕事が無くならない人材像・キャリア戦略の問い。スキル更新と雇用可能性の維持が焦点。",
+   "why": "自分自身のキャリア10年を設計する上で必須。AI活用案件の審査業務は伸びる職種だが、スキル形成の具体策が知りたい領域。",
    "tag": "AI",
-   "nk": "AI雇用 所得格差",
-   "source": "Google News AI jobs skills",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9paTlfVFRpSVNBMzdSWWRzMXF5VWotcHU4Mjlnb1htSlF4Sm5RUzJlemVMTkxJS2kwQ2FDVnJpQ3hUVmNMWldUOExORFhjVnZ1eWFj?oc=5"
+   "nk": "AI時代 キャリア スキル",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVpmYk1GR3Uwelk2V2dmX2xDREFybFhqa1RGbDVlWTVmaFVPOWszWHRwbENTOUhtM2RvTXJtYy15Skc0MmNqY1VtNlI3Z0RMQTg4ZDRNUUpocV9GUEpPY0thaUxDejd3MWIzWEljNVZSOHM1UWctVDNXZFhPZDdTQTBxQ25ySFpvZlJnVVdGYkhiZw?oc=5"
   },
   {
-   "title": "研究者、ビデオゲームでAIサイバー攻撃を無効化",
-   "summary": "セキュリティ企業Tracebitが実験で、ビデオゲームがAIエージェントのサイバー攻撃を中断させることを実証。",
-   "why": "AI時代のセキュリティ脅威と対策の最前線を知ることで、金融機関のAIシステムリスク評価の質が向上する。",
+   "title": "OpenAI、未公開AIが数学難問の証明を主張",
+   "summary": "リーマン予想など数学難問をAIが生成した論文12本を公開。完全証明には至らず、生データとして位置付け。",
+   "why": "AGIの認知境界が実際にどこにあるか、実例で知ることができる。数学的厳密性と市場インパクトのギャップも顕著。",
    "tag": "AI",
-   "nk": "AI サイバーセキュリティ",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games"
+   "nk": "AGI 数学 研究",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/"
   }
  ],
  "beauty": [],
  "ai": true,
- "date": "2026-12-13",
- "generated_at": "2026-12-13T14:59+09:00",
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T14:42+09:00",
  "stats": {
   "candidates": 103,
-  "to_ai": 50,
+  "to_ai": 57,
   "x_read": 0,
-  "tokens_in": 6242,
-  "tokens_out": 1978
+  "tokens_in": 7050,
+  "tokens_out": 2025
  }
 }
