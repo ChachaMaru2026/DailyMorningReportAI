@@ -1,130 +1,206 @@
 {
- "headline": "日本製造業の景況感が34年ぶり高水準、AI株が買い戻され日経平均反発",
+ "headline": "（AI要約なし：AI要約に失敗）",
  "market": {
-  "mood": "強気",
+  "mood": "",
   "points": [
-   "日本銀行短観で製造業の景況感が1991年以来の高水準に到達し、基礎的な経済強度が改善している",
-   "AI関連株への買い戻しと原油安による物色の広がりで、日経平均が大幅に反発している",
-   "米ハイテク株の堅調さが追い風となり、市場全体のリスク選好姿勢が継続している"
+   "New York luxury hotel The Carlyle to make overseas debut in ",
+   "Why higher rates are not luring Japanese money home",
+   "Japan's defense minister admits 'issues' in handling of offi"
   ],
-  "nk": "日経平均 AI株 反発",
   "sources": [
    {
-    "title": "Japan manufacturers' business confidence hits highest level since 1991",
+    "title": "New York luxury hotel The Carlyle to make overseas debut in Tokyo and Dubai",
     "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/economy/bank-of-japan/japan-manufacturers-business-confidence-hits-highest-level-since-1991"
+    "url": "https://asia.nikkei.com/business/travel-leisure/new-york-luxury-hotel-the-carlyle-to-make-overseas-debut-in-tokyo-and-dubai"
    },
    {
-    "title": "午前の日経平均は大幅反発、ＡＩ株中心に自律反発 原油安で物色に広がり - Reuters",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeENiSFdTUkJYR0dLZlU3WFgyRXg1LXQzWW03VFU3cVpUdlN5dnZIU1hpS0paRmk4YlZwRHhRVklkWUxzeEl4VncwN1FzZUJCcUtYUWxaWVZkUW1mQkh5bVVzc2pmSkNyaGc4LXJrTFlmX21GcF9QeEFSaTNpYVFhYXc1NlFCQQ?oc=5"
+    "title": "Why higher rates are not luring Japanese money home",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home"
    },
    {
-    "title": "東証前引け 日経平均は反発 AI関連に買い戻し 日銀短観も支え - 日本経済新聞",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9fWlFGaGRjNHFjdTJUWkpELVY2eElicTdwY1JTVW83OUU2TGowTFZFSjRqTWlvWW4yajl2WFNhZ0pNVXFkeS1RMzlfeWxKT0ZiUEcxNWNEaExBa2lrTXpvQzFGS29zdENjTlp0bg?oc=5"
+    "title": "Japan's defense minister admits 'issues' in handling of officer's death",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/japan-s-defense-minister-admits-issues-in-handling-of-officer-s-death"
    },
    {
-    "title": "日経平均、米ハイテク株高が追い風（先読み株式相場） - 日本経済新聞",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mZEp4ak1qRmtucHZQXzZrX1ptaE9mYTdTR0hvYWhZd2R2UzFTdlVMb0cwTGZmdTVpbGZVajVkamxNQnRPZlM2M21DTktKRkRFUWRPYU5RaTNZN1ZQYTQ2UG9CUEJWOFpXaUJZRQ?oc=5"
+    "title": "Singapore's Bridge Data Centres enters Japan amid US chip curbs",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs"
+   },
+   {
+    "title": "Thailand offers $2,300 incentive to revive pickup truck sales",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/thailand-offers-2-300-incentive-to-revive-pickup-truck-sales"
+   },
+   {
+    "title": "$500bn US trade deal to meet India's 'needs,' not burden it: minister",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
    }
   ]
  },
  "governance": [
   {
-   "title": "MS、AI規制を加速するよう議会に要請",
-   "summary": "マイクロソフト社長が2027年前半のAI規制法成立を要請。規制順守費用が新規参入を阻み、大手企業を有利にする構図への警戒が必要。",
-   "why": "規制強化による競争環境の変化は、FinTechやAI新興企業との連携戦略にも影響。規制リスク評価を業務に組み込む重要性が高まる。",
+   "title": "AI Governance Requires Risk Mitigation and Organizational Ch",
+   "summary": "",
+   "why": "",
    "tag": "ガバナンス",
-   "nk": "AI規制 Microsoft 競争",
+   "nk": "AI Governance Requires R",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNV9SeWRNR05Kd3NJRTl3ZkFlZlBZUHRPMHZqS1ZaUmcycjgyZHV0RUQxTEZ5SjMwcGtJbkx4d3RrX2hBR1l4NVpXUzdTTDhHNFRfUDVDN2xCUUV6V3ZxMUtwWDZYeFRIa1ExNDVBaGkyUVREQ0Z4LVF2OWJyNFJsWk1RZ1JkWWFhZmh0Z2tXU1p6dE9hTHc4UVA1SFUxTkM5SG9MeGZHTlpZVGI4SkhERXNfNzFBaHpydFkwOVBaeGNjcmEtOHhJdVZaNHJPQQ?oc=5"
+  },
+  {
+   "title": "World Leaders Call For AI Regulation At G20 - 100.7 WZLX - B",
+   "summary": "",
+   "why": "",
+   "tag": "ガバナンス",
+   "nk": "World Leaders Call For A",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ1VsaEhoZGluT2txdHVZU1lKR3N1VU1pMlVJaHlENF9uZ21rT1lXZHJJZmhHbU1nVl9ZRnJUSTFoYnp2QlpZNXI3QkVCVHpwd0JNTzAyRHJGVHF0MnE2U2VoOEJSY1hrUHhFV2FoOTBJUE8yUGtfblhxY2R6cGV1QmdUUG9talNWMGNCQ09aYmY?oc=5"
+  },
+  {
+   "title": "ビットコイン4.5万ドル台へ失速、AI規制論とAnthropic株警戒で上値重く - BigGo ファイナンス",
+   "summary": "",
+   "why": "",
+   "tag": "ガバナンス",
+   "nk": "ビットコイン4.5万ドル台へ失速、AI規制論とA",
    "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaV84X01qVGFFQzlHY1ZRaWtGVUFDeXItTk1nRnJfMzNJQllYOFVNeFVqVy0zVk5HbjBsU3dBR1d2cEd2czlhdmpWbTJ0c01pWTFCbC1HZFZnRVI3NFBCMGc1RjBMS0JEemlVdnBTaXBKSHpHZF9jcHBXZWtDZlhVdGpSMUlsRXdY?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFByLXpHLW9NT0hTUGxOZVBEb3dxV1JSMExFZ09DWXJ1NTBtR0x0UnJQNzRTUXI3dlNhOFlLVENpZWNkX0FoNkY5M1lkUDNKYTBBMFFDWVFwX0pDaW9YN0RVTjJNWndlSzlmczV3NXNaUHVpb3Zs?oc=5"
   }
  ],
  "items": [
   {
-   "title": "生成AI対応職の初任給が11%減、転職減少",
-   "summary": "ChatGPT公開後、生成AIの影響を受けやすい職種で米国の初任給が11%低下。転職も減り、賃金交渉で企業側有利。長期的なキャリア形成に深刻な影響。",
-   "why": "自分のエンプロイアビリティと投資判断の両面で、AI適応職の報酬構造の変化を理解することが10年後の稼ぐ力に直結する。",
+   "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LL",
+   "summary": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A",
+   "why": "",
    "tag": "AI",
-   "nk": "生成AI 雇用 賃金",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/"
+   "nk": "Import AI 484: Semi-auto",
+   "source": "Import AI（Jack Clark）",
+   "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/"
   },
   {
-   "title": "AIの成果を検証する能力が企業の競争力に",
-   "summary": "AI出力の質を評価し、フィードバックループを構築する能力が企業の差別化要因に。他社に学習ループを握られないことが重要。",
-   "why": "AI案件審査で『検証』は建前だが、実際にAI活用で勝つ企業はこの能力で他社を凌駕している。自社内での組織能力として養う価値が高い。",
+   "title": "In 2026, AI entertainment was still too sloppy for its own g",
+   "summary": "Last year, there was far more discussion about how generative AI could transform Hollywood than there were actual films ",
+   "why": "",
    "tag": "AI",
-   "nk": "AI検証 学習ループ 競争力",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9mNFJQVEYxeWN2dHBIV3NMRWZwcXRmTWR6dm4tQ1l3a25fNUJNTERwcUREbnVGWkRDNFNBMWFweDhiR1VLSGlvMTZrRzNIbFl5ZVE?oc=5"
+   "nk": "In 2026, AI entertainmen",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky"
   },
   {
-   "title": "OpenAI・Anthropic元安全部門スタッフが議員に規制強化を要請",
-   "summary": "元社員が開発速度競争が安全対策を蝕いでいると警告し、立法による制約を求めている。企業内のAI安全ガバナンスの限界を示唆。",
-   "why": "金融機関でAI活用案を審査する際、企業の自主ガバナンスだけでは不十分な領域が出てくるリスク。外部規制の流れを先読みする必要がある。",
+   "title": "Google And Intel Leaders Emphasise Safe And Governed AI For ",
+   "summary": "",
+   "why": "",
    "tag": "AI",
-   "nk": "AI安全 規制 競争",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+   "nk": "Google And Intel Leaders",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2xMd1hialZMUjRTcWxWNzlWZU91S1VzME9LQkFnTTBsZUNFZ0did21IOW8tUHZ5bVpkb0JBMS1rdjZNZlRqMWdLSFFBaUhQTjZwajdaYl9TMGxUMUc0Y3hXblZFdE1QcDhRcTN0YjFhcHRnUldXMnotOE1oRGZCTmp2OFpNRXduN0kycW8xMklld25XNTdZV0RBRXpYT1hwVktrOU1iUWtNYkgxR1BRdUJrSkLSAbcBQVVfeXFMUGEteTJkVVhuQ3lMaUs2ZF9mdXNjWjUxc19JZzU3NU1RbmkxSVFXM3VRTjlXUUpTblRJd2RFZ0FvUndMZDV5QWlydTFSellBNzVYLW9WWlJ1aXk2VlppU2JIZVZmMTRaUm5KRTRzQXNRZ2w2ZV9oU1c5b0F6RzAwQUFlbjZKaXp1YS1yT3VFVHJ3TmdHZ3FIb195LXA0WGY2UHZLMVdWYUtFeUVPcS1jazRmdXNHWUlr?oc=5"
   },
   {
-   "title": "Anthropic CEO、AI企業の経営統合をAGI競争の選択肢に",
-   "summary": "超知能開発競争の加速で、AI企業間の経営統合も視野に入ってくる可能性を提示。業界再編が加速する可能性。",
-   "why": "AGI到来時期の短縮予想が強まるなか、投資対象企業の中長期的なポジション・生き残り戦略を再評価する必要が出てくる。",
+   "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+   "summary": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuad",
+   "why": "",
    "tag": "AI",
-   "nk": "AGI 企業統合 競争",
-   "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1QRXNqdXpvZXlGU0ZUVng0UWVXVGhjZDlnOXVQM0dSd09sYWN4YWU1d3hkNXJaU3hMR1dIdWZFNWRwZk5xR28yZC0zdTE2SHBkS3QyTFdURlFRQjZXQmp2dFA2cG5tWk9ZcFRaQjFram9aUQ?oc=5"
+   "nk": "Fujifilm issues warning ",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software"
   },
   {
-   "title": "AIエージェントがCAD設計を自動で繰り返し改善",
-   "summary": "FAIのAIエージェント「Φ-DesignAgent」は、設計要件に基づき自動で変更・シミュレーションを反復。設計プロセスの自動化が進行。",
-   "why": "業務オーケストレーションの実例。金融機関でも同様の自動ループが審査業務や企画設計に適用される可能性が高く、参考になる。",
+   "title": "AIの判定を変える波形の違いを可視化する新たな生成・説明可能AI技術を開発 - 九州大学",
+   "summary": "AIの判定を変える波形の違いを可視化する新たな生成・説明可能AI技術を開発 九州大学",
+   "why": "",
    "tag": "AI",
-   "nk": "AIエージェント 自動化 設計",
-   "source": "ITmedia AI+",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html"
+   "nk": "AIの判定を変える波形の違いを可視化する新たな生",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GN0pTZWlWNTVZZVVQMWswNnpfUHdHZlR6YVJxcnVteDlvcTBWdHVzUkhmUTd3STNjZkpKakIzRXAwc0FLajIzNkV1VElpMEtkTC04cVk4U0UxUG8?oc=5"
   },
   {
-   "title": "Claude利用者49万人調査で『より安全なAI』が最多要望",
-   "summary": "180カ国のClaudeユーザーが求めることは、地域で差がある。北米・欧州・東アジアでは安全性が首位。",
-   "why": "ユーザーニーズが安全性にシフト。規制動向と市場心理の一致を読む参考になる。",
+   "title": "トランプ政権,生成AI：AI規制巡り懸念の声噴出 経済成長重視の「トランプ流」に誤算 - 毎日新聞",
+   "summary": "",
+   "why": "",
    "tag": "AI",
-   "nk": "AI安全 ユーザー調査",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/"
+   "nk": "トランプ政権,生成AI：AI規制巡り懸念の声噴出",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5"
   },
   {
-   "title": "AI時代のキャリア選択、持続可能性をどう判断する",
-   "summary": "AI時代に仕事が無くならない人材像・キャリア戦略の問い。スキル更新と雇用可能性の維持が焦点。",
-   "why": "自分自身のキャリア10年を設計する上で必須。AI活用案件の審査業務は伸びる職種だが、スキル形成の具体策が知りたい領域。",
+   "title": "最先端AI企業を一つに統合？ AI業界トップが語り始めた異例の構想 - 株式会社エクサウィザーズ",
+   "summary": "最先端AI企業を一つに統合？ AI業界トップが語り始めた異例の構想 株式会社エクサウィザーズ",
+   "why": "",
    "tag": "AI",
-   "nk": "AI時代 キャリア スキル",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVVpmYk1GR3Uwelk2V2dmX2xDREFybFhqa1RGbDVlWTVmaFVPOWszWHRwbENTOUhtM2RvTXJtYy15Skc0MmNqY1VtNlI3Z0RMQTg4ZDRNUUpocV9GUEpPY0thaUxDejd3MWIzWEljNVZSOHM1UWctVDNXZFhPZDdTQTBxQ25ySFpvZlJnVVdGYkhiZw?oc=5"
+   "nk": "最先端AI企業を一つに統合？ AI業界トップが語",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRkNMSTlrUXhzdU5jMllBUnE3eFlfOWpPQzdJZDRlQ1lZNjdIV1VoZ3pqTnJmazktUHFzVVYwNExka2Z6Z21EQ0F6OERYaUtTWFJhNnJVY2FodElKVGlVdFp0NTRmaVVz?oc=5"
   },
   {
-   "title": "OpenAI、未公開AIが数学難問の証明を主張",
-   "summary": "リーマン予想など数学難問をAIが生成した論文12本を公開。完全証明には至らず、生データとして位置付け。",
-   "why": "AGIの認知境界が実際にどこにあるか、実例で知ることができる。数学的厳密性と市場インパクトのギャップも顕著。",
+   "title": "「AIの言いなりはダメ」中学生が生成AIのネットトラブル対策を議論＜宮城・亘理＞（ミヤギテレビ） - Yahoo!ニュー",
+   "summary": "",
+   "why": "",
    "tag": "AI",
-   "nk": "AGI 数学 研究",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/"
+   "nk": "「AIの言いなりはダメ」中学生が生成AIのネット",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TUlB3aEkxX1lfUEx6OHh2V3BpMzYzU3dPVDAwZy0tR1dHVzlJdV9qQlYzdXpyTzk3OGozYU1OV01RSktrN2JNSDF2MEZGTFdWeExtdHZacEcwTE5ONk9xNjk5R0VCSk9vWjdndzBuVUVXcDlxNkctSVpPQktFdXM?oc=5"
+  },
+  {
+   "title": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 - 日本経済新聞",
+   "summary": "NRI、生成AI「Claude」正規代理店に 全社導入を支援 日本経済新聞",
+   "why": "",
+   "tag": "AI",
+   "nk": "NRI、生成AI「Claude」正規代理店に 全",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5"
+  },
+  {
+   "title": "AI and automation threaten Kenyan clerical jobs, WEF says - ",
+   "summary": "",
+   "why": "",
+   "tag": "AI",
+   "nk": "AI and automation threat",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXdmQ3FNVS13NllYS3JRTU9lMFZkcE96T1d4VkFuYXMyVEo2bkZKYVpVZVV2dTR6MC14cnE5RDVHci1teVVlSm5Uby1pWUtiZno1SmJxVGxVVzB3RkdlbXpfYWxIRFJsSHRUbUZfUWVEc004NWpmVm5fdmZZSERPQTc2anUzNmNBTUVV?oc=5"
   }
  ],
- "beauty": [],
- "ai": true,
- "date": "2026-12-14",
- "generated_at": "2026-12-14T14:42+09:00",
+ "beauty": [
+  {
+   "title": "Beef tallow, castor oil and face taping: DC dermatologist wa",
+   "summary": "",
+   "action": "",
+   "tag": "美容",
+   "basis": "",
+   "cost": "",
+   "source": "Google News dermatology research",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXJsa0xxMjRoY0xISE5JaHhtQjZ4ZHdhZHB0U1ZmZTJuQXRIcG03UFlyOWg4MEV1QWpPbC1fZFhncXAxbmw0TFpSZE9CS09LZEtOd3k3NmpvNjdoYVltRTFPa2VaM2dkUFBtcWxyQ2VNbnBvU3p4Nkw1MFhHTVdNMURDcXJzMEgwMDJ6Q1dXYUYycVdiNGg3Y2tmT3JNWGtNVl95ak5DcW04b3U5QnhBUk5GWFpLYzZk?oc=5"
+  },
+  {
+   "title": "健康的な食生活は寿命を延ばすことができるのか？ - Vietnam.vn",
+   "summary": "",
+   "action": "",
+   "tag": "美容",
+   "basis": "",
+   "cost": "",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzV2R1WVdwbGc3MWdXWU0tMmNPN1NCaDhQc09ndzZEMC1UcjQwRlFaVW1LbjQ5Y0V3a2U2REFBYnBoZHdqanBRckxGVTdBZDlTck1faG82R3ZWY1Myc29tNHpwSWJJVzdzYTNEcnVYRGdEVEtra0JQbGx2eVc?oc=5"
+  },
+  {
+   "title": "牛乳も鶏むね肉も大切だけど…足腰の筋力を保ちたい人に研究者が勧める､スーパーの鮮魚売り場で買える一品 - Infosee",
+   "summary": "",
+   "action": "",
+   "tag": "美容",
+   "basis": "",
+   "cost": "",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jbTJMakZUa0pIWEJSYUhFUzZWSWhnRXBCd0h0a2ZnOGgwY3lkUmdaSm1IS0VkNjF1bUVDZVc3VzdqSGlGblU2d0F5V0NTZ0U2Wkx2S050MEJvOW8xa0daTF9GUQ?oc=5"
+  }
+ ],
+ "ai": false,
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T21:02+09:00",
  "stats": {
-  "candidates": 103,
-  "to_ai": 57,
+  "candidates": 101,
+  "to_ai": 58,
   "x_read": 0,
-  "tokens_in": 7050,
-  "tokens_out": 2025
+  "tokens_in": 7065,
+  "tokens_out": 2626
  }
 }
