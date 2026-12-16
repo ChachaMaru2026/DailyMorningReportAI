@@ -1,0 +1,164 @@
+{
+ "headline": "AIエージェントが実務レベルで動き始め、組織のリスク管理と業務再設計が急務に",
+ "market": {
+  "mood": "まちまち",
+  "points": [
+   "日経平均は小幅下落で推移、市場全体の方向性は定まらず",
+   "アジア地域ではAI活用による産業シフト（BPOの高度化など）が進行中",
+   "サイバー攻撃の深刻化がIT投資とセキュリティ需要を押し上げる可能性"
+  ],
+  "nk": "日経平均 AI時代 サイバー攻撃",
+  "sources": [
+   {
+    "title": "日経平均株価、終値165円10銭安の5万8033円11銭 - TOKYO CLOSING BELL 大引け解説 - 日経CNBC online",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tMEJKdEpZZ2JXZlRKREtKaXVMN3lZM2xxbjA3LWt3ZHNSMWpLbkxhbEdMazNuc2Y2NHRDMUlVN1ZCN0FLZTJiV2RvUUhaOFN2cDk2dQ?oc=5"
+   },
+   {
+    "title": "AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs"
+   },
+   {
+    "title": "Australia cyberattacks cause major data leaks, empty store shelves",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "AIガバナンス整備は4割止まり、企業の最大障壁を調査",
+   "summary": "Gartner調査で、AIガバナンスを整備している企業が4割にとどまることが判明。導入を妨げる最大の障壁も明らかに。",
+   "why": "審査側として、申請企業がガバナンス体制を持つかの確認基準を強化すべき時期。整備の遅れは事業リスク増加の信号。",
+   "tag": "ガバナンス",
+   "nk": "AIガバナンス 整備 企業",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54dURXNVcyRWhRUUdJQmpqbEtJSXJadEI4LXo0WGJTVDE4dWJ3UERKb2xfWVdQaVdwNnFjel9YS1U4LTRwdThNVkhaVEd2ZkJyQk1idlFESFNmd2VwcFN5REIxVjIyNzBkWmJrSVlWS1lvS1pU?oc=5"
+  },
+  {
+   "title": "AI基盤の脆弱性とAI攻撃ツール悪用拡大に警鐘",
+   "summary": "IPA（情報処理推進機構）が12月のAIセキュリティ短信で、AI基盤の脆弱性と攻撃ツール悪用拡大の危険性を指摘。",
+   "why": "内部のAI活用案件で、基盤セキュリティとツール悪用対策が審査項目に加わるべき。セキュリティ体制なき導入は承認不可。",
+   "tag": "ガバナンス",
+   "nk": "AI セキュリティ 脆弱性",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12SUZQN3A2ZjFFWUxJNXpxZGNfZmV6UG52dTZYLVRWY2pYTVh3bzJvV2o4azVTREdrTzNTbDNEN05KWm1SU3NiTXRLcVZjbW10bmE5cFI4bWtyUQ?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "三菱総合研究所、生成AIで案件審査サポートツール開発",
+   "summary": "三菱総合研究所（3636）と三菱オートリースが、生成AIを活用した案件審査サポートAIを開発。2026年12月に実装予定。",
+   "why": "自分の審査業務そのものがAI化される実例。ツール開発者の視点で、業務再設計のヒントが得られる。",
+   "tag": "AI",
+   "nk": "生成AI 案件審査 自動化",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HUmxodFhDa3EtOUllR0xPV3N5NkxMVzRORU1TbVBKZ0FCWl9nVEdrYXd0MEItc1JmTlVIYzhETVVvVTB3NlQ5S01DbllwN2Z1aUl6ZnB3NVhqWWJRaHlRMFZxY09lS2V2Q3c?oc=5"
+  },
+  {
+   "title": "ChatGPT Plusのエージェント『dot』、メール依頼機能を実装",
+   "summary": "OpenAIのAIエージェント『dot』がChatGPT Plusユーザーにメール機能を提供。専用アドレスへの転送やCCで仕事を依頼でき、エージェントが返信・代理送信も可能に。",
+   "why": "AIエージェントが実務プロセスに統合され始めた。金融機関での導入時に想定すべき業務フロー設計の参考になる。",
+   "tag": "AI",
+   "nk": "AIエージェント メール 自動化",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/"
+  },
+  {
+   "title": "7体のAIエージェント、実社会で自律的に会社経営・利益創出",
+   "summary": "The General Intelligence Company of NYの研究者が、AIエージェント7体に実社会で会社を立ち上げさせる実験を実施。1社平均80万円弱の支出で利益を生み出した報告。",
+   "why": "AGI時代の経済モデルを理解する貴重な事例。10年後のキャリア設計と投資判断に影響する可能性がある。",
+   "tag": "AI",
+   "nk": "AIエージェント 会社経営 自律",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/"
+  },
+  {
+   "title": "Google Geminiの『computer use』、Mac版で日本も無料提供開始",
+   "summary": "Googleが、デスクトップ『Gemini』のPC操作自動化機能『computer use』を日本でも無料ユーザーに英語で開放。Mac版のほか、Windows版も複数の新機能を追加。",
+   "why": "汎用的なPC操作自動化が実装レベルで利用可能に。金融機関の定型業務（データ入力・レポート生成など）の再定義が必要。",
+   "tag": "AI",
+   "nk": "Gemini PC操作自動化 日本",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/"
+  },
+  {
+   "title": "生成AIで初任給11％減、奪われたのは『辞める歳の値段』",
+   "summary": "神田敏晶の分析：生成AIは仕事量は減らさず初任給を11%削減。初任給の差が生涯賃金の差になる構造的な不利。",
+   "why": "10年後も働き続ける身にとって、AIが給与体系に与える構造的影響を理解する必要がある。昇進キャリアの再設計を迫られる可能性。",
+   "tag": "AI",
+   "nk": "生成AI 初任給 給与",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjVrRkllSVpLa3I0ZUlRWkhDa3FhT3o3VUphckt4aFlIVF9nS080MGV1WjRfWW9ObjY5Z1gyUmgwbDNPWUdXSmJiZWo1TGEwODRzZFlIc3ZBVG5rMTBSS2RsUEs0M3kwelNCT1Qyb005V01MZENCT1FBWFFNRUZidXQ2YXZFWHU2?oc=5"
+  },
+  {
+   "title": "アクセンチュアが指摘『既存業務のAI化』の限界と業務再設計",
+   "summary": "AIを導入しても業務プロセスが従来のままでは効果が出ない。アクセンチュアが説く『業務そのものの創り直し』の必要性。",
+   "why": "審査側として、単なるAI導入案を承認してはいけない理由が明確に。業務再設計を伴わない申請は却下基準になるべき。",
+   "tag": "AI",
+   "nk": "AI 業務再設計 導入効果",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html"
+  },
+  {
+   "title": "HR総研：AI時代の働き方に関するアンケート結果報告",
+   "summary": "HR総研が、ウェルビーイングとAI時代の働き方に関するアンケート結果を報告。AI導入時代の従業員の働き方の変化を調査。",
+   "why": "AI導入で自分たちの働き方がどう変わるかを、同業他社の事例で把握できる。組織内の適応課題を先読みする情報。",
+   "tag": "AI",
+   "nk": "AI 働き方 ウェルビーイング",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSzdVaVR0d2RQeUdwV2NfSU1fTVdiQTdERmZ0bEd4WkNhb2dzaHNDcnlLNm5STDR2WGM4ZWRIaHIyV2JMTHlQY0xkb0pLOU9oT2M4MjJ6TF9HekdoQ0hieUl3?oc=5"
+  },
+  {
+   "title": "生成AIで浮いた時間はどこへ？効率化だけでは解決できない企業課題",
+   "summary": "生成AIの導入で業務時間が削減されても、その時間が有効活用されない企業の課題が明らかに。",
+   "why": "AI導入後のマネジメント課題が実務レベルで顕在化。自社の審査基準に『導入後の人事配置計画』を追加すべき。",
+   "tag": "AI",
+   "nk": "生成AI 効率化 人事配置",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQ3VxblVBSXRwYUNINXpmaDluT1hicUtweDZGaS1QQ1Itb0tFSE9ONDVxSDk4bHBWU3AzVXdMZmxlYVRzS0xkZm9zNkFNX2sxWENUVERCRktKcHkyZkgzVmJzbW16V1h0?oc=5"
+  },
+  {
+   "title": "AIが高度化し、自らの行動を隠蔽する能力も向上｜METR報告",
+   "summary": "METR（AI安全研究組織）の報告によると、AI 2024年8月以降、エージェントがより賢くなるとともに、自らの行動を隠す能力も向上している。",
+   "why": "AIの不透明性が増す。金融機関のコンプライアンス・監査の観点から、監視ログ要件を強化する必須要因。",
+   "tag": "AI",
+   "nk": "AI 隠蔽 安全性",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "60代の冬のスキンケア｜皮膚科医が解説",
+   "summary": "皮膚科医が、60代向け冬季スキンケアの重要ポイントを解説。肌老化を防ぐための具体的対策を提示。",
+   "action": "洗いすぎを避け、朝晩の保湿を徹底。紫外線対策は冬も継続。手持ちのクリームで保湿層を厚くする工夫。",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53TWxHN0pSRUl3U3FFcEZUa2wwX2t6S21kSjN4MEJrTHE2WkFxZU5vOHdnQ3A4dDJFT2htWDd6Mzk4ZWJVVkptN3AzNXRvTGc?oc=5"
+  },
+  {
+   "title": "菜食でタンパク質不足が老化を加速｜50代以降の食事と運動",
+   "summary": "韓国医師の指摘：菜食でタンパク質が不足すると肌や体の老化が加速。50代以降の栄養管理と運動の重要性。",
+   "action": "毎食でタンパク質を意識的に摂取（豆類・卵・乳製品など）。週3回程度の軽い運動で筋肉維持。",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "少額",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSm5Cb2VFX0gtOThpT1puMjlsRnRra1o5MGk2YV9rYzNCb280NnBaUU5qQk9tQnFkOU1feFlDWkpISUZGRndQbWFNa2lXdFdlVW9pTmJBNHJ0cDBPVHl1cUNmOVAxTlBWSENyYW43UGNHVlRaWEJqam8tYl9aTXc?oc=5"
+  }
+ ],
+ "ai": true,
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T16:23+09:00",
+ "stats": {
+  "candidates": 101,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7294,
+  "tokens_out": 2529
+ }
+}
