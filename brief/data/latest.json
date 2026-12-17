@@ -1,124 +1,124 @@
 {
- "headline": "金融機関でのAIガバナンス整備が急務、業界導入率4割にとどまる中",
+ "headline": "AI時代の権限設計と責任分界が金融機関の喫緊課題に浮上",
  "market": {
-  "mood": "様子見",
+  "mood": "強気",
   "points": [
-   "日経平均の200日線が下向きに転じ、市場は慎重姿勢。ただし電鉄など逆行高銘柄が存在し、セクター別に明暗が分かれている状況",
-   "AI関連の規制動向（G20でのAI表記変更、CREATE AI Act可決、汎用AIライセンス案）が各国で加速し、企業の対応コスト増加が市場心理に影響",
-   "AI産業の実装段階へのシフト（DeNAやダイキンなど大手がAI活用を加速）と、規制・安全性への懸念が並行して進行中"
+   "Nasdaq 100が4%上昇し、AI株への投機的需要が年末ラリーを牽引している",
+   "日経平均は基準線を上回り27年末7万円台回復見通しもあり、比較的堅調な推移",
+   "中国の成長鈍化とEV増税など地政学的・政策的な重石がある一方、AI関連の買い心地が全体を支える"
   ],
-  "nk": "日経平均 AI規制",
+  "nk": "NASDAQ AI銘柄 年末ラリー",
   "sources": [
    {
-    "title": "日経平均の200日線が下向きへ､逆行高の習性を持つ電鉄株 - 四季報オンライン",
+    "title": "Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+   },
+   {
+    "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally - Financial",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5"
+   },
+   {
+    "title": "日経平均、27年末に7万円台回復 アセマネOneの石田氏 - 日本経済新聞",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HRUt4TlRhRUR4RzFVUG5paGd1Tjc2X2VLS1pzUDVMZnp3MGh0QTlZbzI3bG9acVdNYVBjSEQ0UHFQR1cwSEhPUlk3OHhCVkxITXFpaHdrNA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NExmbDhVRENLNG5vcTNzT3g5bWc2Z25pY1d5TzdiZ1JKNHVHcVB3VmpKMXpTQjdGa2hJYWZYQk1sSkRtTWlDbWlETnI5bUpURDZLRlBibzNkeUtkWHFLZ2dvekJXYW1ldXR5cw?oc=5"
    }
   ]
  },
- "governance": [
-  {
-   "title": "AI法に間接罰導入、政府が方針転換",
-   "summary": "日本政府がAI法に間接罰を導入する方針に転換。1年で方針が変わった背景と、金融機関含む企業への影響が焦点。",
-   "why": "社内AI活用案件の審査時に、規制リスク評価の厳格さが今後さらに高まる。事前の法令遵守チェック体制の強化が必須。",
-   "tag": "ガバナンス",
-   "nk": "AI法 間接罰",
-   "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SWjZxSUNkNjZmZl9MbDVPUXZPdmJhQVBxYmd4UXQwU05EYXVfMm5ic01FUHFNNGZUUnJyMXZVYlJrQQ?oc=5"
-  }
- ],
+ "governance": [],
  "items": [
   {
-   "title": "三菱UFJが米大手・松尾研と連携、AI活用加速",
-   "summary": "三菱UFJフィナンシャルグループが米AIスタートアップと松尾豊研究所と連携してAI活用を加速。金融機関大手が先制的に高度なAI能力を獲得。",
-   "why": "金融業界内での技術差が投資判断や融資審査の質に直結。自機関の対応スピードが問われる局面。",
+   "title": "2027年設計完了目指す「ヒト脳型AGI」開発の最新動向",
+   "summary": "AGI開発者が超知能と人類の共存について言及。2027年設計完了目標で進行中。",
+   "why": "AGI到来時期の読み・ロードマップの現実性が、産業構造・雇用・自分のキャリア設計に直結する情報。",
    "tag": "AI",
-   "nk": "三菱UFJ AI",
+   "nk": "AGI 開発 2027",
    "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zM2RnNHlqVGhwTS1hUEtjaWNCSVJiNGdUMG5vVWJ5Q2hLY0h3anpSb0xqczlvd2hLM0p0T0dkOGFzc2xKeHBCcXFzX0U0VzVtRFc4aQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQakF4M0pjWG9jNGZUWmJDSjhtM3R1OER0d2pwbVEtNk1KeUpkY2VaUl9NMDRTd0JHVEVpRkNLOFFxS0VVa0g2ZzFQREd2QXZ2TUIzU2phWXpvZzlxUkw4cmZLMEJKSmFxcGVtMHRkbS1OLXFmbEl2eFc3UG4ydFlTOUNkVEs?oc=5"
   },
   {
-   "title": "DeNA、AIオールインで職種の壁が消滅、組織編成が変化",
-   "summary": "DeNAがプロジェクト作業の95%をAIで処理するケースも発生。営業・開発・デザインの職種境界が急速に溶け、企業文化と組織編成が変容中。",
-   "why": "10年単位でキャリア設計するなら、職種別スキルの通用性が低下する可能性。複数領域の思考力や「型」の習得が生存戦略。",
+   "title": "米国がAI競争に勝ってもAI経済で負ける可能性",
+   "summary": "米国のAI技術覇権と経済的利益獲得は必ずしも一致しない。産業・市場支配の構図が異なるリスクを指摘。",
+   "why": "自分のキャリア・資産形成における地政学的リスク判断と、どの産業が実際に伸びるか見極めるための視点。",
    "tag": "AI",
-   "nk": "AI導入 職種融合",
+   "nk": "AI経済 地政学 産業",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnhqWk5TenBuX0VweGVCTm5fVk1HS1BsWU90TDlCT2pfT3g0MDMxNHhrYUx1ajQtOXJ1RUtJRVU5UEJZOGlTa0hOUTlFNEcxR1Q2QTdHS1d0c3YzRVZFTXZWUTgxaUl0WUtLYkN1MjJmak5aejIwV0U2ODhOeWk1eElieTEtZFB2RlNwaTM5Mk9rWXYtLXZoTTJIUi0?oc=5"
+  },
+  {
+   "title": "AIエージェント開発遅延の真因は『構築難度』ではなく別にある",
+   "summary": "Anthropicの顧客支援エンジニア14人中14人が同じ問題を指摘。構築技術よりも組織・プロセス面の課題が本質。",
+   "why": "自社のAI活用案件が進まない理由を正しく診断する手がかり。技術投資より組織改革が優先されるべき。",
+   "tag": "AI",
+   "nk": "AIエージェント 導入 課題",
    "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html"
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html"
   },
   {
-   "title": "ダイキン工業、生成AIを「研究支援基盤」に転換",
-   "summary": "ダイキン工業が生成AIを単なるツールではなく研究開発の基盤として位置付け。活用の転換点に着目した戦略的アプローチ。",
-   "why": "金融機関でも同様に、AI活用が「単発業務効率化」から「事業・戦略基盤」への転換が求められる。案件審査の視点が変わる局面。",
+   "title": "大企業の4割がAI導入後『逆に負担増』の実態",
+   "summary": "生成AI導入で時短を期待しても、実際には約4割が負担増加を経験。運用・検証・修正に手間がかかる。",
+   "why": "AI活用案件の審査時に想定外コスト（運用負荷・品質保証）を見落としやすい。現場の泥臭い実態把握が必須。",
    "tag": "AI",
-   "nk": "生成AI 研究開発",
+   "nk": "生成AI 導入効果 課題",
    "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzbFMwdkpvVWt1eXZhSTRDMG9wV0pDOWpHYUVfanhhcVVTX3BSS0ZiQlVEME5veGt1dkNkcWhFOHNBSTNQbVBwVU1iRm5JNmMzRXJF?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5"
   },
   {
-   "title": "Google、サイバー防御特化AI「Gemini Titanium」、ゼロデイ100件超発見",
-   "summary": "Googleがサイバー防御専用AIモデルを発表。48時間で100件超のゼロデイ脆弱性を発見。提供先は審査済み組織に限定。",
-   "why": "金融機関は重要インフラ。AI時代のサイバー防御の質と速度が、自社・取引先のリスク評価に直結。最先端防御技術の監視が必須。",
+   "title": "AI時代、コカ・コーラが『対話』に時間を使う理由",
+   "summary": "AI導入が進む中、同社はあえて人間同士の対話を重視。AIの限界補完と人間的価値の再評価。",
+   "why": "AIが普及する時代ほど、人間にしかできない本質的な仕事を見極められる人が重宝される。自分の稼ぎ続ける力。",
    "tag": "AI",
-   "nk": "サイバー防御 AI",
+   "nk": "AI時代 人間関係 スキル",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JX1V3eWphU0I1azc5WjliY3Zub213QU03b2tNUThiWnEzRjRaeEFzYTNpU2p5SGt2dFp4blNmTnByQTh2dlI2cFYtMUNRN2FFUW95U01TNWJaMVNaeFJZ?oc=5"
+  },
+  {
+   "title": "Google、全二重AIモデル『Gemini Live Duplex 1』発表",
+   "summary": "話しながら聞き、映像を見て反応する全二重音声・映像モデル。第三者評価で1位獲得。APIベータ版公開。",
+   "why": "金融業界でも顧客対応・内部業務の自動化に使える次世代AIプラットフォーム。動作形式の進化が業務再設計を迫る。",
+   "tag": "AI",
+   "nk": "Gemini 音声AI 全二重",
    "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/"
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/"
   },
   {
-   "title": "Googleが初の専用サイバーモデル「Titanium」、ゼロデイ検出",
-   "summary": "GoogleがサイバーセキュリティAI「Titanium」をリリース。脆弱性検出、パッチ生成、マルウェア解析に対応。",
-   "why": "金融機関は攻撃対象になりやすく、AI駆動防御の有効性が事業継続性を左右する。技術動向の把握は事業リスク評価に必須。",
+   "title": "アマゾン・マイクロソフト、ホワイトハウス『超知能協定』署名へ",
+   "summary": "トランプ大統領が承認。大手クラウド企業がAI安全性・規制対応で米政府と公式合意。",
+   "why": "AGI時代の規制枠組みが形成中。金融機関も似た枠組みに従う可能性があり、業界の動き・政策トレンドを先読みする必要。",
    "tag": "AI",
-   "nk": "Googleセキュリティ",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+   "nk": "超知能協定 規制 トランプ",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOelY4MUNlN2tEbE5ISXQybW1PRUcxUGF3Z2RxSnRRdGJKbHJ6ZUt2WEVheFNFZ05OWC1jTVRjMGNYTERtSmJwVUNMZF9NMHlxTHl6RXNrX091VVNFRllKUXJaUjd0SGdHRlFRRS1TcU9hNC1zZEVRSjZpV0ZCZG94cndmeWZFREs2azVaNlpOQkFtTWtGMzIxNzI5NHUxSlNzODVyUXhYYzlWMXpLd1Qtb0dwTE9pZDBnbjZOak5XbHhnaU1FNFJKTno4TjFfYlk1WDJEbTZuZThfYzNIU0pITGtUSXJScEs3RVE3a3ZGT0ZNN2ZvcUdkWUppNFh5QzRNbGFycWJn?oc=5"
   },
   {
-   "title": "三井不動産が都内に半導体開発施設、AIインフラ強化",
-   "summary": "三井不動産と東北大学が東京都内に半導体開発施設を開設。機器40台以上、クリーンルーム完備。AIインフラの囲い込み動き。",
-   "why": "AI時代の産業インフラ（半導体・物理拠点）の重要性が上昇。大手不動産による先制投資から、産業構造の再編を読む必要。",
+   "title": "Adobe、生成AI機能を一括オフできる設定を追加",
+   "summary": "報道写真家など要望を受け、PhotoshopとLightroomで生成AI機能を一括無効化可能に。2027年1月に他製品へ拡大予定。",
+   "why": "顧客・ステークホルダーの『AIを使わない選択肢』需要が認識され、プロダクト設計に影響。ガバナンス上の柔軟性が市場要求。",
    "tag": "AI",
-   "nk": "半導体開発 インフラ",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html"
-  },
-  {
-   "title": "サイバーセキュリティStartup Cyera、エージェント監視で10億ドル調達",
-   "summary": "Cyera（エージェント安全性特化）が10億ドル調達、企業評価20億ドル。AIエージェント行動の監視・承認プラットフォーム。",
-   "why": "AIエージェント時代には「代理実行」のリスク管理が経営課題に。金融機関でのAIエージェント導入時に、同様の内制が必要になる可能性。",
-   "tag": "AI",
-   "nk": "AIエージェント 安全性",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-  },
-  {
-   "title": "4州がOpenAIら提訴、超高度AI開発を「超危険」として差止請求",
-   "summary": "米4州がOpenAI、Anthropic、Google等を提訴。超高度なAI開発が「超危険」として、開発の停止を主張。",
-   "why": "AGI向けた競争が激化する一方、司法による規制圧力が高まる。金融機関でのAI投資判断と規制リスク評価の複雑性が増す。",
-   "tag": "AI",
-   "nk": "AI開発 訴訟 規制",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-  },
-  {
-   "title": "Landsman議員、汎用AIモデルの免許制提案（FAIR法案）",
-   "summary": "米議員が汎用AIモデルの免許制を定めるFAIR法案を提出予定。AGI開発への規制枠組み強化の動き。",
-   "why": "AGI時代の規制は不確実性が高い。金融機関のAI投資戦略と規制対応を同時に進める必要があり、政策追跡が必須。",
-   "tag": "AI",
-   "nk": "FAIR法案 汎用AI",
+   "nk": "Adobe 生成AI オフ機能",
    "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2Z4ZG15RWNBV29xU3FKazVaWURzYmdRTGhxQnhTT1BURlRVR2c1Mndnampkcjc5b2FXMlVYbjVLa2xLZVgzempLT0xlcnBvY3lBc2xQMzFoZmg2V3pkUHozTC1CSlQ0aml6QkNtTTlRVm9IbWszUGUzNXRfZmJRTFlpQlQ5N1RtT3lCV0xR?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM09YNHlKMjQ4aG9NZlZiMG1rVEpEMWZEOWhZNHNYbHpldEsycVVFaWVXLTIzUVBtTmJrLWJiRnp4ZHdRbUs3NGRxS1BxcG9pTmRRM2NaeVA5a2pPcG53d01PLXdIdW5tRElYektFbFc0T3JBQUVqNEZaNDdlamNDNFppYUd1VGd4eWNHZU5n?oc=5"
+  },
+  {
+   "title": "AIエージェント時代に必要なスキル、ビジネス・エンジニア部門別に変化",
+   "summary": "AIエージェント導入に伴い、ビジネス部門とエンジニア部門で求められるスキルが大きく変わる。実践型研修の事例紹介。",
+   "why": "自分のスキルセットがAI時代に通用するか、どう学び直すかの判断材料。職種別の必須スキル把握が必須。",
+   "tag": "AI",
+   "nk": "AIエージェント スキル 研修",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cXNmMTZoeDFHM3dFaUZUUnRmMV9xVjJYeEJqODVVMWliRmpmSC1RSHplZE5mWVdGNE43YkxfRG1CbFpQbV9OaWNyQmNXUUhiRkJ0Y05lWnVlc1pDQ1pUNlMyajdIVk9CaHpNVVlMYm9IanVHdW54eHkyaw?oc=5"
   }
  ],
  "beauty": [],
  "ai": true,
- "date": "2026-12-17",
- "generated_at": "2026-12-17T07:39+09:00",
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T04:47+09:00",
  "stats": {
   "candidates": 101,
   "to_ai": 58,
   "x_read": 0,
-  "tokens_in": 7128,
-  "tokens_out": 2266
+  "tokens_in": 7182,
+  "tokens_out": 2135
  }
 }
