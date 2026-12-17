@@ -1,0 +1,124 @@
+{
+ "headline": "AI時代の権限設計と責任分界が金融機関の喫緊課題に浮上",
+ "market": {
+  "mood": "強気",
+  "points": [
+   "Nasdaq 100が4%上昇し、AI株への投機的需要が年末ラリーを牽引している",
+   "日経平均は基準線を上回り27年末7万円台回復見通しもあり、比較的堅調な推移",
+   "中国の成長鈍化とEV増税など地政学的・政策的な重石がある一方、AI関連の買い心地が全体を支える"
+  ],
+  "nk": "NASDAQ AI銘柄 年末ラリー",
+  "sources": [
+   {
+    "title": "Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5"
+   },
+   {
+    "title": "Nasdaq soars as traders pivot back into AI stocks in late-year rally - Financial",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNamhNbmVfVEtkcmhBNEhZRkdSLTc1YndDOVhDSW40RTZnUlV0THQxSWdCZlQwYTlVa0VsNXNJSjk1S2w5V2MwVFg1SEdKVElYbVZhQWVNNThia19QM0VJd2YwTXE0N01lX0I3Um9UU2daOFAtZTl3aENwZEJ4Qkt2aW42M2Q?oc=5"
+   },
+   {
+    "title": "日経平均、27年末に7万円台回復 アセマネOneの石田氏 - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NExmbDhVRENLNG5vcTNzT3g5bWc2Z25pY1d5TzdiZ1JKNHVHcVB3VmpKMXpTQjdGa2hJYWZYQk1sSkRtTWlDbWlETnI5bUpURDZLRlBibzNkeUtkWHFLZ2dvekJXYW1ldXR5cw?oc=5"
+   }
+  ]
+ },
+ "governance": [],
+ "items": [
+  {
+   "title": "2027年設計完了目指す「ヒト脳型AGI」開発の最新動向",
+   "summary": "AGI開発者が超知能と人類の共存について言及。2027年設計完了目標で進行中。",
+   "why": "AGI到来時期の読み・ロードマップの現実性が、産業構造・雇用・自分のキャリア設計に直結する情報。",
+   "tag": "AI",
+   "nk": "AGI 開発 2027",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQakF4M0pjWG9jNGZUWmJDSjhtM3R1OER0d2pwbVEtNk1KeUpkY2VaUl9NMDRTd0JHVEVpRkNLOFFxS0VVa0g2ZzFQREd2QXZ2TUIzU2phWXpvZzlxUkw4cmZLMEJKSmFxcGVtMHRkbS1OLXFmbEl2eFc3UG4ydFlTOUNkVEs?oc=5"
+  },
+  {
+   "title": "米国がAI競争に勝ってもAI経済で負ける可能性",
+   "summary": "米国のAI技術覇権と経済的利益獲得は必ずしも一致しない。産業・市場支配の構図が異なるリスクを指摘。",
+   "why": "自分のキャリア・資産形成における地政学的リスク判断と、どの産業が実際に伸びるか見極めるための視点。",
+   "tag": "AI",
+   "nk": "AI経済 地政学 産業",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWnhqWk5TenBuX0VweGVCTm5fVk1HS1BsWU90TDlCT2pfT3g0MDMxNHhrYUx1ajQtOXJ1RUtJRVU5UEJZOGlTa0hOUTlFNEcxR1Q2QTdHS1d0c3YzRVZFTXZWUTgxaUl0WUtLYkN1MjJmak5aejIwV0U2ODhOeWk1eElieTEtZFB2RlNwaTM5Mk9rWXYtLXZoTTJIUi0?oc=5"
+  },
+  {
+   "title": "AIエージェント開発遅延の真因は『構築難度』ではなく別にある",
+   "summary": "Anthropicの顧客支援エンジニア14人中14人が同じ問題を指摘。構築技術よりも組織・プロセス面の課題が本質。",
+   "why": "自社のAI活用案件が進まない理由を正しく診断する手がかり。技術投資より組織改革が優先されるべき。",
+   "tag": "AI",
+   "nk": "AIエージェント 導入 課題",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html"
+  },
+  {
+   "title": "大企業の4割がAI導入後『逆に負担増』の実態",
+   "summary": "生成AI導入で時短を期待しても、実際には約4割が負担増加を経験。運用・検証・修正に手間がかかる。",
+   "why": "AI活用案件の審査時に想定外コスト（運用負荷・品質保証）を見落としやすい。現場の泥臭い実態把握が必須。",
+   "tag": "AI",
+   "nk": "生成AI 導入効果 課題",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tVWFuNVJ0bjJXOGhNellCcjNXa3RqY1cwSHJZTnhrb3FXMHBMQ2FRNnVpYVhSWGdwQ3l6a3ZoXzlObzlFZlNnOGtRT3pINEZ1dy1QT2tZYXB4Z1M0TlRYUE9HZ3BTbGlVbzBldllyS2ROQQ?oc=5"
+  },
+  {
+   "title": "AI時代、コカ・コーラが『対話』に時間を使う理由",
+   "summary": "AI導入が進む中、同社はあえて人間同士の対話を重視。AIの限界補完と人間的価値の再評価。",
+   "why": "AIが普及する時代ほど、人間にしかできない本質的な仕事を見極められる人が重宝される。自分の稼ぎ続ける力。",
+   "tag": "AI",
+   "nk": "AI時代 人間関係 スキル",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JX1V3eWphU0I1azc5WjliY3Zub213QU03b2tNUThiWnEzRjRaeEFzYTNpU2p5SGt2dFp4blNmTnByQTh2dlI2cFYtMUNRN2FFUW95U01TNWJaMVNaeFJZ?oc=5"
+  },
+  {
+   "title": "Google、全二重AIモデル『Gemini Live Duplex 1』発表",
+   "summary": "話しながら聞き、映像を見て反応する全二重音声・映像モデル。第三者評価で1位獲得。APIベータ版公開。",
+   "why": "金融業界でも顧客対応・内部業務の自動化に使える次世代AIプラットフォーム。動作形式の進化が業務再設計を迫る。",
+   "tag": "AI",
+   "nk": "Gemini 音声AI 全二重",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/"
+  },
+  {
+   "title": "アマゾン・マイクロソフト、ホワイトハウス『超知能協定』署名へ",
+   "summary": "トランプ大統領が承認。大手クラウド企業がAI安全性・規制対応で米政府と公式合意。",
+   "why": "AGI時代の規制枠組みが形成中。金融機関も似た枠組みに従う可能性があり、業界の動き・政策トレンドを先読みする必要。",
+   "tag": "AI",
+   "nk": "超知能協定 規制 トランプ",
+   "source": "Google News AGI economy",
+   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOelY4MUNlN2tEbE5ISXQybW1PRUcxUGF3Z2RxSnRRdGJKbHJ6ZUt2WEVheFNFZ05OWC1jTVRjMGNYTERtSmJwVUNMZF9NMHlxTHl6RXNrX091VVNFRllKUXJaUjd0SGdHRlFRRS1TcU9hNC1zZEVRSjZpV0ZCZG94cndmeWZFREs2azVaNlpOQkFtTWtGMzIxNzI5NHUxSlNzODVyUXhYYzlWMXpLd1Qtb0dwTE9pZDBnbjZOak5XbHhnaU1FNFJKTno4TjFfYlk1WDJEbTZuZThfYzNIU0pITGtUSXJScEs3RVE3a3ZGT0ZNN2ZvcUdkWUppNFh5QzRNbGFycWJn?oc=5"
+  },
+  {
+   "title": "Adobe、生成AI機能を一括オフできる設定を追加",
+   "summary": "報道写真家など要望を受け、PhotoshopとLightroomで生成AI機能を一括無効化可能に。2027年1月に他製品へ拡大予定。",
+   "why": "顧客・ステークホルダーの『AIを使わない選択肢』需要が認識され、プロダクト設計に影響。ガバナンス上の柔軟性が市場要求。",
+   "tag": "AI",
+   "nk": "Adobe 生成AI オフ機能",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPM09YNHlKMjQ4aG9NZlZiMG1rVEpEMWZEOWhZNHNYbHpldEsycVVFaWVXLTIzUVBtTmJrLWJiRnp4ZHdRbUs3NGRxS1BxcG9pTmRRM2NaeVA5a2pPcG53d01PLXdIdW5tRElYektFbFc0T3JBQUVqNEZaNDdlamNDNFppYUd1VGd4eWNHZU5n?oc=5"
+  },
+  {
+   "title": "AIエージェント時代に必要なスキル、ビジネス・エンジニア部門別に変化",
+   "summary": "AIエージェント導入に伴い、ビジネス部門とエンジニア部門で求められるスキルが大きく変わる。実践型研修の事例紹介。",
+   "why": "自分のスキルセットがAI時代に通用するか、どう学び直すかの判断材料。職種別の必須スキル把握が必須。",
+   "tag": "AI",
+   "nk": "AIエージェント スキル 研修",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5cXNmMTZoeDFHM3dFaUZUUnRmMV9xVjJYeEJqODVVMWliRmpmSC1RSHplZE5mWVdGNE43YkxfRG1CbFpQbV9OaWNyQmNXUUhiRkJ0Y05lWnVlc1pDQ1pUNlMyajdIVk9CaHpNVVlMYm9IanVHdW54eHkyaw?oc=5"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T04:47+09:00",
+ "stats": {
+  "candidates": 101,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7182,
+  "tokens_out": 2135
+ }
+}
