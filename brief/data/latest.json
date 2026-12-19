@@ -1,206 +1,145 @@
 {
- "headline": "（AI要約なし：AI要約に失敗）",
+ "headline": "米国がAI規制を2027年までに本格化、金融機関の内部統制強化が急務",
  "market": {
-  "mood": "",
+  "mood": "まちまち",
   "points": [
-   "Japan's Renesas to buy US chip software developer Aras in $2",
-   "SoftBank, Sony-backed venture develops sovereign physical AI",
-   "Japan to boost offshore wind power with financial support"
+   "日本企業が過去最高160億ドルの外貨建債を発行、国際金融市場での調達需要が旺盛",
+   "クリスマス休暇で売買高が減少し、相場は5万8000～6万3000円の狭いレンジで推移する見通し",
+   "AI株買い優位だが、規制強化への不安も背景にあり市場心理は二分"
   ],
+  "nk": "日本企業 外貨建債 AI株",
   "sources": [
    {
-    "title": "Japan's Renesas to buy US chip software developer Aras in $2.25bn deal",
+    "title": "Japanese companies issue record $160bn in foreign-currency bonds",
     "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/business/business-deals/japan-s-renesas-to-buy-us-chip-software-developer-aras-in-2.25bn-deal"
+    "url": "https://asia.nikkei.com/business/finance/japanese-companies-issue-record-160bn-in-foreign-currency-bonds"
    },
    {
-    "title": "SoftBank, Sony-backed venture develops sovereign physical AI models for Japan",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
-   },
-   {
-    "title": "Japan to boost offshore wind power with financial support",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/business/energy/japan-to-boost-offshore-wind-power-with-financial-support"
-   },
-   {
-    "title": "Toyota workers union sets 1st group-wide pay raise target in 7 years",
-    "source": "Nikkei Asia",
-    "url": "https://asia.nikkei.com/spotlight/work/toyota-workers-union-sets-1st-group-wide-pay-raise-target-in-7-years"
-   },
-   {
-    "title": "日銀利上げでも続く円安圧力、日経平均には上昇余地も - 日本経済新聞",
+    "title": "来週（12/21～25）の日経平均株価の予想レンジは、5万8000～6万3000円！ クリスマス休暇で売買高が減る中、内需関連株や出遅れ感の強い銘柄などに注目 ",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41VUttci1Fdld2YmRJYmhXbGVmYTFyZWtBcjdxeko2eUtkQjB5eHREYklRNFNTdXh6My1wOFVONHBIX2V6SmFaNGVuUVRYQTl4cjZ5WkxaQmxmemRfenk4Tk0zNDVQVzlCR19HbA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5"
    },
    {
-    "title": "Better Artificial Intelligence Stock for 2027: Cerebras Systems vs. Innodata - N",
+    "title": "Stocks Finish Sharply Higher on AI Exuberance - Nasdaq",
     "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcE1LT1FJMnpncnBRb0EyaXNPQ3JGT3ZMOTJWYnlYVlRDZGpzWUVWSzFmbTFCQzY4eExwdUFIOEM5Q0F1Y2VRNjlIR2toOGxtRThsUE12REo2UlFlaWs5QVhJcVBEeEx6V0xldlJZRHBRdll5ZDBmWDJrWGM0bTRCRlFSUXpjeFdmTDFYM1MwaGNJUGwtVlRFaUV2MEtUX045MFo2YQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE84d1dtUmJRcm50U3NMcjFWQ2ZsM0Ewdzk5SEp1MVg5V09EU2dmM2gtMTUzV2xMbHJqdXpObWNvYlBMeGFHNXNOcm4xTXlOS3hzX3cxallWc3paU0luQmlaTVpFNlBoaWo4WXV0OE9rYTJXdVNoeGVtVk5IeWhFRnc?oc=5"
    }
   ]
  },
  "governance": [
   {
-   "title": "AI governance: NOL8’s CEO says coverage ‘breaks first’ as ru",
-   "summary": "",
-   "why": "",
+   "title": "米シューマー氏、AI規制を最優先に",
+   "summary": "米上院多数派指導者が次期議会でAI規制を最優先議題に設定し、半年以内の「ガードレール法案」提出を計画。金融機関も規制対応の準備が必要。",
+   "why": "社内のAI活用案件審査時に、今後の米国規制動向を織り込んだリスク評価が必須となる",
    "tag": "ガバナンス",
-   "nk": "AI governance: NOL8’s CE",
-   "source": "Google News AI governance",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVRFWGo2T2VIbjdTek4yUEJOOEc1eXBoVThBYWhPTmFpMnYyejNkbThodjB3OVBvc0Rvd2Q3dy1TQVgxSlh5X0pEWGtpbkNYQlJzaW10dlRLamV1VjgyR2tvMlAzTW8xSTJ6eF9ESzVzWjYyM3pjYnlNczlNM0dKZG5neWY2aFE?oc=5"
+   "nk": "AI規制 米国 ガードレール",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1LTUVaYTRKY0dXZFVGR3gxcklsaDB3X0t6TUxmOTlxODlpU2xQYXRMUWJib3lQZzJrWUc0VFI2TDBCUUlYV1RzSFNET056aFg0b1pYVE1VWlQwQkpyWEJvQ0Z6c3ZSYXdvMUpaN2JadlFJUTlH?oc=5"
   },
   {
-   "title": "Dec. 14: What could federal AI regulation look like? - Fort ",
-   "summary": "",
-   "why": "",
+   "title": "非エンジニアのAI利用で本番環境が危険に",
+   "summary": "財務・HR部門の職員がAIエージェントを使ってコードを動かし、本番環境に直接触れている現実。金融機関では特に厳しい統制が求められる。",
+   "why": "金融機関独自のAIセキュリティポリシー設計が不可欠。サンドボックス環境の整備など技術対応も検討",
    "tag": "ガバナンス",
-   "nk": "Dec. 14: What could fede",
-   "source": "Google News AI governance",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRmV2dmdDOTY3M2NPOTNMeGl0d2lWRzhoZW1FNjlmRHVaemIzcVRjNDMyZmFDLW9zQTE1dVJnUlNhcHlvVE5PRUtMUXpoV3pTWHYtbHZiMjZDRlhzUW11RUN5cmx6QTY2YjFJVmNoUnhlVk9tRF82NDBUQ0h0U2NmYTBvLWtRUXdh?oc=5"
-  },
-  {
-   "title": "Americans largely worry AI regulation won’t go far enough, w",
-   "summary": "",
-   "why": "",
-   "tag": "ガバナンス",
-   "nk": "Americans largely worry ",
-   "source": "Google News AI governance",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNamVqekNkYzVCcVVqTW5aLWNNdmVfOUFHV0NreDlfOFEyOVA2QS00MEN3bXE4VDQ5d29JeWVzTFhtZ1V1bm1EZ1BXNkRXNWZGXzVkVF9WRFJkXzVvcmZ0aVlvcm5KQmx3WklTRVd1WVpTZFpfYlVhRWhidXJ0cG9SQlJKUDdsaWtUeThVVTVPWWFVbTFUdFJybE44Tk5XQWplQ2t4dWRCY0xJOWxKS01NZGFoX2VjZHYxOFo0RjlqM2pBT1FIN1JkZ2pjT25QMW5QSDln?oc=5"
+   "nk": "AI 本番環境 セキュリティ",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xSTc4LWlBYTI0cExLNkxIeVpuSUh5WnRsSmlTSHF5LWZsS0dCajRoZjMyazNib3BCSUpNSERUYzZySVJuNkVEY0h4VUZLQUpNcW5IM19fTXJmTVNhbFZzMmhqZzBNZHYzQ09CdXlB?oc=5"
   }
  ],
  "items": [
   {
-   "title": "US adds 47 entities, individuals to export blacklist - Anado",
-   "summary": "",
-   "why": "",
+   "title": "OpenAI、音声・映像の同時処理AIモデル発表",
+   "summary": "「GPT-Live-1.2」は聞き取り・発話・映像認識を全二重で同時処理。ChatGPTの有料プランから順次提供、API・iOS/Android版でも対応。",
+   "why": "金融機関の顧客対応・内部業務でマルチモーダルAIの活用シーン急増を示唆",
    "tag": "AI",
-   "nk": "US adds 47 entities, ind",
-   "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzZLN2dHdzQ5TXgySDZ6a01VZnFnWWhobFFpc0hHSjlJd0Q4MExjdXlIbEJiaGZ3dEplQTNWYzF2LXVUeUtUaURMT0MyU0I2bmJwV1R2OTVXYnk2TVYzU0QyRlA5dlFLYWhxLWQtcHlSQl9vRUZneEMtQVlpVm1jYjhQb0JrT2t0dXBSa1drNlRhV3d2WG5F?oc=5"
-  },
-  {
-   "title": "OpenAI adds live video chat to ChatGPT",
-   "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're see",
-   "why": "",
-   "tag": "AI",
-   "nk": "OpenAI adds live video c",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-  },
-  {
-   "title": "PhotoshopとLightroomに、生成AIキルスイッチが追加される - Gizmodo",
-   "summary": "PhotoshopとLightroomに、生成AIキルスイッチが追加される Gizmodo",
-   "why": "",
-   "tag": "AI",
-   "nk": "PhotoshopとLightroomに、生成A",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vZ053NE5qS0Yxbm5qemdmYVBMUzNSMExWMHczQkRsX1NLcU96WU8yQ1ozSE1zamtoNk9HcGtsOEE0a2pNWDdwYWs5NXYtLUZIQW1iQ0VhWVQzY0tiZkUzQWt2eXllY054ZFotRGN0MTlEWENtQm0welNFODVSQQ?oc=5"
-  },
-  {
-   "title": "Anthropic wants scientists to test Claude’s thousands of bio",
-   "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the com",
-   "why": "",
-   "tag": "AI",
-   "nk": "Anthropic wants scientis",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses"
-  },
-  {
-   "title": "生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される - ライフハッカー",
-   "summary": "生成AIが全編つくったアニメ映画、アカデミー賞の選考から外される ライフハッカー",
-   "why": "",
-   "tag": "AI",
-   "nk": "生成AIが全編つくったアニメ映画、アカデミー賞の",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWG5DQkxFTGZreHkxc0EtRThEZWwtSjduT241ZXVFdlFueE0wR1U2QmZaVmNkVnVkZUhKZG5pWlpnVzlIRkNuT29Dc182VEM3X0d4RzY0YUxCRzNUQ29vLTIyVURIdUNMZUV1dUpBczg3QzJqVE1LcExTQnFpUTM1ejh6UDRoTUdkVXZxVE9pQThaY0U?oc=5"
-  },
-  {
-   "title": "国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ - ZDNET Japan",
-   "summary": "国内生成AI／AIエージェント市場規模は2027年に2000億円を突破へ ZDNET Japan",
-   "why": "",
-   "tag": "AI",
-   "nk": "国内生成AI／AIエージェント市場規模は2027",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5velRiZF8tSTVETEFweUREbW1kd01fZExsVHlUYUtlXzN1V19FZVotdnpkWjAwOXBYVHBaT3llaGlsZGYxbWhkY0g3REtvaHlpX044?oc=5"
-  },
-  {
-   "title": "AI時代に活躍するには何を学べばいい？ 米国のAI関連求人で求められるスキルTOP10 - DXマガジン",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "nk": "AI時代に活躍するには何を学べばいい？ 米国のA",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NOG1GNThSbm02alRmZ05wREtJLVN5S21GU0ZNZHdVUXRwcHMwMlZPaFdqWlpjZEI3N3hremcyUGVOWVJfanRtRFhvOTZkLVFB?oc=5"
-  },
-  {
-   "title": "「超知能」の脅威…人類は自らが生み出したAIによって滅ぼされるのか｜デジタル後進国のグランドデザイン - 日刊ゲンダイD",
-   "summary": "",
-   "why": "",
-   "tag": "AI",
-   "nk": "「超知能」の脅威…人類は自らが生み出したAIによ",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhSUtTTHZ0YUVqVHRTcjY4T0V2SzM5ajVlQzR4Q0NIajRWTUF3V0dfdjE1V05naHFNbHc1ZHlucEVQeDBWVG8zOHNXU2h3S3o5UDh0b0NpM0syckFCaGMyNHpQTFVjSlk?oc=5"
-  },
-  {
-   "title": "「GPT-6.3 Astra」がMicrosoft Copilotで利用可能に 従量課金で",
-   "summary": "Word、Excel、PowerPointのCopilotと、AIエージェント「Copilot Cowork」、AIエージェント作成ツール「Copilot Studio」で、「GPT-6.3 Astra」が選べるようになった。",
-   "why": "",
-   "tag": "AI",
-   "nk": "「GPT-6.3 Astra」がMicrosof",
+   "nk": "OpenAI GPT Live マルチモーダル",
    "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/"
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/"
   },
   {
-   "title": "仕事で使える生成AI実践講座（全4回） ～ChatGPT・Gemini・Copilot・Claudeで学ぶ業務フロー改善",
-   "summary": "",
-   "why": "",
+   "title": "Google、低コスト高速AIモデル「Gemini Helium」発表",
+   "summary": "処理速度・コスト効率重視の新モデル。複雑タスクや並列エージェント処理を高速化。料金据え置きで無料版Geminiアプリにも提供開始。",
+   "why": "エージェント型AI導入コストが低下、中小金融機関でもAI活用が現実的に",
    "tag": "AI",
-   "nk": "仕事で使える生成AI実践講座（全4回） ～Cha",
+   "nk": "Google Gemini Helium AI",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/"
+  },
+  {
+   "title": "Anthropic、安全開発を主張もWall Streetは加速期待",
+   "summary": "AI開発ペースの抑制を推奨するAnthropicに対し、Wall Streetは兆円規模の収益を見通し加速を織り込み投資。安全性と市場期待のギャップが顕著。",
+   "why": "AGI到来時期の見通しが大きく分かれ、金融市場の価値評価に直結する重要な争点",
+   "tag": "AI",
+   "nk": "AI安全性 開発ペース 規制",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+  },
+  {
+   "title": "税務・経理実務で生成AI、6つの企業事例",
+   "summary": "PwCが企業の実務活用事例を紹介。税務・経理部門での生成AI導入パターンが具体化。",
+   "why": "金融機関内部でも同じ業務プロセスを扱い、事例から内部統制設計のポイント学習可能",
+   "tag": "AI",
+   "nk": "生成AI 税務経理 活用",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5hLWwzOG1JalJ2TE5yN1JNdkNVbHlKVGFtYVZWcG9XQmVKOFVleFc1SVRtQjFabXFVRnllS3NBVW9CTUN3R0Fmc2hfdjZjZXY1ZXhkSVlzamQ1SU5uWmhHaVRuY1VQZmZTSmhpSEtNOFY5S1c2ZlV2ag?oc=5"
+  },
+  {
+   "title": "AI時代、人事部門の役割が「能力管理」に転換",
+   "summary": "ランスタッド調査：企業人事は「雇用管理」から「企業ケイパビリティ管理」へシフト。AI導入に伴う組織・スキル変革が人事の新ミッション。",
+   "why": "自分のキャリア継続にはAI時代の人材評価軸を理解。スキルの棚卸しと再開発戦略が必須",
+   "tag": "AI",
+   "nk": "人事 AI時代 スキル",
    "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9lYXRfb1UtcnZXM3Y3VEdhZndlcGlKTlpPNDlmNlI4enlSU0NYV25pVkdEZkoxalpmWndMMnp4YW9XOW1ZVEo4RnlEa296YzBCXzFaYVZEN210RjBtdDRHV29HV3M3cWEzWHJqOA?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0xWVUwUC0wbzBMQ3lPbm1lM1UybFpuR29MTk56RFVBZ2h2UGtuNGFYNjhicDkwT1B6cTBzVGllMWl0b29zYUF2UUlZRk0wTFZvYmJ2WjJhM2Zfb3ZlcV9nRVA5N2ZsVzY0d0FPRUpn?oc=5"
+  },
+  {
+   "title": "生成AI、労働時間5.4%削減も帰宅時刻は不変",
+   "summary": "ドイツの事例から：AIが業務効率化しても、実際の労働時間短縮や帰宅時刻改善に結びつかない現象。生産性向上の配分課題が浮上。",
+   "why": "AIが作る「余裕時間」の使途が企業・個人の価値観で分かれる。金融機関でも同じ問題が生じる",
+   "tag": "AI",
+   "nk": "生成AI 労働時間 生産性",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZlkxZm9XcEZnNXZNdzJsVEZ3aFhReHJ6TGJzeUZfbTVsRGh4clgwMVNPRlNESjd4eVhveEg4RUswaE5VSElMUGRlMDhvMEFHUEdBTE1xUEl6Z2ZndXJxUFhid01WUVFzZTllcjRtLVloN09VWHVHQ1l3dWVMNFNUdUV2aWc2V2c0?oc=5"
+  },
+  {
+   "title": "AI時代に磨くべき「属人力」スキル",
+   "summary": "AI使用だけでは事業成長しない。ノバセルの田部氏が新刊で、AI時代に必要な「属人力」スキルを提唱。",
+   "why": "AI導入推進者こそ、AIでは代替できない個人の専門性・判断力の磨きが長期キャリアを守る",
+   "tag": "AI",
+   "nk": "AI時代 スキル 属人力",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mblNYOWRnbXNtUFZ4ZVU3VUxNS0h0MkFpZ2Vxd1hfcV9EWEpJTHh5ZTcxZDNDekotajlCMHRFTDQ0eWdwSU1TQmZTLTFRempSYTJiRnZDR3R1aFF6dzBKVQ?oc=5"
+  },
+  {
+   "title": "米中首脳がAI用語「SI=超知能」で合意",
+   "summary": "トランプ氏提案で米中首脳がAIの高度な段階を「超知能（SI）」と命名することで合意。国際的なAI議論の用語統一が進む。",
+   "why": "AGI到来の時期観や定義がまとまると、政策・投資・産業戦略が一気に動く可能性",
+   "tag": "AI",
+   "nk": "AGI 超知能 米中合意",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9uZ3Z0cEUxNm4zWkNXTlpVNWxPdlZ2S3Nzd05xWVBJMEJlTmRjWTctcUNLRkJGN2xUcDJDVXZRaXFLSFdxTUw1cjd0UFJraEJHVTdDTU8xODRhNXRsckdNVXBDajN5c0huTktoRV8xREdRUQ?oc=5"
   }
  ],
  "beauty": [
   {
-   "title": "Dr. Amir Bajoghli and Skin & Laser Dermatology Center Offer ",
-   "summary": "",
-   "action": "",
+   "title": "筋トレで肌の老化改善、簡単トレーニングでも効果",
+   "summary": "筋トレが肌の老化改善に効く。複雑なプログラムでなく、簡単なトレーニングでも効果が確認されている。",
+   "action": "週2～3回、自宅で10分程度のスクワット・腕立てから始める。運動後の保湿を習慣化",
    "tag": "美容",
-   "basis": "",
-   "cost": "",
-   "source": "Google News dermatology research",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNaHVrS1JDOVRONU4xSHM4QWdlS04xUERlMEdySWRlWWNNM2xKNUFpYzVJWUxvZGFHdlJFZ2Q3aVJUUURIcXJBVUdXbXMwQl83WFY4b3E0aHlIV01LMTFZcndZLW5Lc2tibU9kM1RpM1RoNF9IQWJiU3JHdlpPT3UtRENlV0xWREctd281aFRwWC1aMWhmLTJaM2FRWkR3SzNZMGxVdEFZcTF3Y1M5bjFRNVpHaHQzNUJfVGVpV2hhRldGV0R0TDFaNi1ubEJUMmVrenI5SXJKZVRPYWpGVTltUlNMWmZXMEJaa1R0b1piT0Zzc3lHM29JM2k2NUZBYjg?oc=5"
-  },
-  {
-   "title": "インナーケアの正解がわからない…医師に“本当に肌にイイもの”を聞いてみた（NET ViVi） - Yahoo!ニュース",
-   "summary": "",
-   "action": "",
-   "tag": "美容",
-   "basis": "",
-   "cost": "",
-   "source": "Googleニュース 皮膚科医のスキンケア",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SMkJ1WFZTcTdDWUxnRVRCY0M2Z3VtRGljRHQtaDBXNVFJeGNCbFpxczU5dGpkUUZYakVnN284R2VTX3pOOGZSaElrUTdLejB0d2hydkdLVDFTTk1NVm1KS0laQmEzbmpvNVdTSm9keGs3QTU2TlZUbTI5RjJ5NjQ?oc=5"
-  },
-  {
-   "title": "Winter Body Care: How to Keep Dry, Flaky Skin Feeling Smooth",
-   "summary": "",
-   "action": "",
-   "tag": "美容",
-   "basis": "",
-   "cost": "",
-   "source": "Google News dermatology research",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb1g5czJfQ01PTFU3MUZaOHZwN29fSlg5enRETGQ3UWZONzgwQ1EtNjJfZW5NUEtxVXJ1TGdLSHBUSC1IZjdfZUpocUZULWN0b3NpNU5UTU5HRGE2a1BUNGpSNWtPMGhNWWJmTGROaExMNkF0cFBEODl3c0FwMzdTRURNMlJ3SlZNb0c3eXp6cWI?oc=5"
+   "basis": "研究",
+   "cost": "0円",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE45X1BwMG4zb3ZGWDRkZm1WSWV4V2hacnhGWFZaUTFvUDNaNGVRVkdiNnhCVEV4M0ZZdEdJS2VNeWdGMW91bG5TXzlONmlmMWc?oc=5"
   }
  ],
- "ai": false,
- "date": "2026-12-19",
- "generated_at": "2026-12-19T04:48+09:00",
+ "ai": true,
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T04:08+09:00",
  "stats": {
   "candidates": 102,
-  "to_ai": 58,
+  "to_ai": 48,
   "x_read": 0,
-  "tokens_in": 7483,
-  "tokens_out": 2220
+  "tokens_in": 6468,
+  "tokens_out": 2038
  }
 }
