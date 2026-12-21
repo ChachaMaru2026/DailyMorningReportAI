@@ -1,105 +1,151 @@
 {
- "headline": "AI安全研究の人材流出と規制強化が、企業のガバナンス課題に浮上",
+ "headline": "Anthropic新モデル公開で開発競争加速、AIエージェント実用化が本格化",
  "market": {
   "mood": "様子見",
   "points": [
-   "日経平均は週間2,917円上昇し6万円台を奪還。ソフトバンクGなどAI・半導体株が復活",
-   "年末ラリーへの期待がある一方、AIガバナンス面での懸念が市場心理に影響を与え始めている",
-   "Nvidia等AI関連銘柄の騰落比較では、業界内での格差拡大がポジション見直しを促している"
+   "米国のAI企業による新モデル競争が活発化し、機能向上と価格据え置きの提供が続く中、市場は企業への実装効果を様子見している状況",
+   "日本企業はAIデータセンター構想やデジタル金融サービスで動きを見せるが、全体の投資トレンドは地政学的リスク（対中国チップ規制など）の影響を受けている",
+   "金融機関を含む各業界でAIガバナンスの遅れが露呈し、形式的な枠組みの整備の必要性が高まっている段階"
   ],
-  "nk": "日経平均 AI株 年末ラリー",
+  "nk": "AI規制 ガバナンス 企業導入",
   "sources": [
    {
-    "title": "日経平均は週間＋2,917円！6万円台を奪還／ソフトバンクGは週間27％高、AI・半導体株が復活／日銀の利上げを通過し、いよいよ年末ラリーへ？ by 【hina",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VaGNsNVhYWG11bU5hd2NUV2xVMzRhNnVoTnluTmZGMHVYMGhULXVWRF9YdGpUa3doVXNiOXpsQXl3aUJlU2g5ZnhFOHFteEkyZDFybktiSUg3SjNOamxfeU5VWjdpT0JXOHc?oc=5"
+    "title": "Japan plans rapid renewable buildup to power AI data centers",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers"
+   },
+   {
+    "title": "Toyota boosts employee stock purchase incentives tenfold",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/automobiles/toyota-boosts-employee-stock-purchase-incentives-tenfold"
+   },
+   {
+    "title": "Japan's defense billions buy less than you might think",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think"
+   },
+   {
+    "title": "Vietnam's rise and food heritage fuel surge in fine dining",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining"
+   },
+   {
+    "title": "BYD brings Shark hybrid pickup to China to rekindle domestic sales",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales"
+   },
+   {
+    "title": "US Congress passes sweeping controls on chip exports to China",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
    }
   ]
  },
- "governance": [],
- "items": [
+ "governance": [
   {
-   "title": "米NIST AIリスク管理指針、初の改定案発表",
-   "summary": "米国NISTが初めてAIリスク管理指針を改定。企業が守るべき変更点について解説されている。金融機関の社内ルール作りや海外対応の参考になる。",
-   "why": "米国の基準改定は国内規制にも波及。早期に内容把握し、社内ガバナンス設計に先制的に組み込むことで競争優位を得られる。",
-   "tag": "AI",
-   "nk": "NIST AIリスク管理 改定",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHRGZjh4M2RQQTN5a051dUNjLUlIMkNiaHRpUU9oeWxUUzJvYm1mUkt5Z0pYMEh4Szl4SXNONk80dVhBQ2k0QWlFX0xWUlJhLTE1ZjI2ekdYUW9PQV9zMzhSbmFpNGVVOXp0RzdMbFFtTGN2aWJzNTM0N1d6SUdJYkdQZUxyUGNZ?oc=5"
-  },
-  {
-   "title": "慶応大教授が警告、超知能より危険なAIシナリオ",
-   "summary": "AIが人間を直接滅ぼさなくても、経済や社会制度を蝕むシナリオがあると指摘。超知能出現よりも現実的な脅威の存在を警告している。",
-   "why": "AGI到来の時期論に加え、その前段階で起こりうる産業・雇用・制度的な急変への準備が求められる。長期キャリア計画に影響する。",
-   "tag": "AI",
-   "nk": "AGI シナリオ 危険性",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NV9LdVhKNTR5aHJtR3o5TWlnUGlPekdIcWFJSkdpWUwyeVFkcnA4NEZlOE1lNzJxeUFNNHJjTWhIQ2QtVjZ2X0NTdmE4ZFlsN28yRFkxZWRPbFMzN1ZEWjJ0M05lZw?oc=5"
-  },
-  {
-   "title": "AGI実現の鍵は、スペシャリスト複数モデルの統合",
-   "summary": "複数の専門分野特化型AIモデルを中央コーディネーターが統合する構図がAGI実現の道筋だとする論文。オーケストレーション型の設計が主流化する兆候。",
-   "why": "金融機関でのAI活用も同じ構図に進化する可能性。各部門の狭域AI運用の統合・最適化が次の経営課題になる。",
-   "tag": "AI",
-   "nk": "AGI オーケストレーション スペシャリスト",
-   "source": "Google News AGI economy",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOX01ITHhzcHE5dmpwMW5McGxWN0FQWkpBb29FT2lVTWFGQ2k2MDFwNDNZY1ZaQkRVRVg3WWFTSnA2VkE0akZYNm56X0hadVhJeW00Z1dkWkdHclREcUliX0piUndROWE4VUhMSVJpZ0g3dnZXa25vdDRHbUpOcllyMVJR?oc=5"
-  },
-  {
-   "title": "生成AIが偽サイト誘導、検索結果汚染が深刻化",
-   "summary": "生成AIが偽ショッピングサイトへのリンクを検索結果に混入させる事例が8月までに6千件超。ユーザーの信頼低下とセキュリティリスクが同時発生。",
-   "why": "金融機関でも同じ手法での詐欺リスク上昇。顧客教育やシステム防御の再検討が必要。内部AIツール導入でも同種の汚染対策が必須。",
-   "tag": "AI",
-   "nk": "生成AI 検索結果 詐欺",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRHM3MWpwYXRQWl9lOGxiZFZTY3prQUxzNjNEbjZFcDRTQ3J1RkxPWkUxVUY3TzgwczJIblZOR3BFMXJSdjgzVzVjQmRNbG11cjF4ZmtTV0pIVXo1cWN6NFo1MUNnU0FmdWtvdUczUUo1MVQ4ek9XSDdwZWxPUmNSeWdjLWZUT3A1bGN0R0d3?oc=5"
-  },
-  {
-   "title": "生成AIで2時間で偽取引所完成、カナダで8400万円被害",
-   "summary": "生成AIを使って偽の暗号資産取引所が2時間で構築され、架空残高8400万円の詐欺に利用された事例。生成AI活用の敷居低下が犯罪を加速。",
-   "why": "金融業界は詐欺リスクの最前線。技術悪用の最新事例を把握し、顧客対策・社内検査体制の強化が必須。",
-   "tag": "AI",
-   "nk": "生成AI 詐欺 偽取引所",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YazViSWpqamN1Z0UzODhpWDN6ZUE3TXgwcUlzU0ZhUmVIekVNeXNTZWdQMXVpUUlNSGx2WGFFeV9SVWxFNzFsa0hITFBsMjRORVZFQ1A2dVUzUS0tYzhFZ0JCejBJdzNaVkJUVEJjek9ScVlp?oc=5"
-  },
-  {
-   "title": "消費財購入者の21.3%が生成AI活用、キッズ用品で35.5%",
-   "summary": "調査では生成AIを購買意思決定に活用する消費者が増加中。カテゴリーによって採用率に大きな差。AIがBtoC領域に浸透する実態を示す。",
-   "why": "金融機関の顧客基盤も変わる。AIネイティブな消費者行動・投資判断への理解が、営業・商品設計の新常識になる。",
-   "tag": "AI",
-   "nk": "生成AI 消費者 購買行動",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQalhqWnNJdjJKZnNTdV81T2JJVnRCeHZzNUtiQWhnVFpna0pBLUlrNHNZVGZTNUljQndpV21IS3c3cUJHQUU2b3lOWEpRanhibm43d2lyRHRDLVdOLV9XallRNy0wajRpZ1E?oc=5"
-  },
-  {
-   "title": "OpenAI、数学の未解決問題の証明をモデルが生成",
-   "summary": "OpenAIのモデルがBSD予想の階数部分の証明を自動生成。AIが高度な数学的推論を実行する能力を実証。AGI論の具体的進展。",
-   "why": "認知能力の単純な比較では済まない段階へ。金融モデリング・リスク評価など、自社の知的作業がどこまで自動化可能かの再検討が必須。",
-   "tag": "AI",
-   "nk": "OpenAI 数学証明 推論能力",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZ21qTUxuTVdrYWVkVzRVR1F6ZUpRa3gyMlVlSHhZTDJnLWVwaDduSk1EbjdCbEJ5TkpOOUt4M0tVYk9qUXJQZGNMZTk0RXlvWllJRlNVbkRub0x5ZnZ4LU04VTNEZjdad2kwUmJDR1pfME92WVhEMjhHNkROZ1ctelkyVjB0cDU5SndaMS1B?oc=5"
-  },
-  {
-   "title": "FAA内部告発、AI導入で航空管制官が「混乱・不満」",
-   "summary": "米連邦航空局の管制官がAIシステム「SMART」の急速な導入は現場を混乱させていると指摘。安全航行への懸念。",
-   "why": "金融機関でもAI導入時の現場オペレーション軋轢は避けられない。変更管理・人材育成の失敗事例として学ぶべき。",
-   "tag": "AI",
-   "nk": "AI導入 現場 航空管制",
-   "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+   "title": "企業のAIガバナンス、41%しか正式枠組みなし",
+   "summary": "Gartnerの調査によると、AIガバナンスの正式な枠組みを持つ組織は41%にとどまる。ほぼ半数の企業がAI活用を進める際のリスク管理・規制対応の体制を整備していない状況が明らかに。",
+   "why": "金融機関として融資・投資審査する際、相手企業のAIガバナンス成熟度を重要な評価項目に組み込む根拠が強まる。自社の審査基準も急ぎ整備すべき",
+   "tag": "ガバナンス",
+   "nk": "AIガバナンス 枠組み リスク管理",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAySzViZTFUZ2VjRjVZcXMyc0lleEd5d1VQZ2VHOEcwVVFXYUtTY0ItWlhZVnV6czJlMldYZEV0aFgya1pvZmJGeDVkcXV5bS1RNW9nem9aamZRRkdxWUxDU0QyeC1sUQ?oc=5"
   }
  ],
- "beauty": [],
+ "items": [
+  {
+   "title": "Meta AIエージェント『Muse』、業務自動化の実行段階へ",
+   "summary": "MetaのAIエージェント『Muse』が話題。指示のみで情報収集・メール送信・外部サービス操作を実行。企業での活用方法が検討され始めている段階。",
+   "why": "AIエージェントの業務実装が実例レベルで進み、自社の案件審査で具体的な成功・失敗ケースを参考にできるようになった",
+   "tag": "AI",
+   "nk": "AIエージェント 業務自動化",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/"
+  },
+  {
+   "title": "Claude経由でBoxファイル直接操作、ガバナンス課題顕在化",
+   "summary": "AnthropicとBoxが提携を拡大。ClaudeからBoxのファイルを直接操作して業務完結が可能に。アクセス権限・ガバナンス管理の課題が出現。",
+   "why": "AIが社内システムに直結する時代が来た。金融機関では基幹システムとの統合検討時に、権限管理・監査ログの必須化が避けられない",
+   "tag": "AI",
+   "nk": "AI統合 アクセス権限 監査",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/"
+  },
+  {
+   "title": "開発者のAI時代キャリア選択、3パターンに分化",
+   "summary": "2026年末、開発者が進路と疲れについて発信。職を離れる人、役割を変える人、燃え尽きを訴える人の3パターンが顕在化。国内外で注目集める。",
+   "why": "AI導入による職種消滅と職種転換の実態が明らかになり、自分自身のキャリア戦略（10年以上第一線維持）の具体化が急務",
+   "tag": "AI",
+   "nk": "AI時代 開発者 キャリア",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html"
+  },
+  {
+   "title": "Anthropic新モデルClaudeで年末利用枠2倍に",
+   "summary": "Anthropicが『Claude Opus 5.6』『Sonnet 5.6』公開。API価格据え置きで性能向上、無料プランでもSonnet利用可。年末年始は有料プラン利用枠実質2倍化。",
+   "why": "主要AIプロバイダーの機能向上速度が加速。金融機関の内部検証・導入判断のサイクル短縮化が必須になる",
+   "tag": "AI",
+   "nk": "Claude モデル AI技術",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/"
+  },
+  {
+   "title": "Opus5.6で機械学習開発の常識が変わる",
+   "summary": "Ethan Mollick氏がOpus5.6の実装による変化をリポート。就寝中に完成した機械学習システムなど、開発効率の劇的な向上を報告。",
+   "why": "AIの自律実装能力が実用段階に入った。金融機関のAI活用案件が技術実装段階に移る時期が前倒しになる可能性",
+   "tag": "AI",
+   "nk": "AI開発 実装効率",
+   "source": "One Useful Thing（Ethan Mollick）",
+   "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+  },
+  {
+   "title": "三菱UFJが中小企業デジタル金融『BizMO』で消耗戦へ",
+   "summary": "三菱UFJ銀行が中小向けサービス『BizMO』開始。3メガバンクが同時期に中小獲得に力を入れる背景には、銀行ビジネス自体の変化がある。",
+   "why": "金融機関内の組織が自社の経営戦略変化を理解する必要がある。AI活用案件も、銀行ビジネスモデルの転換に合わせた優先順位付けが重要",
+   "tag": "AI",
+   "nk": "金融デジタル化 中小企業 銀行",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html"
+  },
+  {
+   "title": "企業のリスキリング計画、半数が具体化できていない",
+   "summary": "調査では、リスキリング投資の意欲は高いが、実際の計画策定済みは50%程度。企業のAI時代スキル転換が理想と実行のギャップに直面している。",
+   "why": "金融機関として自社従業員のエンプロイアビリティを高める具体策（リスキリング計画の実装）が競争力を左右する。同業他社の動きも加速",
+   "tag": "AI",
+   "nk": "リスキリング AI時代 人材育成",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFlwbHZJeW9yM0kzd3l4NDJ4VU15ejhfRDNXVDV0Y0NwNERydTdKUlJhVHZGU2c2ektWaVdKcXlVZWlhWVNxdlp1TVNYQlE1NUlSYzlxVVRrWm1jZUktX3B1ZWl0YlN5YmhNSVhZcGg4SEhUUWtLTjVhanY2UWdXbkdlWkpiQzM1Q3hveTZ6d19DRjFuUVRCNGItQjRDNGdJM0hKTA?oc=5"
+  },
+  {
+   "title": "ロンジェビティ経営、リスキリングと健康投資が勝機",
+   "summary": "長寿化を前提とした経営戦略で、リスキリングと健康管理への積極投資が企業の2つの勝機。10年超のキャリア継続を支える経営視点。",
+   "why": "自分自身のキャリア10年戦略と、所属企業の経営戦略の接続。長期雇用継続には組織からの学習投資が必須という経営判断が広がる",
+   "tag": "AI",
+   "nk": "ロンジェビティ リスキリング キャリア",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zV3VCYzRFOFNLeWRNMmZYbHFtU2ZOQWVTbkJJeThtbVFnaldQVE4yU1hETVVON2FPVXpZekQ4TTVhcEg2NVRtUWxXQ01ocDFqQUtnbFhQZkRsamNKQWlXa0JCdmRtZWc?oc=5"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "野菜から食べる習慣、実は栄養不足招く",
+   "summary": "医師・鎌田實氏が指摘。血糖値対策として野菜から食べる習慣が定着しているが、中高年は栄養不足に陥りやすい。食べる順序と栄養バランスの関係を整理し直す必要がある。",
+   "action": "タンパク質・良質な脂質を先に摂取するように食べ順を見直す。野菜のみ先食いではなく、全体のバランスを意識する。",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "0円",
+   "source": "Googleニュース 肌と生活習慣の研究",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yajZzMVhWd2pRUkJmRWZ0MkVqSlBsOGdyNTI1YkxHX29NaGE4cDRyc0pFZGdRdDJDMGlYVzNaa256MU9xbWRjN0hYamJuRDQ2MXNfYXR4MnlSdw?oc=5"
+  }
+ ],
  "ai": true,
- "date": "2026-12-21",
- "generated_at": "2026-12-21T04:22+09:00",
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T07:39+09:00",
  "stats": {
-  "candidates": 102,
-  "to_ai": 51,
+  "candidates": 103,
+  "to_ai": 58,
   "x_read": 0,
-  "tokens_in": 6563,
-  "tokens_out": 2246
+  "tokens_in": 7014,
+  "tokens_out": 2440
  }
 }
