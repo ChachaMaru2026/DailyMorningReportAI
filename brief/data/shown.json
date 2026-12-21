@@ -1,4 +1,22 @@
 {
+ "2026-12-22": [
+  "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+  "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
+  "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+  "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+  "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+  "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFlwbHZJeW9yM0kzd3l4NDJ4VU15ejhfRDNXVDV0Y0NwNERydTdKUlJhVHZGU2c2ektWaVdKcXlVZWlhWVNxdlp1TVNYQlE1NUlSYzlxVVRrWm1jZUktX3B1ZWl0YlN5YmhNSVhZcGg4SEhUUWtLTjVhanY2UWdXbkdlWkpiQzM1Q3hveTZ6d19DRjFuUVRCNGItQjRDNGdJM0hKTA?oc=5",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1zV3VCYzRFOFNLeWRNMmZYbHFtU2ZOQWVTbkJJeThtbVFnaldQVE4yU1hETVVON2FPVXpZekQ4TTVhcEg2NVRtUWxXQ01ocDFqQUtnbFhQZkRsamNKQWlXa0JCdmRtZWc?oc=5",
+  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAySzViZTFUZ2VjRjVZcXMyc0lleEd5d1VQZ2VHOEcwVVFXYUtTY0ItWlhZVnV6czJlMldYZEV0aFgya1pvZmJGeDVkcXV5bS1RNW9nem9aamZRRkdxWUxDU0QyeC1sUQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yajZzMVhWd2pRUkJmRWZ0MkVqSlBsOGdyNTI1YkxHX29NaGE4cDRyc0pFZGdRdDJDMGlYVzNaa256MU9xbWRjN0hYamJuRDQ2MXNfYXR4MnlSdw?oc=5",
+  "https://asia.nikkei.com/business/energy/japan-plans-rapid-renewable-buildup-to-power-ai-data-centers",
+  "https://asia.nikkei.com/business/automobiles/toyota-boosts-employee-stock-purchase-incentives-tenfold",
+  "https://asia.nikkei.com/opinion/japan-s-defense-billions-buy-less-than-you-might-think",
+  "https://asia.nikkei.com/spotlight/asean-money/vietnam-s-rise-and-food-heritage-fuel-surge-in-fine-dining",
+  "https://asia.nikkei.com/spotlight/electric-cars-in-china/byd-brings-shark-hybrid-pickup-to-china-to-rekindle-domestic-sales",
+  "https://asia.nikkei.com/politics/international-relations/us-congress-passes-sweeping-controls-on-chip-exports-to-china"
+ ],
  "2026-12-21": [
   "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdHRGZjh4M2RQQTN5a051dUNjLUlIMkNiaHRpUU9oeWxUUzJvYm1mUkt5Z0pYMEh4Szl4SXNONk80dVhBQ2k0QWlFX0xWUlJhLTE1ZjI2ekdYUW9PQV9zMzhSbmFpNGVVOXp0RzdMbFFtTGN2aWJzNTM0N1d6SUdJYkdQZUxyUGNZ?oc=5",
   "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42NV9LdVhKNTR5aHJtR3o5TWlnUGlPekdIcWFJSkdpWUwyeVFkcnA4NEZlOE1lNzJxeUFNNHJjTWhIQ2QtVjZ2X0NTdmE4ZFlsN28yRFkxZWRPbFMzN1ZEWjJ0M05lZw?oc=5",
@@ -94,29 +112,5 @@
   "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tMEJKdEpZZ2JXZlRKREtKaXVMN3lZM2xxbjA3LWt3ZHNSMWpLbkxhbEdMazNuc2Y2NHRDMUlVN1ZCN0FLZTJiV2RvUUhaOFN2cDk2dQ?oc=5",
   "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs",
   "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves"
- ],
- "2026-12-15": [
-  "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
-  "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-  "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2xMd1hialZMUjRTcWxWNzlWZU91S1VzME9LQkFnTTBsZUNFZ0did21IOW8tUHZ5bVpkb0JBMS1rdjZNZlRqMWdLSFFBaUhQTjZwajdaYl9TMGxUMUc0Y3hXblZFdE1QcDhRcTN0YjFhcHRnUldXMnotOE1oRGZCTmp2OFpNRXduN0kycW8xMklld25XNTdZV0RBRXpYT1hwVktrOU1iUWtNYkgxR1BRdUJrSkLSAbcBQVVfeXFMUGEteTJkVVhuQ3lMaUs2ZF9mdXNjWjUxc19JZzU3NU1RbmkxSVFXM3VRTjlXUUpTblRJd2RFZ0FvUndMZDV5QWlydTFSellBNzVYLW9WWlJ1aXk2VlppU2JIZVZmMTRaUm5KRTRzQXNRZ2w2ZV9oU1c5b0F6RzAwQUFlbjZKaXp1YS1yT3VFVHJ3TmdHZ3FIb195LXA0WGY2UHZLMVdWYUtFeUVPcS1jazRmdXNHWUlr?oc=5",
-  "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GN0pTZWlWNTVZZVVQMWswNnpfUHdHZlR6YVJxcnVteDlvcTBWdHVzUkhmUTd3STNjZkpKakIzRXAwc0FLajIzNkV1VElpMEtkTC04cVk4U0UxUG8?oc=5",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TRkNMSTlrUXhzdU5jMllBUnE3eFlfOWpPQzdJZDRlQ1lZNjdIV1VoZ3pqTnJmazktUHFzVVYwNExka2Z6Z21EQ0F6OERYaUtTWFJhNnJVY2FodElKVGlVdFp0NTRmaVVz?oc=5",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TUlB3aEkxX1lfUEx6OHh2V3BpMzYzU3dPVDAwZy0tR1dHVzlJdV9qQlYzdXpyTzk3OGozYU1OV01RSktrN2JNSDF2MEZGTFdWeExtdHZacEcwTE5ONk9xNjk5R0VCSk9vWjdndzBuVUVXcDlxNkctSVpPQktFdXM?oc=5",
-  "https://news.google.com/rss/articles/CBMibEFVX3lxTE9maDVKZ1dLUTQyeDEtNzItUVhVWndLX3hqbHFMMzZpZlhrS05iQWdyRWZBbV9IRU0tVzFSNkx0azlWTkREYVdjOFpzcVdJYnh1Z3JLUy0taTh6SE5oR3VCMnhTLWJ1aml6NFNKTw?oc=5",
-  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWXdmQ3FNVS13NllYS3JRTU9lMFZkcE96T1d4VkFuYXMyVEo2bkZKYVpVZVV2dTR6MC14cnE5RDVHci1teVVlSm5Uby1pWUtiZno1SmJxVGxVVzB3RkdlbXpfYWxIRFJsSHRUbUZfUWVEc004NWpmVm5fdmZZSERPQTc2anUzNmNBTUVV?oc=5",
-  "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNV9SeWRNR05Kd3NJRTl3ZkFlZlBZUHRPMHZqS1ZaUmcycjgyZHV0RUQxTEZ5SjMwcGtJbkx4d3RrX2hBR1l4NVpXUzdTTDhHNFRfUDVDN2xCUUV6V3ZxMUtwWDZYeFRIa1ExNDVBaGkyUVREQ0Z4LVF2OWJyNFJsWk1RZ1JkWWFhZmh0Z2tXU1p6dE9hTHc4UVA1SFUxTkM5SG9MeGZHTlpZVGI4SkhERXNfNzFBaHpydFkwOVBaeGNjcmEtOHhJdVZaNHJPQQ?oc=5",
-  "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ1VsaEhoZGluT2txdHVZU1lKR3N1VU1pMlVJaHlENF9uZ21rT1lXZHJJZmhHbU1nVl9ZRnJUSTFoYnp2QlpZNXI3QkVCVHpwd0JNTzAyRHJGVHF0MnE2U2VoOEJSY1hrUHhFV2FoOTBJUE8yUGtfblhxY2R6cGV1QmdUUG9talNWMGNCQ09aYmY?oc=5",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTFByLXpHLW9NT0hTUGxOZVBEb3dxV1JSMExFZ09DWXJ1NTBtR0x0UnJQNzRTUXI3dlNhOFlLVENpZWNkX0FoNkY5M1lkUDNKYTBBMFFDWVFwX0pDaW9YN0RVTjJNWndlSzlmczV3NXNaUHVpb3Zs?oc=5",
-  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdXJsa0xxMjRoY0xISE5JaHhtQjZ4ZHdhZHB0U1ZmZTJuQXRIcG03UFlyOWg4MEV1QWpPbC1fZFhncXAxbmw0TFpSZE9CS09LZEtOd3k3NmpvNjdoYVltRTFPa2VaM2dkUFBtcWxyQ2VNbnBvU3p4Nkw1MFhHTVdNMURDcXJzMEgwMDJ6Q1dXYUYycVdiNGg3Y2tmT3JNWGtNVl95ak5DcW04b3U5QnhBUk5GWFpLYzZk?oc=5",
-  "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzV2R1WVdwbGc3MWdXWU0tMmNPN1NCaDhQc09ndzZEMC1UcjQwRlFaVW1LbjQ5Y0V3a2U2REFBYnBoZHdqanBRckxGVTdBZDlTck1faG82R3ZWY1Myc29tNHpwSWJJVzdzYTNEcnVYRGdEVEtra0JQbGx2eVc?oc=5",
-  "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1jbTJMakZUa0pIWEJSYUhFUzZWSWhnRXBCd0h0a2ZnOGgwY3lkUmdaSm1IS0VkNjF1bUVDZVc3VzdqSGlGblU2d0F5V0NTZ0U2Wkx2S050MEJvOW8xa0daTF9GUQ?oc=5",
-  "https://asia.nikkei.com/business/travel-leisure/new-york-luxury-hotel-the-carlyle-to-make-overseas-debut-in-tokyo-and-dubai",
-  "https://asia.nikkei.com/opinion/why-higher-rates-are-not-luring-japanese-money-home",
-  "https://asia.nikkei.com/politics/japan-s-defense-minister-admits-issues-in-handling-of-officer-s-death",
-  "https://asia.nikkei.com/business/technology/singapore-s-bridge-data-centres-enters-japan-amid-us-chip-curbs",
-  "https://asia.nikkei.com/business/automobiles/thailand-offers-2-300-incentive-to-revive-pickup-truck-sales",
-  "https://asia.nikkei.com/economy/trade-war/trump-tariffs/500bn-us-trade-deal-to-meet-india-s-needs-not-burden-it-minister"
  ]
 }
