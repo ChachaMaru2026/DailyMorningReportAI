@@ -1,4 +1,21 @@
 {
+ "2026-12-23": [
+  "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+  "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+  "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+  "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84TUwyV29GWWJKNkR1Y1ZfR2VtZ0t0UnNFSTVlVFZEQ1FmM2hpUjlDQjFnY0pJRFk4T0Jsdkcxak1xaFVEcTVjRjJn?oc=5",
+  "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vN09kTTcxdW12N05sYV93d29IamJsVTNublFvQXVJalFFMnN3elV2YjJKemNwZ3FXakJJU21xLWUyemxUMm9MZ08xaVpTVnVxamJ6aGgwSWRBRmxlcGc?oc=5",
+  "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGV3M0FVR1plVjhKR0xKUjJ1UGcwVXdOZmdaTkNCclNRbjRDYzEzaGxOMUl2MEhGeXFqOGlEY09TaV9VOGdkMWRLYlNVMGxhTWVvbGZaV3VsXzk5RGdWSlh6S2g3OUx4QnVsSjJ4WEZ2NGJMemZhck5kZUQxVkR2SNIBfEFVX3lxTE1kaTA4VUtrVm1wUVFGOGtZRWcyUk1XNVZCQ3FiOHRuX0NLMXVoN25aR3ZuRWZEYmZNbnZteGJ3YzBDZ3ZTVG9laUxrelVGcTNmUExBd2txREZsMHJ2aFpTX3hHYkpVNGk3TTRTYnV3YkstYVUzTEZmX25nUE0?oc=5",
+  "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm1hR0tpV1JDMWdqa19NRU5Sa1Rma0tFUEZsWVRTS29lRDhCTEw1bFBIbFZRWUl3enQxeVNueXpScGdIZllScmQydWVYYVNiM3ZqSHhqN2EyVWU4WTd3TjdYV0MtamRtekg4ZW1kXzNnUlZ0WkJhendYNnBCLUdDeUphTHV4SERYZlFncVY4Ul8yZw?oc=5",
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUtfVUJ0TEVLQmhpcnJYWmpyTjhvekktYWpudnBISnd3alNlcjQ0U1djVjJfdkg2Ri1IV3FWOG92aWl3UlFCVmdmSmZLNXJ5c1c0NHh3VGRrUUw1WDhzQkZDUEUtYzVUVGpGLUJ1Mk1SZlNLSTJTalJ3NEVNYXdHNnVPN0lXaXVi?oc=5",
+  "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+  "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSXJjM0xJSjd1ejZUVi1UbndtY1o4QUo2c2NJTzN4enZUYTlrbVVialdFSTd0N1QtZG9ob2E0bmpZVVczYnByOEY3dm94RGZER3c5LXFFZkk3b3NpUTRJdUx6bGE0UjNVbmY3dzdRNmNjV0N5VTI5STJGU1Ntclk?oc=5",
+  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NTU9GeHdMQVIwZFNfUUZMMDdNbGVOTk1kY005RjVjMHhELWhKeGFOUXdoOUVsZzBaVmJia29ldTdQNEdBSG94SFVmSzRmaDg0SzR6UjBDMmc5ZjZ3Ukw3N3lrUEJVU0k?oc=5",
+  "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tanJLZXJETnNCajB2ZVUwV1dkc0czWVphNWJrdU9aODhRYi1yZE14ZEZHbWw3VVY4S3JveGZmSGtQTUJhakE5S0Q3RnY5cWFMNW0zMFo4R0E1VDFUcXh4UDYwQzFoaVZmZ095eEg4clBncUNaU1pZ?oc=5",
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5",
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+ ],
  "2026-12-22": [
   "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
   "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
@@ -94,23 +111,5 @@
   "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT2Z4ZG15RWNBV29xU3FKazVaWURzYmdRTGhxQnhTT1BURlRVR2c1Mndnampkcjc5b2FXMlVYbjVLa2xLZVgzempLT0xlcnBvY3lBc2xQMzFoZmg2V3pkUHozTC1CSlQ0aml6QkNtTTlRVm9IbWszUGUzNXRfZmJRTFlpQlQ5N1RtT3lCV0xR?oc=5",
   "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1SWjZxSUNkNjZmZl9MbDVPUXZPdmJhQVBxYmd4UXQwU05EYXVfMm5ic01FUHFNNGZUUnJyMXZVYlJrQQ?oc=5",
   "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9HRUt4TlRhRUR4RzFVUG5paGd1Tjc2X2VLS1pzUDVMZnp3MGh0QTlZbzI3bG9acVdNYVBjSEQ0UHFQR1cwSEhPUlk3OHhCVkxITXFpaHdrNA?oc=5"
- ],
- "2026-12-16": [
-  "https://news.google.com/rss/articles/CBMiakFVX3lxTE1HUmxodFhDa3EtOUllR0xPV3N5NkxMVzRORU1TbVBKZ0FCWl9nVEdrYXd0MEItc1JmTlVIYzhETVVvVTB3NlQ5S01DbllwN2Z1aUl6ZnB3NVhqWWJRaHlRMFZxY09lS2V2Q3c?oc=5",
-  "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-  "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
-  "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcjVrRkllSVpLa3I0ZUlRWkhDa3FhT3o3VUphckt4aFlIVF9nS080MGV1WjRfWW9ObjY5Z1gyUmgwbDNPWUdXSmJiZWo1TGEwODRzZFlIc3ZBVG5rMTBSS2RsUEs0M3kwelNCT1Qyb005V01MZENCT1FBWFFNRUZidXQ2YXZFWHU2?oc=5",
-  "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
-  "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSzdVaVR0d2RQeUdwV2NfSU1fTVdiQTdERmZ0bEd4WkNhb2dzaHNDcnlLNm5STDR2WGM4ZWRIaHIyV2JMTHlQY0xkb0pLOU9oT2M4MjJ6TF9HekdoQ0hieUl3?oc=5",
-  "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sQ3VxblVBSXRwYUNINXpmaDluT1hicUtweDZGaS1QQ1Itb0tFSE9ONDVxSDk4bHBWU3AzVXdMZmxlYVRzS0xkZm9zNkFNX2sxWENUVERCRktKcHkyZkgzVmJzbW16V1h0?oc=5",
-  "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-  "https://news.google.com/rss/articles/CBMidEFVX3lxTE54dURXNVcyRWhRUUdJQmpqbEtJSXJadEI4LXo0WGJTVDE4dWJ3UERKb2xfWVdQaVdwNnFjel9YS1U4LTRwdThNVkhaVEd2ZkJyQk1idlFESFNmd2VwcFN5REIxVjIyNzBkWmJrSVlWS1lvS1pU?oc=5",
-  "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12SUZQN3A2ZjFFWUxJNXpxZGNfZmV6UG52dTZYLVRWY2pYTVh3bzJvV2o4azVTREdrTzNTbDNEN05KWm1SU3NiTXRLcVZjbW10bmE5cFI4bWtyUQ?oc=5",
-  "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53TWxHN0pSRUl3U3FFcEZUa2wwX2t6S21kSjN4MEJrTHE2WkFxZU5vOHdnQ3A4dDJFT2htWDd6Mzk4ZWJVVkptN3AzNXRvTGc?oc=5",
-  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSm5Cb2VFX0gtOThpT1puMjlsRnRra1o5MGk2YV9rYzNCb280NnBaUU5qQk9tQnFkOU1feFlDWkpISUZGRndQbWFNa2lXdFdlVW9pTmJBNHJ0cDBPVHl1cUNmOVAxTlBWSENyYW43UGNHVlRaWEJqam8tYl9aTXc?oc=5",
-  "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tMEJKdEpZZ2JXZlRKREtKaXVMN3lZM2xxbjA3LWt3ZHNSMWpLbkxhbEdMazNuc2Y2NHRDMUlVN1ZCN0FLZTJiV2RvUUhaOFN2cDk2dQ?oc=5",
-  "https://asia.nikkei.com/business/business-trends/ai-raises-hiring-bar-as-philippine-bpo-industry-shifts-toward-skilled-jobs",
-  "https://asia.nikkei.com/spotlight/cybersecurity/australia-cyberattacks-cause-major-data-leaks-empty-store-shelves"
  ]
 }
