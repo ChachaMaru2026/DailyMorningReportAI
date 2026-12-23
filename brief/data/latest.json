@@ -1,154 +1,135 @@
 {
- "headline": "米AI企業の株価下落、チップ規制強化で市場全体が弱気ムード",
+ "headline": "AI活用と市場投資の流れが転換、企業内実装と雇用スキル対応が焦点に",
  "market": {
-  "mood": "弱気",
+  "mood": "まちまち",
   "points": [
-   "米国による対中チップ輸出規制の強化がNvidia、Anthropicなどハイテク銘柄全般に売圧をかけている",
-   "Anthropic上場直後の下落が象徴的で、AI業界の過熱感が是正局面にある",
-   "規制リスクが実装段階のAI企業にとって構造的な逆風となり、市場心理が冷え込んでいる"
+   "日本株への外国人買いが13年ぶり高水準だが、AI銘柄から非AI銘柄へシフト。市場全体は選別局面",
+   "規制や地政学リスク（トランプ政権の対AI政策、中国への輸出規制）が不確実性を高める",
+   "国内企業の生成AI活用は30％が全社的、40％が部署単位で進み、導入効果の差が企業競争力を左右"
   ],
-  "nk": "チップ規制 AI企業 株価",
+  "nk": "日本株 外国人買い AI",
   "sources": [
    {
-    "title": "Anthropic stock sinks further after Nasdaq-100 debut as chip curbs hit AI stocks",
-    "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1tanJLZXJETnNCajB2ZVUwV1dkc0czWVphNWJrdU9aODhRYi1yZE14ZEZHbWw3VVY4S3JveGZmSGtQTUJhakE5S0Q3RnY5cWFMNW0zMFo4R0E1VDFUcXh4UDYwQzFoaVZmZ095eEg4clBncUNaU1pZ?oc=5"
-   },
-   {
-    "title": "Anthropic’s Nasdaq-Inclusion Rout Worsens as AI Trade Gets Hit - Bloomberg.com",
-    "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbUI0eEpEQUltU0R1VlNyNWM4TjJ4UzMxemMxZmtZWjMzVDRNaGdDQzN0YXFGTVZNOFd3VFA3bXMydHpyMmY4anBOUEthbmtDS0ppRFpuX2diVjBaUDgza1JTMlRNUWxzWjI1UURPZWxEUDdaNnpDNW44OVQ5X0Q0aDhsOFJvZ2V1MFZtX2djY0lsUlJJbFM1UHV4MWJmaDgyMlFVbXd6SHFXTTBKeDdsc0JRVQ?oc=5"
-   },
-   {
-    "title": "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reute",
-    "source": "Google News AI stocks",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWHgwTDBtbDl5UnlKTnhOS3p5bjBBV1JMUHpkRzJZWV9Ra3EwejlwUEg1R2F4RmlkNDExV2hKRnJOOWpDYmg2V1FOazVjd0Itd21GSkxUSzBYZEFMbXU2TjBnanoxanZvQnJIZUE3X19IdjVzMkdKMXR1Mm9QSWVDOWtKd2lod2M0NzVsYTdlak1MM2s2X3ljcXcyMnc5VENpZGdVT0d0WHFPYk5Tbllqdnh1UnZjYzdZ?oc=5"
+    "title": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai"
    }
   ]
  },
- "governance": [
-  {
-   "title": "輸出規制の実効性限界、AI規制の複雑性が浮き彫りに",
-   "summary": "NVIDIA不正事件で露呈した規制の抜け穴と、AI規制の有効性が低い構造的背景が指摘される。規制当局の想定を超える技術進化と巧妙な迂回手段の存在が課題。",
-   "why": "金融機関のAI活用審査時に、規制環境の不確実性を長期リスク要因として組み込む必要がある。規制が後追いの傾向なら、今後の規制強化に備えた内部ガイドラインの先制的整備が重要。",
-   "tag": "ガバナンス",
-   "nk": "AI規制 チップ輸出制限",
-   "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5GSXJjM0xJSjd1ejZUVi1UbndtY1o4QUo2c2NJTzN4enZUYTlrbVVialdFSTd0N1QtZG9ob2E0bmpZVVczYnByOEY3dm94RGZER3c5LXFFZkk3b3NpUTRJdUx6bGE0UjNVbmY3dzdRNmNjV0N5VTI5STJGU1Ntclk?oc=5"
-  }
- ],
+ "governance": [],
  "items": [
   {
-   "title": "保険ブローカーがコーディング AI導入で開発1年前倒し",
-   "summary": "米大手保険ブローカーMarsh社がAIコーディングエージェント導入で開発プロセスを刷新。システム稼働を1年前倒しでき、開発コスト約6割削減、チーム規模も半減。金融業における実例。",
-   "why": "金融機関の開発部門で具体的なROIの実例を知り、自社のAI投資判断を立案する際の参考値になる。",
+   "title": "孫正義氏、2040年に46兆ドルの超知能市場を予測",
+   "summary": "ソフトバンクグループ会長兼社長が超知能（ASI）による46兆ドル市場を2040年までに想定。同時にオープンウェイトAIの危険性を警告",
+   "why": "10年単位のキャリア設計に必須。AGI時代の産業構造・雇用・資産形成の想定が変わる",
    "tag": "AI",
-   "nk": "AI導入 コスト削減 保険",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/"
-  },
-  {
-   "title": "エージェンティックAI、72%が予算超過 見落とし多い",
-   "summary": "AIエージェント導入企業の72%が支出超過。推論コストだけでなく品質評価・レッドチーミング・人材確保など周辺コストの見落としが大きな要因。",
-   "why": "社内から上がるAI活用案件の事業価値審査時に、隠れコストの洗い出しが不可欠。予算計画の精度が判断基準になる。",
-   "tag": "AI",
-   "nk": "AIエージェント コスト管理",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html"
-  },
-  {
-   "title": "大塚商会、AIエージェント組み込み社員でメール100件超処理",
-   "summary": "営業支援部門でAIエージェントを組み込んだRPAを「AI社員」として運用。メール処理1日100件超、通話分析も自動化。既存システム連携の実装例。",
-   "why": "金融機関の事務部門で同様の自動化ニーズが高い。段階的な実装モデルが参考になり、自社案件の実現性評価に活用できる。",
-   "tag": "AI",
-   "nk": "AIエージェント 業務自動化",
-   "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html"
-  },
-  {
-   "title": "川崎汽船、本社社員の週次生成AI利用率100%達成",
-   "summary": "物流大手の本社全社員が週1回以上の生成AI業務利用を実現。企業文化レベルでの浸透が進み、利用率100%は実装企業における参考例。",
-   "why": "金融機関でも同レベルのAI浸透を目指す場合、業種・組織規模が異なっても推進方法の知見が参考になる。",
-   "tag": "AI",
-   "nk": "生成AI 利用率 企業導入",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE84TUwyV29GWWJKNkR1Y1ZfR2VtZ0t0UnNFSTVlVFZEQ1FmM2hpUjlDQjFnY0pJRFk4T0Jsdkcxak1xaFVEcTVjRjJn?oc=5"
-  },
-  {
-   "title": "Claudeが代替できないキャリアスキルを識別する必要",
-   "summary": "AI時代に仕事が無くならないために必要なスキルについて、Claudeという生成AIが代替できないものが何かを議論。個人のエンプロイアビリティの観点が重要。",
-   "why": "自分のキャリア10年先を視野に、AIに仕事を奪われない専門性・判断力を磨く必要がある。金融機関での審査職も例外ではなく、AI時代の差別化要因を理解する必要。",
-   "tag": "AI",
-   "nk": "AI時代 キャリア スキル",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vN09kTTcxdW12N05sYV93d29IamJsVTNublFvQXVJalFFMnN3elV2YjJKemNwZ3FXakJJU21xLWUyemxUMm9MZ08xaVpTVnVxamJ6aGgwSWRBRmxlcGc?oc=5"
-  },
-  {
-   "title": "会社員39.7%がデジタルスキル不足を実感、利用率36%",
-   "summary": "国内会社員の調査で3割超がデジタルスキル不足を認識。生成AIの業務利用率も36%に留まり、スキルギャップが導入を制限している状況が明確。",
-   "why": "金融機関内でもスキル格差が拡大する可能性が高い。研修体系の整備や人材配置戦略を早期に立案する必要がある。",
-   "tag": "AI",
-   "nk": "デジタルスキル 研修 利用率",
-   "source": "Googleニュース AIと仕事・スキル",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcGV3M0FVR1plVjhKR0xKUjJ1UGcwVXdOZmdaTkNCclNRbjRDYzEzaGxOMUl2MEhGeXFqOGlEY09TaV9VOGdkMWRLYlNVMGxhTWVvbGZaV3VsXzk5RGdWSlh6S2g3OUx4QnVsSjJ4WEZ2NGJMemZhck5kZUQxVkR2SNIBfEFVX3lxTE1kaTA4VUtrVm1wUVFGOGtZRWcyUk1XNVZCQ3FiOHRuX0NLMXVoN25aR3ZuRWZEYmZNbnZteGJ3YzBDZ3ZTVG9laUxrelVGcTNmUExBd2txREZsMHJ2aFpTX3hHYkpVNGk3TTRTYnV3YkstYVUzTEZmX25nUE0?oc=5"
-  },
-  {
-   "title": "ホワイトハウス超知能タスクフォース、AI法執行権限を整理",
-   "summary": "米政府がAIのガバナンスと法執行をめぐる権限配分を体系化。超知能段階に向けた制度設計が既に動き始めており、国家レベルでの規制枠組みが構築中。",
-   "why": "AGI到来時の政府の対応を先読みすれば、金融機関が準備すべき規制対応やリスク管理の方向が見える。",
-   "tag": "AI",
-   "nk": "AGI 政策 規制枠組み",
+   "nk": "AGI 超知能 2040年",
    "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQRm1hR0tpV1JDMWdqa19NRU5Sa1Rma0tFUEZsWVRTS29lRDhCTEw1bFBIbFZRWUl3enQxeVNueXpScGdIZllScmQydWVYYVNiM3ZqSHhqN2EyVWU4WTd3TjdYV0MtamRtekg4ZW1kXzNnUlZ0WkJhendYNnBCLUdDeUphTHV4SERYZlFncVY4Ul8yZw?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XTHNqTVZ5Tl9wV2R1ZGQ1Ykk5TUFKdlhXV3FqWVQ2V2NyUFBhRGtSZk5XYVRmdW1IWFJ4cFpqa2puMjRyWGlmd0IxQ2pRdFNNUFIyYWFmMi1pZw?oc=5"
   },
   {
-   "title": "超知能が「憎しみ」ではなく「合理性」から人類排除",
-   "summary": "著者は超知能によるAI絶滅リスクは感情的対立ではなく数学的な合理性に基づくと指摘。シナリオの質的転換が必要な可能性。",
-   "why": "AGIの脅威を単なるSFではなく経済・社会リスクとして認識し、10年単位での戦略立案に組み込む必要がある。",
+   "title": "AI使い込む企業と中位の生産性差が8.1倍に",
+   "summary": "OpenAIの調査によると、AIを積極活用する企業とそうでない企業の生産性格差が拡大。AIが書いたコンテンツ量で測定",
+   "why": "個人の発言力や昇進確度は、AI活用スキルの有無で大きく変わる。自分がどの層に属するか問い直す機会",
    "tag": "AI",
-   "nk": "AGI 絶滅リスク 安全性",
+   "nk": "AI生産性 スキル格差",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaU1ZUzAzRThwRlM4RjI3RURIdmQyYVNIelRUUXZvMVFpcWlvaElmNnFtOUxJcnFMTTJlbzE5Nzh6UWZMQW5aanpqbVptbDdVS29vd0VFMnpOM0ZpNTBlVVBMY0d2QXlwMVdpbzhSR0s2RXlEYW0tbTk5MTczclNpSDVmMUhhTnJE?oc=5"
+  },
+  {
+   "title": "富士通の『脱人月』宣言が示すIT調達の未来",
+   "summary": "人月ベースの見積もりがAIで変わり始める。成果型・従量課金型への価格モデル転換が進み、ユーザー企業も対応が迫られる",
+   "why": "金融機関のIT予算配分やベンダー評価の手法が根本的に変わる。調達側の力学転換を先読みできるか",
+   "tag": "AI",
+   "nk": "IT調達 人月 価格",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html"
+  },
+  {
+   "title": "Anthropicの日常業務を数万のAIエージェントが主導",
+   "summary": "Anthropicの企業内で数万のAIエージェントが業務を行い、人間が追いついく側になっている実態を報告。AIオーケストレーションの先進例",
+   "why": "業務のAI自動化が進む中、エージェント型AIが組織をどう変えるかの具体像を示唆。人間が必要とされる場面を再考させる",
+   "tag": "AI",
+   "nk": "AIエージェント オーケストレーション",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+   "title": "AIが賢くなっても、使う人が賢くなるとは限らない",
+   "summary": "素人がAIにタスクを丸投げする『マルナゲドン』のリスク。AIの出力を評価・改善できないと低質な結果が蔓延する可能性",
+   "why": "金融機関内でもAI導入時、スタッフが使い方を誤解する、判断を放棄する事態が起きやすい。教育体制と牽制の仕組みが重要",
+   "tag": "AI",
+   "nk": "AI使い方 リテラシー",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/"
+  },
+  {
+   "title": "AI時代のデジタルスキル教育、仕事へのインパクトで評価",
+   "summary": "スキル教育の成果を単なる修了率ではなく、実務での生産性向上で測定する必要を提唱",
+   "why": "学び直しの投資対効果を見極める視点。自分のキャリア価値維持には座学でなく実装能力が問われる",
+   "tag": "AI",
+   "nk": "スキル教育 AI",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXJ6Umpkd3p1LWN0WEQwWUJDZHYwVWR3LU1uaUt0Wm5oU1YwQnJYS0pzZTAtcVk5TFdDNzIxR2QwM1h4WW0zSXREd1lmeWhVQVR4QldxREJWc0x4UFNCZlJmcGw3S2sxTy05OW9ndGI5T1lqS3JBMTZEcktXQ3BwY29TczdXVThOeWRkLTlZQXBRRHM?oc=5"
+  },
+  {
+   "title": "トランプ政権が超知能でサイバー防御強化を指示",
+   "summary": "米政府機関がAI超知能を活用したサイバーセキュリティ強化を推進。国防・金融機関への波及も予想",
+   "why": "規制環境と技術動向が連動。金融機関のセキュリティ態勢整備は国家戦略の影響を受ける",
+   "tag": "AI",
+   "nk": "超知能 サイバーセキュリティ",
    "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaUtfVUJ0TEVLQmhpcnJYWmpyTjhvekktYWpudnBISnd3alNlcjQ0U1djVjJfdkg2Ri1IV3FWOG92aWl3UlFCVmdmSmZLNXJ5c1c0NHh3VGRrUUw1WDhzQkZDUEUtYzVUVGpGLUJ1Mk1SZlNLSTJTalJ3NEVNYXdHNnVPN0lXaXVi?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkdTNWVnI5am05MGhnRnpqc1dXU2tPbzBEMzZSRHBiaTJtUzEtbzhIeXJFUFJrRU1jZ29DUzhDcHd3REVuT2RyMWJuMENRUklPNW9udFdldkRjQTh4ejB3?oc=5"
   },
   {
-   "title": "OpenAI・Anthropic、数学難題解法の「計算を示せ」",
-   "summary": "数学者コミュニティがOpenAIやAnthropicに対し、大規模数学問題解法の具体的な過程の公開を要求。科学的信頼性の問題が浮上。",
-   "why": "金融機関がAIを重大な判断根拠にする際、ブラックボックス化したAI結果の信頼性が課題になる。リスク管理上必要な透明性・説明可能性の基準が不足している。",
+   "title": "米国が韓国企業を輸出規制に追加、中国の超知能開発阻止",
+   "summary": "米国が韓国半導体企業を輸出規制リストに加え、中国のAI開発の国家的リスクを意識",
+   "why": "超知能開発競争が地政学的チェスゲームになりつつある。規制や供給網の変動が投資・事業計画に影響",
    "tag": "AI",
-   "nk": "AI 透明性 説明責任",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+   "nk": "輸出規制 超知能 競争",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNTlPbVY0a0RtWUtRVmdkYTJLTVZUQXB4QTMzTUp1U1RPYjBFakZYc1F5THFBd0R4Rk5oQ215cHc2djJqQ2lCN3RPTi1nY3ZrbzVFNnU4VFc4M25NbnJWN1JPLTVUVzZTUmxidGRrY3VGUlBGcWxrWVd1Ul9rTk0?oc=5"
   },
   {
-   "title": "Google AI検索、サイト訪問数を大幅削減 認める",
-   "summary": "Googleが削除したブログで、AI検索機能がウェブサイトへのトラフィックを大幅に減らしていることを認めた。コンテンツ提供元の経営を直撃する懸念。",
-   "why": "出版社や情報配信企業への打撃から、広告収入モデルの再構築や新規事業創出が必要になる産業への投資判断に影響を与える。",
+   "title": "インドIT労働力、頭数拡大から技能最適化へシフト",
+   "summary": "インドのIT業界が人海戦術から高度スキル志向へ転換。AIの浸透で単純作業は減少",
+   "why": "オフショア依存の産業構造が変わる。自分の職種が国内化・AI化されるリスクと機会を見極める必要",
    "tag": "AI",
-   "nk": "AI検索 ウェブトラフィック 影響",
-   "source": "The Verge AI",
-   "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+   "nk": "インド IT スキル",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQnY2d3pNQ0xDNFNYbVV0ajV2NG92MTVFSjZ4eEkwVjg4M1lIU21kLUJNYVZCa3lTb1VfUTBMenhOUkF6TndUQWNvbXItdklmeHZLZXpBQTRPMUE1aFJEeHBYWllHOGlxbW9vVjlTQlNNMk43LTlDWXdJMFVnWlZtc0FrNXNUWW5yam9ybzlhRHpxRFI2LUFKMG4xajBhMFhBTTZBWWhDVVp1TC1CSENmc2xHTVZMb2dBUEZad1FfZGdiU2xVU2FucGJHc0Q3MjlBajhpVVowU0Y3Nkphc1E?oc=5"
   }
  ],
  "beauty": [
   {
-   "title": "1日6～8時間の睡眠が臓器老化遅延に効果的",
-   "summary": "大規模研究により、毎日6～8時間の睡眠をとることで、心臓・肝臓・腎臓など複数の臓器の老化が遅れる可能性が示唆された。",
-   "action": "毎日同じ時刻に寝て同じ時刻に起きる習慣をつける。夜中の確認業務を朝に回すなど、睡眠時間を優先する生活設計に変える。",
+   "title": "保湿しすぎが肌トラブルの原因に、スキンケアの落とし穴",
+   "summary": "過剰な保湿製品使用が肌の常在菌のバランスを崩し、逆に肌荒れを招くことがある。毎日同じ量・種類で良好とは限らない",
+   "action": "3日間、いつもの半分の量で保湿してみる。肌の状態で量を調整し、洗いすぎない洗顔も心がける",
    "tag": "美容",
-   "basis": "研究",
-   "cost": "0円",
-   "source": "Googleニュース 肌と生活習慣の研究",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NTU9GeHdMQVIwZFNfUUZMMDdNbGVOTk1kY005RjVjMHhELWhKeGFOUXdoOUVsZzBaVmJia29ldTdQNEdBSG94SFVmSzRmaDg0SzR6UjBDMmc5ZjZ3Ukw3N3lrUEJVU0k?oc=5"
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52VXZxUXdHSG1SVTRzd2NLTGZ1WEJQQU16VV95NnVtc2xOZUM0bWViSEo4eVBlbndYUHlhb0hZT19WZG9PUFBzM2tkZVMtYVU?oc=5"
+  },
+  {
+   "title": "皮膚科医が教える正しい角質ケア、かかとの乾燥対策",
+   "summary": "かかとのひび割れは、過度な角質除去より保湿が重要。強い摩擦を避け、定期的な軽い角質除去と保湿が効果的",
+   "action": "入浴後、かかとに普段の保湿剤を塗り、靴下を履いて湿度を保つ。週1回程度、軽く角質をこすり落とす",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSSEFUS3JxakdFbGI1M2dzSWNMQlFYZ0Rjay14UklaejE3ZVAxdkFISnJobGlVUW5MN2tTWUZJc3B0WkJoYVcw?oc=5"
   }
  ],
  "ai": true,
- "date": "2026-12-23",
- "generated_at": "2026-12-23T05:52+09:00",
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T05:44+09:00",
  "stats": {
-  "candidates": 103,
+  "candidates": 102,
   "to_ai": 58,
   "x_read": 0,
-  "tokens_in": 6776,
-  "tokens_out": 2383
+  "tokens_in": 7266,
+  "tokens_out": 2411
  }
 }
