@@ -1,0 +1,135 @@
+{
+ "headline": "AI活用と市場投資の流れが転換、企業内実装と雇用スキル対応が焦点に",
+ "market": {
+  "mood": "まちまち",
+  "points": [
+   "日本株への外国人買いが13年ぶり高水準だが、AI銘柄から非AI銘柄へシフト。市場全体は選別局面",
+   "規制や地政学リスク（トランプ政権の対AI政策、中国への輸出規制）が不確実性を高める",
+   "国内企業の生成AI活用は30％が全社的、40％が部署単位で進み、導入効果の差が企業競争力を左右"
+  ],
+  "nk": "日本株 外国人買い AI",
+  "sources": [
+   {
+    "title": "Foreign buying of Japan stocks hits 13-year high as focus shifts from AI",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/markets/equities/foreign-buying-of-japan-stocks-hits-13-year-high-as-focus-shifts-from-ai"
+   }
+  ]
+ },
+ "governance": [],
+ "items": [
+  {
+   "title": "孫正義氏、2040年に46兆ドルの超知能市場を予測",
+   "summary": "ソフトバンクグループ会長兼社長が超知能（ASI）による46兆ドル市場を2040年までに想定。同時にオープンウェイトAIの危険性を警告",
+   "why": "10年単位のキャリア設計に必須。AGI時代の産業構造・雇用・資産形成の想定が変わる",
+   "tag": "AI",
+   "nk": "AGI 超知能 2040年",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XTHNqTVZ5Tl9wV2R1ZGQ1Ykk5TUFKdlhXV3FqWVQ2V2NyUFBhRGtSZk5XYVRmdW1IWFJ4cFpqa2puMjRyWGlmd0IxQ2pRdFNNUFIyYWFmMi1pZw?oc=5"
+  },
+  {
+   "title": "AI使い込む企業と中位の生産性差が8.1倍に",
+   "summary": "OpenAIの調査によると、AIを積極活用する企業とそうでない企業の生産性格差が拡大。AIが書いたコンテンツ量で測定",
+   "why": "個人の発言力や昇進確度は、AI活用スキルの有無で大きく変わる。自分がどの層に属するか問い直す機会",
+   "tag": "AI",
+   "nk": "AI生産性 スキル格差",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaU1ZUzAzRThwRlM4RjI3RURIdmQyYVNIelRUUXZvMVFpcWlvaElmNnFtOUxJcnFMTTJlbzE5Nzh6UWZMQW5aanpqbVptbDdVS29vd0VFMnpOM0ZpNTBlVVBMY0d2QXlwMVdpbzhSR0s2RXlEYW0tbTk5MTczclNpSDVmMUhhTnJE?oc=5"
+  },
+  {
+   "title": "富士通の『脱人月』宣言が示すIT調達の未来",
+   "summary": "人月ベースの見積もりがAIで変わり始める。成果型・従量課金型への価格モデル転換が進み、ユーザー企業も対応が迫られる",
+   "why": "金融機関のIT予算配分やベンダー評価の手法が根本的に変わる。調達側の力学転換を先読みできるか",
+   "tag": "AI",
+   "nk": "IT調達 人月 価格",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html"
+  },
+  {
+   "title": "Anthropicの日常業務を数万のAIエージェントが主導",
+   "summary": "Anthropicの企業内で数万のAIエージェントが業務を行い、人間が追いついく側になっている実態を報告。AIオーケストレーションの先進例",
+   "why": "業務のAI自動化が進む中、エージェント型AIが組織をどう変えるかの具体像を示唆。人間が必要とされる場面を再考させる",
+   "tag": "AI",
+   "nk": "AIエージェント オーケストレーション",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+  },
+  {
+   "title": "AIが賢くなっても、使う人が賢くなるとは限らない",
+   "summary": "素人がAIにタスクを丸投げする『マルナゲドン』のリスク。AIの出力を評価・改善できないと低質な結果が蔓延する可能性",
+   "why": "金融機関内でもAI導入時、スタッフが使い方を誤解する、判断を放棄する事態が起きやすい。教育体制と牽制の仕組みが重要",
+   "tag": "AI",
+   "nk": "AI使い方 リテラシー",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/"
+  },
+  {
+   "title": "AI時代のデジタルスキル教育、仕事へのインパクトで評価",
+   "summary": "スキル教育の成果を単なる修了率ではなく、実務での生産性向上で測定する必要を提唱",
+   "why": "学び直しの投資対効果を見極める視点。自分のキャリア価値維持には座学でなく実装能力が問われる",
+   "tag": "AI",
+   "nk": "スキル教育 AI",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcXJ6Umpkd3p1LWN0WEQwWUJDZHYwVWR3LU1uaUt0Wm5oU1YwQnJYS0pzZTAtcVk5TFdDNzIxR2QwM1h4WW0zSXREd1lmeWhVQVR4QldxREJWc0x4UFNCZlJmcGw3S2sxTy05OW9ndGI5T1lqS3JBMTZEcktXQ3BwY29TczdXVThOeWRkLTlZQXBRRHM?oc=5"
+  },
+  {
+   "title": "トランプ政権が超知能でサイバー防御強化を指示",
+   "summary": "米政府機関がAI超知能を活用したサイバーセキュリティ強化を推進。国防・金融機関への波及も予想",
+   "why": "規制環境と技術動向が連動。金融機関のセキュリティ態勢整備は国家戦略の影響を受ける",
+   "tag": "AI",
+   "nk": "超知能 サイバーセキュリティ",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkdTNWVnI5am05MGhnRnpqc1dXU2tPbzBEMzZSRHBiaTJtUzEtbzhIeXJFUFJrRU1jZ29DUzhDcHd3REVuT2RyMWJuMENRUklPNW9udFdldkRjQTh4ejB3?oc=5"
+  },
+  {
+   "title": "米国が韓国企業を輸出規制に追加、中国の超知能開発阻止",
+   "summary": "米国が韓国半導体企業を輸出規制リストに加え、中国のAI開発の国家的リスクを意識",
+   "why": "超知能開発競争が地政学的チェスゲームになりつつある。規制や供給網の変動が投資・事業計画に影響",
+   "tag": "AI",
+   "nk": "輸出規制 超知能 競争",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9QNTlPbVY0a0RtWUtRVmdkYTJLTVZUQXB4QTMzTUp1U1RPYjBFakZYc1F5THFBd0R4Rk5oQ215cHc2djJqQ2lCN3RPTi1nY3ZrbzVFNnU4VFc4M25NbnJWN1JPLTVUVzZTUmxidGRrY3VGUlBGcWxrWVd1Ul9rTk0?oc=5"
+  },
+  {
+   "title": "インドIT労働力、頭数拡大から技能最適化へシフト",
+   "summary": "インドのIT業界が人海戦術から高度スキル志向へ転換。AIの浸透で単純作業は減少",
+   "why": "オフショア依存の産業構造が変わる。自分の職種が国内化・AI化されるリスクと機会を見極める必要",
+   "tag": "AI",
+   "nk": "インド IT スキル",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQnY2d3pNQ0xDNFNYbVV0ajV2NG92MTVFSjZ4eEkwVjg4M1lIU21kLUJNYVZCa3lTb1VfUTBMenhOUkF6TndUQWNvbXItdklmeHZLZXpBQTRPMUE1aFJEeHBYWllHOGlxbW9vVjlTQlNNMk43LTlDWXdJMFVnWlZtc0FrNXNUWW5yam9ybzlhRHpxRFI2LUFKMG4xajBhMFhBTTZBWWhDVVp1TC1CSENmc2xHTVZMb2dBUEZad1FfZGdiU2xVU2FucGJHc0Q3MjlBajhpVVowU0Y3Nkphc1E?oc=5"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "保湿しすぎが肌トラブルの原因に、スキンケアの落とし穴",
+   "summary": "過剰な保湿製品使用が肌の常在菌のバランスを崩し、逆に肌荒れを招くことがある。毎日同じ量・種類で良好とは限らない",
+   "action": "3日間、いつもの半分の量で保湿してみる。肌の状態で量を調整し、洗いすぎない洗顔も心がける",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE52VXZxUXdHSG1SVTRzd2NLTGZ1WEJQQU16VV95NnVtc2xOZUM0bWViSEo4eVBlbndYUHlhb0hZT19WZG9PUFBzM2tkZVMtYVU?oc=5"
+  },
+  {
+   "title": "皮膚科医が教える正しい角質ケア、かかとの乾燥対策",
+   "summary": "かかとのひび割れは、過度な角質除去より保湿が重要。強い摩擦を避け、定期的な軽い角質除去と保湿が効果的",
+   "action": "入浴後、かかとに普段の保湿剤を塗り、靴下を履いて湿度を保つ。週1回程度、軽く角質をこすり落とす",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Googleニュース 皮膚科医のスキンケア",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBSSEFUS3JxakdFbGI1M2dzSWNMQlFYZ0Rjay14UklaejE3ZVAxdkFISnJobGlVUW5MN2tTWUZJc3B0WkJoYVcw?oc=5"
+  }
+ ],
+ "ai": true,
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T05:44+09:00",
+ "stats": {
+  "candidates": 102,
+  "to_ai": 58,
+  "x_read": 0,
+  "tokens_in": 7266,
+  "tokens_out": 2411
+ }
+}
