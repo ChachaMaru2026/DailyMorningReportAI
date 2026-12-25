@@ -1,0 +1,119 @@
+{
+ "headline": "マスク氏が2027年デジタル超知能、アルトマン氏が連邦AI監督機関設立を要請",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "日本企業の経営課題は地政学リスク対応と構造改革。中国市場投資減少、LNG事業への大型投資決定など、成長戦略の転換が進行中",
+   "日経平均は堅調な展開が予想されており、2027年は10％前後の株高を展望。ただし円の下値余地探りが続く局面",
+   "市場全体ではAI関連の米国企業パフォーマンスが注目される一方、日本市場では実需に基づく業種選別が重要"
+  ],
+  "nk": "日経平均 2027年見通し",
+  "sources": [
+   {
+    "title": "日経平均は堅調な展開か、円は下値余地探る - 日本経済新聞",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3SXpXeWpaS2FpODJaUVh1bGczU0ZMT1pIRjZsVnBveWp6bGJhM01hTV82MHhIY2k3Ympvc0tfXzJYalUtY0lYSjdPUHR4VnlsalcxV09qTlgxaU9sSHdEaWxZUXBELVdjRW1JMQ?oc=5"
+   },
+   {
+    "title": "2027年の日本株見通し 「未辛抱」でもEPS成長並みの10％前後の株高を展望 野村證券ストラテジストが解説 - 野村證券",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBBLU16cTZrajVaUWhWd0toMHRUYURGZkpfbUxhdVdjNFJFeUk1QkJFZDRoNkVtNUZ3VjlRTmxHS2VaRXR1NWlyY3JaREtzOFozVUQ2VEZpaUZBM1c3ajIw?oc=5"
+   }
+  ]
+ },
+ "governance": [],
+ "items": [
+  {
+   "title": "AIエージェント実運用の知識・データ・統制構造",
+   "summary": "AIエージェントを本番稼働させるには、知識管理・データ整備・人間が担う範囲の明確化が不可欠。作る段階ではなく運用・統制時の課題が重要視される傾向。",
+   "why": "金融機関で業務用AIエージェント導入時に、政策立案者が陥りやすい落とし穴が明確。",
+   "tag": "AI",
+   "nk": "AIエージェント 運用",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pa3BjLWRVdzJkQ2MwcGJBSkRrQzVtVHA4VjJWZzVwcHBUendOZmpXUG85VG9oTFBkaUZmY1UtTjBXT1pLcE0zRXY2M2pRLXBib2FYY2pCdHA0OTRSWVRSRUpETi01OVNk?oc=5"
+  },
+  {
+   "title": "金融機関を含む大型組織のデータ主導権戦略",
+   "summary": "元経産省・みずほFG・日立ヴァンタラが議論。AIエージェントに任せるデータ選別と処理範囲を誰が決めるかが、競争力を左右する。データ保有だけでなく統制権が勝敗の分かれ目。",
+   "why": "金融機関として自社データをAI活用時にどこまで解放するか、統制方針の策定が急務。",
+   "tag": "AI",
+   "nk": "データ主導権 AI活用",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html"
+  },
+  {
+   "title": "AIで生まれた余力の再配分問題が経営課題に",
+   "summary": "DeNAの事例を含む調査では、AI導入で生じた業務余力の振り向け先が明確でない企業が多い。既存業務の品質向上に充てる動きが最多だが、経営資源として戦略的再配分が必要。",
+   "why": "AI導入後の組織内リソース配分ミスが、期待効果の未実現につながる。金融機関でも同様の課題が発生しやすい。",
+   "tag": "AI",
+   "nk": "AI導入 組織変革",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html"
+  },
+  {
+   "title": "エンジニアの7割超がAIで成果物品質向上を実感",
+   "summary": "94人のエンジニアを対象とした調査で、61.7％が実作業時間減少を、74.5％が成果物品質向上を報告。生成AIの実務効果が定量的に確認される段階に。",
+   "why": "AI投資の効果測定に定量データが揃い始めた。自社案件の収支判断時に参考値として有効。",
+   "tag": "AI",
+   "nk": "生成AI 生産性 効果測定",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news090.html"
+  },
+  {
+   "title": "学位よりスキル重視への人材市場の転換",
+   "summary": "雇用市場が学歴資格から実務スキルへシフト。AI時代に再スキル化の需要が急増し、採用基準や人材評価体系が変わり始めている。",
+   "why": "金融機関の人員採用・育成戦略が従来の学卒一括採用から脱却必須。AIスキル人材の需給ギャップが大きい。",
+   "tag": "AI",
+   "nk": "AI人材 スキル転換",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1J0VVR1R0E3UERud1Nya0ZfYUlZY1lsOGJvUXpTTlUyWTljTzBaRU5fMWN2VWE0Y3QzU3FTbmZGSkFWbi1ocFlicl9EVHo4dkpQSWphRnlWWWZqQl90U3N5RlYtQTFnZE1zM0wtWk1acmkzcVQ5dndtdk1rYlBJS2U5OFhqVW5YQ3BRQjMzbHpLYWVTUGxaeVI3UGpZeGc?oc=5"
+  },
+  {
+   "title": "ジュニアIT・カスタマーサポートはAIリスク職種",
+   "summary": "政府が指摘する通り、ジュニアIT技術者とカスタマーサポート職がAIによる雇用減圧リスクが高い。職種ごとの脆弱性が明確化。",
+   "why": "金融機関でもコンタクトセンター・IT保守要員の配置・育成方針の見直しが必要。",
+   "tag": "AI",
+   "nk": "AI失業 職種別リスク",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1pPa053Umt4eEVvQWZDVlZ6cGhLYXBmcXhjRGlnMHNvUDk0WlFXUXhfb1JPNWt3QWloUmp5cHFlWVk0Q0RMd1pHN2pYZ2NMZEV5NWxfMS1YYmQ1V2RSMlVtZ2IzVUxXVE1jSXVORlNfVzZTTGdwcW5LbVZlOHU3RXByQ1BGcUZOeEcyZzQ1dkJ3YVZhRDJiNGx6dmNfeVFwQXdNaHZSWXVrSWNfV3EwbnVveVBRZDd1RHV4ODBONA?oc=5"
+  },
+  {
+   "title": "AI超知能追求が人間の知性低下をもたらす恐れ",
+   "summary": "MIT研究者が警鐘を鳴らす。AGI追求の過程で、人間の問題解決能力や思考力が萎縮するリスク。長期的な社会的影響を指摘。",
+   "why": "AI時代の10年以上のキャリア構想で、人間にしかできない思考力を磨くことの重要性を示唆。",
+   "tag": "AI",
+   "nk": "AGI 人間の知性",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ka1d4ZXRkSl9IWkRlb1Nrb0RET1V6bm5aZXNHcWk5cUI5cVJSU0Y3RFcwNWM2eXFpT0hRcE53Zi1fd1JPZjVrTDJkenBncERpcEUwZ0xaRXZReFpxT05RNm9va9IBaEFVX3lxTE5yYlRiR3EzelAxbEZQeV9NYXZpeS1UQ01LbzhlX19XSndRMDFNNFd0SVNsZ3MxWjBoUzNybDVEMndyRDFXZXVjdkM0S1NYSFFkcXdoSy1HdGJUTkt3MXhHdWswbmRsd2tQ?oc=5"
+  },
+  {
+   "title": "50歳以上の7割が生成AI利用経験、信頼性に課題",
+   "summary": "高齢世代での生成AI浸透が進む一方、信頼性・正確性への不安が残存。便利さと信頼のギャップが世代間で課題。",
+   "why": "金融機関の顧客基盤の高齢化に伴い、AI活用の説明・信頼構築が顧客対応の重要スキルになる。",
+   "tag": "AI",
+   "nk": "生成AI 信頼性",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HWlMwanI4QTRsbGNxSm9mWWFsVFduNEtRLU5aUzhWbjJrSndfUC1EU2JfQUROTXd3UUl3dTNWTFY1ejBtMGlLRVpoczE1bWt6WlQ1SWJkY0U?oc=5"
+  },
+  {
+   "title": "Claude APIの隠れた課金構造で実コスト4倍に",
+   "summary": "Anthropicの料金設定が同一単価でも、使用パターン次第でコストが大きく異なる。エンジニアの検証で4倍の請求ギャップを実証。",
+   "why": "AI活用コスト評価が表面的なAPI単価では不十分。実装段階での詳細検証が必須。",
+   "tag": "AI",
+   "nk": "AI API コスト",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-26",
+ "generated_at": "2026-12-26T05:36+09:00",
+ "stats": {
+  "candidates": 105,
+  "to_ai": 57,
+  "x_read": 0,
+  "tokens_in": 7157,
+  "tokens_out": 2269
+ }
+}
