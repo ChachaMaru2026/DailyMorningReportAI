@@ -1,161 +1,134 @@
 {
- "headline": "中国がAI法案を審議入り、世界のルール作りで主導権争う",
+ "headline": "米AI規制議論が活発化する中、日本経済は強気姿勢を維持",
  "market": {
-  "mood": "様子見",
+  "mood": "強気",
   "points": [
-   "米国とキューバ情勢を巡る地政学的リスクがあるが、米株が下げ渋っており投資家の警戒感は限定的",
-   "AIバブル崩壊懸念も存在する中、シカゴ先物は前日比705円高と底堅い推移",
-   "規制環境の急速な変化と企業のAI活用の経済効果の見極めが市場の焦点"
+   "日本の経営者が3ヶ月前比で経済成長に楽観的に転換。国内景気回復への期待が市場支持層に広がっている",
+   "2027年の日経平均はAI投資と景気持続性が上昇基調の鍵だが、米AI大手企業の簿外債務がテールリスク",
+   "米国でAIワーリーズとイールド上昇が重荷となりS&P500・ナスダックが下落。米中でAI規制議論が進行中"
   ],
-  "nk": "日経平均 AI 規制",
+  "nk": "日経平均 AI投資",
   "sources": [
    {
-    "title": "日経平均株価、キューバ攻撃も米株下げ渋り（先読み株式相場） - 日本経済新聞",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GSmExWkZTWGlkSFIzUjdESmpTMGtHYUhHX3R1Q1Q0U0tmYjVfSWtVbkw5U0NCWXhGallQQm14Y3RScHZ3UzdsaUtCV0RhR0ZmMWJ5emIwN085empZTlFsRmZ0RVJtejFpd0tIOQ?oc=5"
+    "title": "Japan business leaders more bullish on economic growth than 3 months ago: poll",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-3-months-ago-poll"
    },
    {
-    "title": "「AIバブル崩壊で日経平均5万円割れ」 慶応大・小幡氏 - 日本経済新聞",
+    "title": "2027年日経平均株価「上昇基調」の鍵はAI投資と景気の持続性、テールリスクは米AI大手企業の巨額“簿外債務” - ダイヤモンド・オンライン",
     "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XSm9BU1JfSEpUWEltT1VRc1hfbEp4NjBFdDk4Sm1CNzBnVXdRX21CcTRWODBZUGNzZ3F1a2ZrbzJmNFlFcTZFSWJOd0FzYlBXUWRKZk8yeXNJQnp1TVVjYldVNWhxekt3clVKUA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wMUV4RzgtQjdabWRBWWRQb2I0MnBDYVVnQnR5V2c2VlZNSUx1a2V3QzZrRjhPMkJVNWQtQUhlNllNQS1jekxBNmI4YUY?oc=5"
    },
    {
-    "title": "シカゴ日経平均先物 大取終値比 705円高 （12月28日） - 株探",
-    "source": "Googleニュース 日経平均",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5FTEowZGYyeDJDSVV5U3hBbUsxWGh3TDl0bmZrWW9WWlZFUDFncUZEQkszdjNOMlduSDh1d19leDVRYU02bmh1QVJMX25JZGR2U2lsQ1FCQmtDbGczTzRmLQ?oc=5"
+    "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
    }
   ]
  },
  "governance": [
   {
-   "title": "中国、包括的AI法を初審議へ",
-   "summary": "中国の全人代常務委がAI法案（6章81条）の初審議を開始。階層・分類管理による規制枠組みを規定。世界のAIルール作りで主導権を狙う意図も見られる。",
-   "why": "金融機関のAI活用審査では、各国の規制動向が一体化する可能性を認識すべき。中国式管理モデルが国際スタンダード化するリスク評価が必要。",
+   "title": "AI規制に関し米議会がムスク氏ら招致へ",
+   "summary": "米下院の超党派議員がムスク、ザッカーバーグ、アルトマン各氏をAI規制議論に招致。規制の国際管理をめぐりトランプ政権との立場の相違が表面化。",
+   "why": "規制方針の米中対立構図が明確化。金融機関も国内AI案件の審査基準を、米国・中国の規制動向と照らし合わせるべき段階に",
    "tag": "ガバナンス",
-   "nk": "中国 AI法 規制",
-   "source": "Googleニュース AIガバナンス",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YaXo1MUFMVFhKaDh4bjdtc2QwZGs4dHJ2dXRrNEVwd0ZaWjJFSVVWV3JPMzJRMkVjV2s0TFNOM1FZT21oSU1PRlg1SkVoM2EwMFVfcTBmMy1ScEN6TEtPOEVYaDM5SVpVS3VSUmxWWDRjNFNlby1KX3pPSjRXTTA?oc=5"
-  },
-  {
-   "title": "2027年、AI規制強化が加速へ",
-   "summary": "新年の重要テーマはAI規制の強化。米国を含む各国で、使用が進むにつれ規制が厳しくなる見込み。金融・医療など規制業種への影響が大きい。",
-   "why": "既存のAI活用案件は規制環境の前倒し変更を想定した設計・リスク評価の見直しが必須。規制対応コストが当初想定と大きく異なる可能性。",
-   "tag": "ガバナンス",
-   "nk": "AI規制 2027 金融",
+   "nk": "AI規制 米議会",
    "source": "Google News AI governance",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQU1ljR09yMFBUWUxBTDhOVnQ1akJwX3JCZWFBeVA4VWZUbEx0aFpqTm1DdmY2c2RDV2Z1NFIzSy1qdDNIaF9YN1BhRWFiN3NibDY3bm5idWhPejBjWngyM2tGVkNIMHp2U243WWkzLUVVNU5VVTBoZUZsMXJIdWhmVkRfUDVWNC0zTXc0VXUxS0FsQm5JSV9pbFJ1bEVpSnc?oc=5"
-  },
-  {
-   "title": "金融サービスへのAI規制の含意を検討",
-   "summary": "米議会研究局がAI規制と金融サービスへの影響を示唆する報告を発表。金融機関は規制動向の監視が急務。",
-   "why": "融資・投資審査の判断基準にAI規制リスクを組み込む必要がある。規制への対応不足は企業信用度の低下につながる。",
-   "tag": "ガバナンス",
-   "nk": "AI規制 金融サービス",
-   "source": "Google News AI governance",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOSjlFQXA0c0xMZk9zOUZ1Q0RMS2tCV2JpWEYtTUV4R1RZWVJVU01wOVNEVVRhQnlpNHY1ZmVxMklCaDk1dlhhT1Z5d2R3SjdOUjlJNlRFejBnVnJKaUFubDhKc0N6LXNFYllsMW9IU1ozdV9ROC1RS3I4UW1CYXdKNldrdzNITzVKNUF2cXVqVXBEUnl6amRLdHVBdWRDbTRKU1lnbUU0UVVQSmpjbkdvTEs1TUs5a0JlN1VaODJhWnREbVZXdk9zYkR1SnhIdkZBWURveUJFWUlqblBCSWhMMlUzY2FFamNjSkczV1NwRUg3S0hsaVlfS1pJN1h5c0hhT2lsZGc2ampwbldqcHdPRFduMHZSVWxkazBCNXJTWHA1UQ?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5"
   }
  ],
  "items": [
   {
-   "title": "GPT-6 Astraの問題解決能力が99.9%に急上昇",
-   "summary": "AIエージェントの汎用問題解決能力テスト（ARC-AGI-3）で、3月時点では0.5%だったスコアが最新モデルで99.9%へと劇的に向上。AGIへの接近を示唆。",
-   "why": "AGI到来時期の読み替えが必要。職種・産業の生存戦略を根本から見直す局面に。",
+   "title": "AIエージェント、ネットショップ1年運営で資産14倍に",
+   "summary": "中国AlibabのQwenチームら研究者がLLMエージェントに1年間のネットショップ経営を任せるシミュレーション。ビジネス自動化の長期能力実証。",
+   "why": "金融機関内のAI活用が「単発タスク」から「継続的ビジネス自動化」へ進化する兆し。自社案件の価値評価基準を更新すべき時期",
    "tag": "AI",
-   "nk": "GPT-6 AGI 問題解決",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1vblVKZktRZmJoMzNOdkNsVTAydlhFd0JmS0VjbEVrcTMwZ1h4czVLRWFLVDFhR2dJMkVYRVJDUVpIUWlsQzdFaHEwLU5xLWxkM0dvMVR1VW8?oc=5"
-  },
-  {
-   "title": "新卒AI研修で思考力とコミュニケーション重視",
-   "summary": "KDDIアイレットが公開する新卒研修資料は、生成AIに任せきりにせず、批判的思考力とコミュニケーション能力の修養を中心に据える。AIツール使いこなしだけでなく、人間的な能力を強化。",
-   "why": "10年先の雇用され続ける力。AIが最も削減しにくい能力を具体的に示している。",
-   "tag": "AI",
-   "nk": "AI人材育成 思考力",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5aTjkteVdFR25xS0M5MWtldFJZMno0dXdJaDhxUnAwRlBZUmpIN01nRnlUSExJQTNDc1Q0elNsaU5xX2FSOWpRdFJ1T1YtREtEcEhSUm1hbWlFYTcxNFhFLTBtc3o1TmJMQnJVcw?oc=5"
-  },
-  {
-   "title": "中堅・中小企業のAIエージェント活用、利用者が限定的",
-   "summary": "1300社調査で、AIエージェント活用の課題は「使い方が分からない」より「利用者が一部に限定される」こと。全社展開の障害が明らかに。",
-   "why": "金融機関が企業のAI投資効果を評価する際、「導入率の低さ」が実装の壁であり、真の経済効果が限定的である可能性。",
-   "tag": "AI",
-   "nk": "AIエージェント 中小企業 導入",
+   "nk": "AIエージェント 自動化",
    "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html"
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
   },
   {
-   "title": "創業2年半の日本企業がTenstorrent製チップを大量確保",
-   "summary": "2024年創業の日本発AI企業が、Tenstorrent製AI半導体チップを「世界で最も多く保有」。国内でもAI基盤を確保する動き。",
-   "why": "日本企業のAI基盤獲得戦略。半導体確保が企業競争力の源泉になる時代の到来。",
+   "title": "米ビッグテック、AIで仕事速度向上せず",
+   "summary": "米大手テック企業がAI導入後も生産性向上に至らず。ボトルネックは組織・プロセス・人間の判断にあり、単なるAI技術では解決不可。",
+   "why": "AI案件の「投資対効果が見えない」という現場の違和感は実は正しい。案件審査時にプロセス改革を含む総合検討が重要",
    "tag": "AI",
-   "nk": "AI半導体 Tenstorrent 日本",
+   "nk": "AI生産性 組織改革",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53OWVJYVcyTXNfY1V4ekI4akFvSlh0czY5R0haUU92MjN3S254enoxcXNKc0o4UmtKWVp3UlJ4a1Y5SEQ1b2xtdFdIcEw?oc=5"
+  },
+  {
+   "title": "ダイキン、AIで年間問合4000件を75時間削減",
+   "summary": "化学事業部の海外問い合わせをオラクルAIで翻訳・要約・企業調査。月75時間の工数削減を実現。実装レベルの効果事例。",
+   "why": "金融機関でも同じバックオフィス工程が散在。ベンダー選定・SLA・導入プロセスの実装モデルケースとなる",
+   "tag": "AI",
+   "nk": "AI導入 業務効率",
    "source": "ITmedia AI+",
-   "url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html"
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/"
   },
   {
-   "title": "国会答弁AI、2027年1月本格提供開始へ",
-   "summary": "政府職員向け「国会答弁作成支援AIアプリ」が通常国会で本格提供。NTTドコモとの共同開発。徹夜業務の削減と業務省力化を実現。",
-   "why": "金融規制当局のAI活用から逆算できる、業務効率化とガバナンスの両立モデル。公務でのAI導入事例は参考になる。",
+   "title": "世界経済フォーラム、AI リテラシーを最重要スキルに",
+   "summary": "WEF調査で2027年の労働市場においてAI リテラシーが最重要スキルと位置付け。産業全体の人材転換が加速する見込み。",
+   "why": "AI時代に金融機関内で生き残る職種・スキルが明確化。自分のエンプロイアビリティを今から構築する必要がある",
    "tag": "AI",
-   "nk": "AI 政府 業務効率化",
-   "source": "ITmedia AI+",
-   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html"
-  },
-  {
-   "title": "Claude 3D Buildsβ版、自然言語で3D設計を自動生成",
-   "summary": "Anthropic、自然言語での対話で3Dモデル生成・編集できるツールを公開。CAD経験がなくても利用可能。物理シミュレーションや強度評価にも対応。",
-   "why": "AIが設計業務を民主化する時代。金融機関の内部システム開発やバックオフィス業務にも転用可能な事例。",
-   "tag": "AI",
-   "nk": "Claude 3D AI設計",
-   "source": "ITmedia AI+",
-   "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html"
-  },
-  {
-   "title": "メキシコ労働力の半数が2032年までに再教育が必要",
-   "summary": "メキシコの労働人口の50%が2032年までにリスキリングを要するとの試算。AI時代の大規模な職業転換の波。",
-   "why": "日本も同じ課題。職種の空洞化と人材育成の急務。金融機関の人事戦略と連動させるべき情報。",
-   "tag": "AI",
-   "nk": "AI リスキリング 雇用",
+   "nk": "AI スキル 人材",
    "source": "Google News AI jobs skills",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcnJZdkVadjFoQzVTWDBoLWlWYjBrSTVnYnVxaDVfRjA0am14OEdWRFBtRVBVLXRZOWp6SDRJN3B5blBKbFZMSG1LVU1nVHV3WUk4OVdHQmtRSlVDV29ISF9VNmI4MFIxV3l5YWtGLTl1YndTYmEyMjVJTFBUdFZBNGtjLTZkMWVMdXNzazUwMEFpcWFEZlE?oc=5"
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNemlEb0hfQzROanNTSjh1SzNaQ1RBTVlGMEhzR2RNY2RudTJhWl9DZUFyeGZxN2tDX2xIWmhJZUtMb3BReXJQa0xJMU1VTU5RM1JwdnQ0UlJ3QTE4WTlWMXYzakMwcDJySVlWZkVfSUZrTGVvVHNLUTk2V0hDVFBPczRTZTJGX1NnV08yVFlMcTRWSjR2eXN1MlA0T3JKbEVRVjZiTkVBTzgyU2pncEZNTXM4Q00xbXptaFU0OXNMMDQzSm9fZnhFRVdOajIwdl9UTWxV?oc=5"
   },
   {
-   "title": "ヴィタリック・ブテリン氏がAI研究所に開発減速を要請",
-   "summary": "イーサリアム共同創設者が超知能（ASI）のリスクを理由に、主要AI研究機関に開発速度の抑制を呼びかけ。AGI後の安全保障への懸念。",
-   "why": "AGI時代の金融市場・資産形成がどうなるかの不確実性。ブレーキがかかる可能性も想定すべき。",
+   "title": "OpenAI拡張でAIスタートアップが市場収縮の圧力",
+   "summary": "OpenAIとAnthropicが新市場参入。AIスタートアップ創業者向けに競争激化への5つの教訓。資本・技術での格差が決定的に。",
+   "why": "金融機関がAI案件で出資・融資を検討する際、スタートアップの競争力維持の難しさを見極める必要がある",
    "tag": "AI",
-   "nk": "AGI リスク 安全保障",
-   "source": "Googleニュース AGI",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE45SElCNjJXb0pGa2VTZzVQYV9ZQmFGQ2FwLTFsNkJSUUgzQkhfZ2NtRW5yaDV3NnJaSGlIcEZkMExoRFE?oc=5"
-  },
-  {
-   "title": "AI時代、ジュニアプログラマーは圧迫、サイバー防御職は増加へ",
-   "summary": "AIは職種による影響が二極化。ルーチン的プログラミングは人員削減圧力が強まる一方、サイバー脅威への対抗部隊は拡充需要が高まる見込み。",
-   "why": "10年先の職種別エンプロイアビリティ戦略。金融業界のIT人材採用・育成計画に直結。",
-   "tag": "AI",
-   "nk": "AI 雇用 サイバーセキュリティ",
+   "nk": "AIスタートアップ 競争",
    "source": "TechCrunch AI",
-   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
   },
   {
-   "title": "生成AI活用の基本ルール、今こそ確認が必要",
-   "summary": "生成AIが一般化した今だからこそ、企業の活用基本ルール（情報セキュリティ、品質管理、法令遵守など）を整備・徹底すべき。",
-   "why": "金融機関のAI案件審査で、ガバナンス枠組みが不十分な企業提案が増える中での警告。内部ルール未整備が金融リスク。",
+   "title": "米中首脳がAIの統一呼称「超知能（SI）」に合意",
+   "summary": "トランプ大統領と中国指導部がAI（人工知能）の名称を「SI（超知能）」に統一することで合意。用語統一が国際規制の第一歩。",
+   "why": "AGI到来時期やその後の産業変化を語る上で、用語統一は国際ガバナンスの入り口。規制動向を追跡する足がかり",
    "tag": "AI",
-   "nk": "AI ガバナンス ルール",
-   "source": "Googleニュース 生成AI",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5OZmJ5bmxGYkJKV0JDZWZjQTJXSG9GWFR6bElVbVZvaFhqVnNCeUtQc0d1ckNTSmEyUE1tWDdWQzVkM0JGWEkyVThFUzJYU0xsR1Jway13ZWNoNmxHNHVMLVhqdl9xMGw2Mk9fQ0JBLXVlVHgyaTUwM3lraWhlNG8?oc=5"
+   "nk": "AGI 国際規制",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xem1WaWIwYkFNNm14MzBTZGN4SmYtU2V3aFc0SDVIUXFHZkwyQVBCSi05NHVJaTNkZWpxRHB5YkJCUEpQODZtd0pVS0xlN0xKamVzaVp3VmNSUlRaU2RiVHJ2blMwRnJYTC1OT0NqTzdjNDA?oc=5"
+  },
+  {
+   "title": "2026年度AIトレンド報告、AGIの扉に直面",
+   "summary": "報告書はAGI到来の接近を指摘。今後の選択肢が分岐する局面と位置付け。産業・雇用への影響度が高まる警告。",
+   "why": "AGI到来時期の見通しが実務レベルで問われ始めた。10年以上のキャリア設計に必須の情報",
+   "tag": "AI",
+   "nk": "AGI 2027年",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BWmRPVF9La0gyTzV1VnAzT3JhcllLaGJsZmYtQXpTbGl2WGV1TVR4OFN0RjRtRGRJbDFTSzQybUFrTUNKbGptbXJqMnFnWDNqR1AyMm1RNVhpMDlsWHNzaWJGbDJXOWZ1TUFQb0NMNld6dzJsZ29QZklCbWpwRms?oc=5"
+  },
+  {
+   "title": "ソニー、PlayStation個人データを無断でAI学習",
+   "summary": "ソニーがPlayStation利用者の個人データを事前通知なく数ヶ月間AI学習に使用。ユーザー通知は学習開始後。プライバシー侵害問題。",
+   "why": "企業のAI活用がプライバシー・倫理と衝突する具体例。金融機関でも顧客データAI利用時の法務リスク管理が緊急課題",
+   "tag": "AI",
+   "nk": "プライバシー AI学習",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+   "title": "Anthropic、Claudeから無断端末情報収集削除",
+   "summary": "Anthropicが Claude Desktop で事前説明なく端末情報を収集するモジュールを削除。個人向けプランの10％未満が対象。",
+   "why": "大手AI企業でさえガバナンス不備が発覚。内部ルール・ユーザー同意の事前設計が不十分だった証。自社プロセスへの示唆",
+   "tag": "AI",
+   "nk": "ガバナンス AI安全",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
   }
  ],
  "beauty": [],
  "ai": true,
- "date": "2026-12-29",
- "generated_at": "2026-12-29T09:13+09:00",
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T06:51+09:00",
  "stats": {
-  "candidates": 97,
-  "to_ai": 58,
+  "candidates": 101,
+  "to_ai": 52,
   "x_read": 0,
-  "tokens_in": 7245,
-  "tokens_out": 2343
+  "tokens_in": 6656,
+  "tokens_out": 2155
  }
 }
