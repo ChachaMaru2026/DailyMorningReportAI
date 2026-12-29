@@ -1,0 +1,134 @@
+{
+ "headline": "米AI規制議論が活発化する中、日本経済は強気姿勢を維持",
+ "market": {
+  "mood": "強気",
+  "points": [
+   "日本の経営者が3ヶ月前比で経済成長に楽観的に転換。国内景気回復への期待が市場支持層に広がっている",
+   "2027年の日経平均はAI投資と景気持続性が上昇基調の鍵だが、米AI大手企業の簿外債務がテールリスク",
+   "米国でAIワーリーズとイールド上昇が重荷となりS&P500・ナスダックが下落。米中でAI規制議論が進行中"
+  ],
+  "nk": "日経平均 AI投資",
+  "sources": [
+   {
+    "title": "Japan business leaders more bullish on economic growth than 3 months ago: poll",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/economy/japan-business-leaders-more-bullish-on-economic-growth-than-3-months-ago-poll"
+   },
+   {
+    "title": "2027年日経平均株価「上昇基調」の鍵はAI投資と景気の持続性、テールリスクは米AI大手企業の巨額“簿外債務” - ダイヤモンド・オンライン",
+    "source": "Googleニュース 日経平均",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wMUV4RzgtQjdabWRBWWRQb2I0MnBDYVVnQnR5V2c2VlZNSUx1a2V3QzZrRjhPMkJVNWQtQUhlNllNQS1jekxBNmI4YUY?oc=5"
+   },
+   {
+    "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution - Reuters",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "AI規制に関し米議会がムスク氏ら招致へ",
+   "summary": "米下院の超党派議員がムスク、ザッカーバーグ、アルトマン各氏をAI規制議論に招致。規制の国際管理をめぐりトランプ政権との立場の相違が表面化。",
+   "why": "規制方針の米中対立構図が明確化。金融機関も国内AI案件の審査基準を、米国・中国の規制動向と照らし合わせるべき段階に",
+   "tag": "ガバナンス",
+   "nk": "AI規制 米議会",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQT0lIdEhzSWhwUm1qc0Rxb1lYVnYxVFVPM3l4a0poaGhndXBkNkw3Tk9OSEFCSU5jaEFYN1RvMlQ2Y1R1UWNpV1QtTkF6eUNmczNIbW5IOEV0RzdobHp6N3ZGQzZGMlJUYXJLdGlFWXdHUGJXVmgwUHAyT2hSLWhfQWdzVVJ1YkVrSnRpT25relVaVjUwNWd3dlNPOA?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "AIエージェント、ネットショップ1年運営で資産14倍に",
+   "summary": "中国AlibabのQwenチームら研究者がLLMエージェントに1年間のネットショップ経営を任せるシミュレーション。ビジネス自動化の長期能力実証。",
+   "why": "金融機関内のAI活用が「単発タスク」から「継続的ビジネス自動化」へ進化する兆し。自社案件の価値評価基準を更新すべき時期",
+   "tag": "AI",
+   "nk": "AIエージェント 自動化",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/"
+  },
+  {
+   "title": "米ビッグテック、AIで仕事速度向上せず",
+   "summary": "米大手テック企業がAI導入後も生産性向上に至らず。ボトルネックは組織・プロセス・人間の判断にあり、単なるAI技術では解決不可。",
+   "why": "AI案件の「投資対効果が見えない」という現場の違和感は実は正しい。案件審査時にプロセス改革を含む総合検討が重要",
+   "tag": "AI",
+   "nk": "AI生産性 組織改革",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53OWVJYVcyTXNfY1V4ekI4akFvSlh0czY5R0haUU92MjN3S254enoxcXNKc0o4UmtKWVp3UlJ4a1Y5SEQ1b2xtdFdIcEw?oc=5"
+  },
+  {
+   "title": "ダイキン、AIで年間問合4000件を75時間削減",
+   "summary": "化学事業部の海外問い合わせをオラクルAIで翻訳・要約・企業調査。月75時間の工数削減を実現。実装レベルの効果事例。",
+   "why": "金融機関でも同じバックオフィス工程が散在。ベンダー選定・SLA・導入プロセスの実装モデルケースとなる",
+   "tag": "AI",
+   "nk": "AI導入 業務効率",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/29/2000004436/"
+  },
+  {
+   "title": "世界経済フォーラム、AI リテラシーを最重要スキルに",
+   "summary": "WEF調査で2027年の労働市場においてAI リテラシーが最重要スキルと位置付け。産業全体の人材転換が加速する見込み。",
+   "why": "AI時代に金融機関内で生き残る職種・スキルが明確化。自分のエンプロイアビリティを今から構築する必要がある",
+   "tag": "AI",
+   "nk": "AI スキル 人材",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNemlEb0hfQzROanNTSjh1SzNaQ1RBTVlGMEhzR2RNY2RudTJhWl9DZUFyeGZxN2tDX2xIWmhJZUtMb3BReXJQa0xJMU1VTU5RM1JwdnQ0UlJ3QTE4WTlWMXYzakMwcDJySVlWZkVfSUZrTGVvVHNLUTk2V0hDVFBPczRTZTJGX1NnV08yVFlMcTRWSjR2eXN1MlA0T3JKbEVRVjZiTkVBTzgyU2pncEZNTXM4Q00xbXptaFU0OXNMMDQzSm9fZnhFRVdOajIwdl9UTWxV?oc=5"
+  },
+  {
+   "title": "OpenAI拡張でAIスタートアップが市場収縮の圧力",
+   "summary": "OpenAIとAnthropicが新市場参入。AIスタートアップ創業者向けに競争激化への5つの教訓。資本・技術での格差が決定的に。",
+   "why": "金融機関がAI案件で出資・融資を検討する際、スタートアップの競争力維持の難しさを見極める必要がある",
+   "tag": "AI",
+   "nk": "AIスタートアップ 競争",
+   "source": "TechCrunch AI",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+  },
+  {
+   "title": "米中首脳がAIの統一呼称「超知能（SI）」に合意",
+   "summary": "トランプ大統領と中国指導部がAI（人工知能）の名称を「SI（超知能）」に統一することで合意。用語統一が国際規制の第一歩。",
+   "why": "AGI到来時期やその後の産業変化を語る上で、用語統一は国際ガバナンスの入り口。規制動向を追跡する足がかり",
+   "tag": "AI",
+   "nk": "AGI 国際規制",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xem1WaWIwYkFNNm14MzBTZGN4SmYtU2V3aFc0SDVIUXFHZkwyQVBCSi05NHVJaTNkZWpxRHB5YkJCUEpQODZtd0pVS0xlN0xKamVzaVp3VmNSUlRaU2RiVHJ2blMwRnJYTC1OT0NqTzdjNDA?oc=5"
+  },
+  {
+   "title": "2026年度AIトレンド報告、AGIの扉に直面",
+   "summary": "報告書はAGI到来の接近を指摘。今後の選択肢が分岐する局面と位置付け。産業・雇用への影響度が高まる警告。",
+   "why": "AGI到来時期の見通しが実務レベルで問われ始めた。10年以上のキャリア設計に必須の情報",
+   "tag": "AI",
+   "nk": "AGI 2027年",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9BWmRPVF9La0gyTzV1VnAzT3JhcllLaGJsZmYtQXpTbGl2WGV1TVR4OFN0RjRtRGRJbDFTSzQybUFrTUNKbGptbXJqMnFnWDNqR1AyMm1RNVhpMDlsWHNzaWJGbDJXOWZ1TUFQb0NMNld6dzJsZ29QZklCbWpwRms?oc=5"
+  },
+  {
+   "title": "ソニー、PlayStation個人データを無断でAI学習",
+   "summary": "ソニーがPlayStation利用者の個人データを事前通知なく数ヶ月間AI学習に使用。ユーザー通知は学習開始後。プライバシー侵害問題。",
+   "why": "企業のAI活用がプライバシー・倫理と衝突する具体例。金融機関でも顧客データAI利用時の法務リスク管理が緊急課題",
+   "tag": "AI",
+   "nk": "プライバシー AI学習",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+  },
+  {
+   "title": "Anthropic、Claudeから無断端末情報収集削除",
+   "summary": "Anthropicが Claude Desktop で事前説明なく端末情報を収集するモジュールを削除。個人向けプランの10％未満が対象。",
+   "why": "大手AI企業でさえガバナンス不備が発覚。内部ルール・ユーザー同意の事前設計が不十分だった証。自社プロセスへの示唆",
+   "tag": "AI",
+   "nk": "ガバナンス AI安全",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/"
+  }
+ ],
+ "beauty": [],
+ "ai": true,
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T06:51+09:00",
+ "stats": {
+  "candidates": 101,
+  "to_ai": 52,
+  "x_read": 0,
+  "tokens_in": 6656,
+  "tokens_out": 2155
+ }
+}
