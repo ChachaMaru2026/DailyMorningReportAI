@@ -1,0 +1,134 @@
+{
+ "headline": "日本銀行の顧客データ保持戦略、AI脅威への対応で再検討",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "米国でAI規制の政治的合意が難しく、州レベルでの動きが主流（コロラド州など）",
+   "中国がAI法草案を公表し、米国をけん制する動き",
+   "日本の金融機関がAI脅威を理由にデータ保持ポリシーを見直す局面"
+  ],
+  "nk": "AI規制 金融データセキュリティ",
+  "sources": [
+   {
+    "title": "Japan's top banks rethink customer data retention as AI threats grow",
+    "source": "Nikkei Asia",
+    "url": "https://asia.nikkei.com/business/finance/japan-s-top-banks-rethink-customer-data-retention-as-ai-threats-grow"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "中国、AI法の国際的主導権狙い草案を公表",
+   "summary": "中国がAI規制法案を公表。米国を念頭に国際的な規制主導権を獲得する戦略と見られる。規制の内容や実装時期は不明だが、グローバルAI規制の競争が本格化している。",
+   "why": "規制環境の不確実性が今後数年続くため、自社のAI活用ルール作りは『規制先行型』ではなく『適応可能設計』で対応するべき。",
+   "tag": "ガバナンス",
+   "nk": "中国 AI規制 国際",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sTDNDU2habm9NbE9lSjM0a2l2cmNoMzRzb2JIVUJJSGtxTHFIUXVWQzJ1ZHV6UEI3MHFESjZkZXBPLURTRUNTWHJIb1ZzMENvMTZoQ0QxTk16aXc?oc=5"
+  },
+  {
+   "title": "米コロラド州、2027年1月のAI規制発効",
+   "summary": "コロラド州AI法（SB26-189）が2027年1月1日に発効。米国でのAI規制がいよいよ実装段階に。州レベルでの規制増加が予見される。",
+   "why": "米国拠点のクライアント企業へのAI案件では州ごとの規制確認が必須になる。国内企業でもサプライチェーンの米国拠点がある場合、対応が必要。",
+   "tag": "ガバナンス",
+   "nk": "米国 AI規制 コンプライアンス",
+   "source": "Google News AI governance",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZmTlQ4TFNKSlMzRUF2cUlXXzNlT1Qzd2NRb1hGNlQ1NXhLSlZsalZPSFhCTVR3M25UdDhSdDM1UC13SGt3QjJaY1FuRng2M1NINGllM3poTE1ZczY5Y1FfSzR0VmVmWWFyd3RObzJ2b1JqT3c0YUZ2ODVnS3RDYWlLaG1lMnB1elN1blZVQ1plQkhJWnA3MXUxLTVXNERvVmRiamlDTzdpZw?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "超知能（AI）時代のリスク管理と社会の見通し",
+   "summary": "日本経済新聞編集長が2027年の超知能（SI）到来と、その社会への影響を論考。善悪が分かれる世界での対応が焦点。日本の経済・産業への長期的な含意がある。",
+   "why": "AGI時代のビジネス環境・職業予測が大きく変わる可能性。自分のキャリア設計に影響",
+   "tag": "AI",
+   "nk": "AGI 超知能 2027年",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSWZYamM1VTZOeTR1dWxfdzl6LXVYOU1DMUFzNllJbFV2cFdfWTNnaW5PdGZJTC1aUlUzSlQwZVd1SUQxWTIwQ1VkVnNDQjJjZEVRckhrSFV0U3RrVFdRU0V4WGdtaTdzMTlUeThNeUpjdTFvdkQ5SzFXcVNFYWhfV01pN0p0a0hScmVORw?oc=5"
+  },
+  {
+   "title": "Metaの数据センター消費電力が都市規模に、AIインフラ投資が加速",
+   "summary": "Meta（メタ）が ルイジアナ州に建設したAI用データセンターが、ニューオーリンズ市全体の年間電力消費量の3倍を見込む。AIインフラ競争の激化を象徴。",
+   "why": "AI企業の投資規模の拡大が、エネルギー・インフラ企業への融資・投資判断に直結",
+   "tag": "AI",
+   "nk": "AI インフラ 電力",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+  },
+  {
+   "title": "米政府がAIを『超知能（SI）』に改称、AGI議論が政策化",
+   "summary": "米政府が従来の「AI」を「超知能（SI）」に改称。人工超知能（ASI）との区別を明確化。AGI到来時期や社会への影響を巡る政策議論が加速している。",
+   "why": "政府の用語改変は、AGI時代の政策的対応が具体化してることの兆候",
+   "tag": "AI",
+   "nk": "AGI 超知能 米政府",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQWhUMXpIbWxPNWpmX0VBcS1RekVKLVhoSDN2VnBueGVYNW5MSkJvQVBpLXBlNTVUZHhWMWFFM25hdnBQdGNWWElzZkQxc1dzbEZkY2ZIV1EzU091OWI2cGwwWnZpeEIyUldjVzNJcXlnOTZjVU5ZLU5wdE9zQ3Q5Q0UxM0EzZmtx?oc=5"
+  },
+  {
+   "title": "金融機関の営業データ残し方を転換、AI活用で入力負担削減",
+   "summary": "池田泉州銀行がSalesforceとAI連携で営業記録のデータ化を促進。Excelや個人の記憶に分散していた顧客情報を体系的に蓄積する仕組みに変更。",
+   "why": "金融機関内のAI活用事例として参考になる。データ品質向上と現場負担のバランス",
+   "tag": "AI",
+   "nk": "金融機関 生成AI 営業",
+   "source": "ITmedia AI+",
+   "url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480/"
+  },
+  {
+   "title": "2031年までに20万件の技術職失業、40万件のAI新規職創出予測",
+   "summary": "政府発表の見通し：AI導入で2031年までに技術職20万職が失業、一方40万件の新規AI関連職が生まれる。全体では雇用増だが、職種転換が必須になる。",
+   "why": "自分の職業継続性、スキル習得の優先順位判断に直結",
+   "tag": "AI",
+   "nk": "AI 雇用 職業転換",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16cWs0RlcwdnBJR2NwSjlEWFo4ZFR2bl9SdlNuTE54d040a1dRV09WdlBvU09yS2xlMUNOY2lWSFRkTmZ0ZlZrTE9oaFlEZzNLOXc?oc=5"
+  },
+  {
+   "title": "超知能AIの到来で人類滅亡『ほぼ100%』と研究者、危機感と対話姿勢",
+   "summary": "20歳の研究者がAGI到来時に人類滅亡のリスクがほぼ100%と指摘。一方、笑顔で対話を続ける理由を語る。AGIリスク議論が学術・啓蒙レベルで本格化。",
+   "why": "AGI後の社会・経済の不確実性の大きさを認識する必要がある",
+   "tag": "AI",
+   "nk": "AGI リスク 人類",
+   "source": "Googleニュース AGI",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4dDJGQzJnZl9kTzR5SFZ3a1NQRU9Tak9YWHExaVZOcnJkVXFtd3Q4Tmkwb1NWU3JOV0lVN1dTY25XeExyQ1Rzb2FDTFBzVFR6Vl9jRTdFRzFldw?oc=5"
+  },
+  {
+   "title": "Nvidia系チップ企業のAI需要減退、2027年も不確実性継続",
+   "summary": "NvidiaがAI企業向けサポートを縮小する可能性。同社から資金を受けたネオクラウド企業が2027年に経営難に陥る可能性。AI基盤インフラの競争が激化。",
+   "why": "AI投資の収益化時期が遅延した場合のビジネス環境変化を想定する必要",
+   "tag": "AI",
+   "nk": "Nvidia AI企業 インフラ",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+  },
+  {
+   "title": "2026年はAIセキュリティ侵害が相次いだ年、2027年の対策課題",
+   "summary": "2026年、AIを悪用したセキュリティ侵害が多発。2027年はセキュリティ対策がAI戦略の重要課題になると予見される。",
+   "why": "金融機関のAI活用案件を審査する際、セキュリティ評価が必須項目に",
+   "tag": "AI",
+   "nk": "AI セキュリティ 侵害",
+   "source": "The Verge AI",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+  },
+  {
+   "title": "三菱電機、AI・デジタル人材育成に年最大100万円支給",
+   "summary": "三菱電機が2万人を目標にAI・デジタル人材を育成。レベル評価に応じ年最大100万円を支給する制度を開始。大型企業のAI人材投資が加速。",
+   "why": "業界全体での人材投資が進み、AI職のスキル価値が上昇する動き",
+   "tag": "AI",
+   "nk": "AI人材育成 企業投資",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EVlE4OENndFpTNmNlTjJ4QWJoWWZiZU5TUTBJdTZ1UVc0RGhoV0x4bk42WDhIT1FvU2x3eWxxVk1oRlZybXB1VkhWcVJadDdkVjRMRk0wdjl3VmVHYjhObTQzSFY0OTljWk81Z0FoYlNyNkFTQ0MwWWxENkV1c1U?oc=5"
+  }
+ ],
+ "beauty": [],
+ "xtrend": [],
+ "ai": true,
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T06:26+09:00",
+ "stats": {
+  "candidates": 103,
+  "to_ai": 53,
+  "x_read": 0,
+  "tokens_in": 7043,
+  "tokens_out": 2152
+ }
+}
