@@ -1,0 +1,127 @@
+{
+ "headline": "ホワイトハウスのAI安全監督枠組みが始動、企業による外部機関の導入が本格化",
+ "market": {
+  "mood": "様子見",
+  "points": [
+   "米AI大手がホワイトハウス超知能協定の第1段階に入り、外部による安全監視体制が実装されつつある",
+   "GoogleなどのAI支出効果への懸念から米ナスダック先物が下げ、AI投資の実効性を問う流れが続く",
+   "日本ではAI有料利用が7.7%に上昇も国際的には後進国であり、産業競争力の空洞化リスクが潜在"
+  ],
+  "nk": "AI規制 安全監督 超知能",
+  "sources": [
+   {
+    "title": "S&P 500, Nasdaq Futures Dip As Weaker-Than-Expected Alphabet Earnings Reignite A",
+    "source": "Google News AI stocks",
+    "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZkZxbTlaRlJuYVhsa0V4em5uNWJVMXJJSjNha0R3VlMwNzRrVFlQbVJyXzA2RUMxU1hkSDhEWFJiTV9ERjZKR0otd0lZZDF1SjVVUjlta1NweEJSVHp1UmZzX0RFcWVKQUNSUGMwVW1FM2p5dU4ta2RFNFI2c05nZWdlcFdiUlQ2VzZzZnh2YUhPeldlcndLTkJtQkpwNkNqWTZsdFNMYnBCRmlwVFhBZUxveVBZRGh5QWZRajJjRDZXNXB2S2NCQmREMlVHZmVrOGdxS1FvRExpbFAxcG1iRTB4cTYyTHd1TzFDZmxKNkhIUncwYllnVWdRVEJOZGtsWFRSWFczUHIzb2ItejA1Q0szSndLT2FuSHdkV1dncEFQU09zUWxj?oc=5"
+   }
+  ]
+ },
+ "governance": [
+  {
+   "title": "NY州RAISE Act施行、AIインシデント報告義務と罰則が本格化",
+   "summary": "ニューヨーク州のAI規制法RAISEActが施行。企業に72時間以内のインシデント報告義務と最大300万ドルの罰則を課す。カリフォルニア州規制との比較で米各州の規制強化の段階性が可視化。",
+   "why": "社内のAI案件審査時に、米規制州での運用リスクを評価する必要が急速に高まる。報告体制やインシデント定義の整備が他行より先行することで競争優位になり得る。",
+   "tag": "ガバナンス",
+   "nk": "AI規制 インシデント報告 米州法",
+   "source": "Googleニュース AIガバナンス",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5hbjA2aVd4ZzNOWHpPWTZQZEpFclU1NmNURXpRVVktbnBjcGVrWXlxTXRwYXE5SE1tbS04WjcwWUxiYlkxanlqeWN1aVV5Z2djU2F2Z19qdnd2TTlWR2pITWNCemd3bWhaSzltUDh3?oc=5"
+  }
+ ],
+ "items": [
+  {
+   "title": "2027年のAI実装を成功させるには、課題解決が鍵",
+   "summary": "生成AIやAIエージェントが急速に浸透する中、2026年は実務上の課題が噴出。2027年は期待と懸念が交錯する環境で何を目指すべきか、実装元年の分かれ道を問う。",
+   "why": "AI活用案件の審査・推進を担う読者にとって、実装の現実的課題と解決方向の共通認識が急務。機関内の施策優先度決定に直結する示唆が得られる。",
+   "tag": "AI",
+   "nk": "AI実装 課題 2027",
+   "source": "ITmedia AI+",
+   "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html"
+  },
+  {
+   "title": "旭鉄工のAI成功モデル、社長も部長もAIを使う企業文化",
+   "summary": "旭鉄工では社長・部長を含む経営層がAIを活用する企業文化を構築。現場での実装成功の事例として注目を集める。",
+   "why": "社内のAI案件審査時に、経営層が主導的に関与する実装モデルが有効であることの実例。自社での推進体制設計の参考になる可能性が高い。",
+   "tag": "AI",
+   "nk": "企業 AI導入 経営層",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE56R1pHVVBMSkV3NDRjMjlSLWhya3BMRGlscVE3VndpMDBzMmdUM1RSNVg5cDRaR3JFVnhJNktvcWlUNDBzVmhMSWpjNzZTbnFIaEl4ZWs5RVVXMjFXMV9J?oc=5"
+  },
+  {
+   "title": "図解で分かるAI変革とDXの違い、情シス任せにしない推進体制",
+   "summary": "AI変革とDXの相違点、情報システム部門に依存しないAI推進体制の構築方法を図解で解説。組織的な実装アプローチを提示。",
+   "why": "融資・投資判断以外でAI案件を審査する読者には、社内体制設計の基本概念の再確認が必要。情シス以外の部門の役割定義が競争力を左右する。",
+   "tag": "AI",
+   "nk": "AI変革 DX 推進体制",
+   "source": "ITmedia AI+",
+   "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html"
+  },
+  {
+   "title": "新社会人に求められるスキル、AI活用能力ではなく別の力",
+   "summary": "雇用主の8割超が新社会人に求めるスキルは、実はAI活用能力ではない。他に重視される能力が明確に。",
+   "why": "AI時代の人材戦略を考える上で、スキルセットの誤解を正す必要がある。10年以上働き続けるキャリアを構想する際、不要な過度な学び直しを避ける指針になる。",
+   "tag": "AI",
+   "nk": "AI時代 雇用スキル 人材",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSHdBd0JYY0FZNjhNNkVESDRDQ0gtWlJjUFlpRzBQV0lkUzZHOWJkenNHNnZaMHN1TEpiMFFpNm1zcks3MVRpdWVST3VZeXh6TzZDTVFFVVVtN3Zjdm9KNDdlMTdaWVhkbU85ZHNOX3JrT21lMUlMOWJqWGh4b1d1S1RMYnNScGFhZENkaW1ORkZQSEdyU0E?oc=5"
+  },
+  {
+   "title": "川崎重工社長、フィジカルAIは日本流で、中国ヒト型の限界指摘",
+   "summary": "川崎重工社長が、フィジカルAIの産業応用は日本流アプローチが有効と言及。中国のヒト型ロボット中心の開発では実ものづくりが難しいと指摘。",
+   "why": "日本のAI産業競争力が、特定領域での差別化パスを示唆。社内のAI投資・案件の優先度判断において、日本的強みの活用方針を検討する材料になる。",
+   "tag": "AI",
+   "nk": "フィジカルAI ロボット 日本",
+   "source": "Googleニュース AIと仕事・スキル",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAyRFlrdjg1TEFFWjVlOUcyLTF6MFZmZFFwMjh1elp2RUlNX1czd2Q1V2dELUFabzAwN2I4U0RVSnEzWU5zby01ZlQwQnFhS3laY000SjAzSWFJNExKaGphQTRIU3lZS3M?oc=5"
+  },
+  {
+   "title": "人間とAIのコラボレーションが仕事の未来を決める",
+   "summary": "AI時代の生産性向上は、AIツール導入そのものより、人間とAIの効果的な協働にかかることを指摘。",
+   "why": "AI案件の事業価値を審査する際、技術性能ではなく人間と機械の相互作用設計が成否を分ける。組織的な変革設計の必要性を認識させる。",
+   "tag": "AI",
+   "nk": "AI協働 働き方 組織変革",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMWdIbEZaN0JQZXd0Y2NtZ1d1aU51VEYtTlJpYWtabDdBYlJraVhEUTNZZ2lUSVhyYld5dnlsdzBJWkpkSjRQSDUtMG11bnJ6UkNHdUltaHJnMFlZdXdqd0FPcDNPMkJzTzI0RzNfcmNEM0NjU25JcUtHb1VFSFV1QkVmLU9lSUJiMkZIQ1lvUjdlRzU0YWtmSWlFWU9GeGM?oc=5"
+  },
+  {
+   "title": "シンガポール、AI駆動の雇用シフトに対応し職業支援を強化",
+   "summary": "シンガポール政府がAIによる労働力構造の急速な変化に対応し、労働者の職業転換支援施策を拡充。",
+   "why": "AI時代のエンプロイアビリティを国家レベルで支援する仕組みが先行事例として重要。自身のキャリア継続性を考える際、こうした支援制度の活用可能性を知る必要がある。",
+   "tag": "AI",
+   "nk": "AI雇用 職業転換 政策",
+   "source": "Google News AI jobs skills",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONzItUDV3OGR2NmlsVlFMdUYxaEdmcFp6YUh0X2JBemljOEZRM2VTaTFqU0lGMFFvOTJUclJhN2UwRE4xalpTVHJEcnQwVElMZ3dOU3VlNXVud2NyMnpqcWgwc1dUNXRLTmlzOHlqYzhMQVNQY3VtcFk3aW5rcU5nbVBOakJLU21MVzljb0JSRnp4WEhCMnZXeWl2YkJmVWRud0c2Q2M5aUlrSFlKVW9nUWdhRVdaVmdTTEdkZGhjRU9uQnJJWVE?oc=5"
+  },
+  {
+   "title": "生成AI開発費は発売後利用料まで含めて初めて節約効果が見える",
+   "summary": "生成AI導入の真の経済効果は、開発コスト、差し替え、発売後利用料を総合的に計算することで初めて判明する。単純な初期投資評価は誤解を招く。",
+   "why": "社内でAI案件の費用対効果を審査する立場では、多段階の隠れたコスト構造を把握することが必須。案件提案者の楽観的試算を検証するための視点が得られる。",
+   "tag": "AI",
+   "nk": "AI開発費 コスト評価 ROI",
+   "source": "Googleニュース 生成AI",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JLW5ZNEtkUVh5VThkRXMtMzlPbTZNeklYa1Qzbms4TlFQRjA3Z3JQa3BrN21lRzlNT29OWVM3TkxTSDlIM3ZrOFJZRXp0X3Z6dGszSGxrZTVhb2xZNWtjNnFsZTFoanBU?oc=5"
+  }
+ ],
+ "beauty": [
+  {
+   "title": "皮膚科医が警告、冬の肌荒れに顔スクラブはNG",
+   "summary": "冬の肌刺激や乾燥時期には、顔スクラブの使用は避けるべき。皮膚科医による冬場のスキンケア注意。",
+   "action": "冬季は物理的なスクラブを使わず、ぬるめのぬるま湯での優しい洗顔と保湿を基本に。手持ちのクリームやローションの保湿を重点化する。",
+   "tag": "美容",
+   "basis": "専門家",
+   "cost": "手持ちで",
+   "source": "Google News dermatology research",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQXpGTGs4QV85M25ocDNQOEpUZUVrRE44YjRwNUhKaUVNSmVWYThHM1dVdm1VMFdSN0JYQnVQMDJJWWRGZ0Y3OTMxQ1dUbDhnNDRjaEVaU1h2YmtTUnN3akZJTUNpbG1PcjN2NDI2d1Noc2ZSc1A3T0pyb2h3SVhwejFCcmlyOWxXMmtXS2tSVzBqMVJHdkEwM1ZhckRNOVZoSWlGRjVkNGl6dw?oc=5"
+  }
+ ],
+ "xtrend": [],
+ "ai": true,
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:42+09:00",
+ "stats": {
+  "candidates": 99,
+  "to_ai": 44,
+  "x_read": 0,
+  "tokens_in": 6169,
+  "tokens_out": 2530
+ }
+}
